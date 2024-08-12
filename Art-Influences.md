@@ -9,29 +9,41 @@ This project aims to develop a 2D roguelike game set in an underground facility 
 * Justification: Pixel art is selected for its simplicity and clarity, which makes it well-suited for 2D games. The top-down view enhances spatial awareness and tactical gameplay by providing a clear, comprehensive perspective and enabling players to interact with surroundings easily. Furthermore, this visual approach aligns with roguelike genre conventions, offering intuitive controls and envoking nostalgia for classic games, boosting player enjoyment and connection with the game.
 * Inspiration: the game “The Binding of Issac on Steam” was used as a source of inspiration for visual approach. The top-down view used makes it easier for players to comprehend the game and navigate their way easily. 
 [The Binding of Isaac on Steam](https://store.steampowered.com/app/113200/The_Binding_of_Isaac/)
-![](https://store.steampowered.com/app/113200/The_Binding_of_Isaac/)
+<img width="485" alt="image" src="https://github.com/user-attachments/assets/a8512289-3449-4f01-9c20-25496bf21b16">
+
 
 ## Colour Scheme and Textures
 * Colour Palette: The facility setting will use a greyish-purple colour scheme to create a moody and tense atmosphere. This palette reflects the underground environment and the serious yet humorous tone of the game.
 As of first sprint, these are the following options: 
+<img width="468" alt="image" src="https://github.com/user-attachments/assets/0fad0075-56e4-47d2-9ed0-85f9578a5be0">
+
  
 * Textures: Dye textures on maps will be used to add depth and a worn-out feel to the environment, contributing to the overall immersion. NOTE: nothing conclusive yet as of first sprint
 
 ## Character Design
 * Design Approach: the character will be designed in a hazmat suit as it reinforces game’s hazardous, experimental setting. This was chosen to visually conveys the lab settings and establishes the protagonist’s role as a warden. It also helps in distinguishing character from all potential NPCs. The following was taken from [pixelart.com](https://www.pixilart.com/draw/hazmat-sprite-49b1e7f96b9b971) as an inspiration.
+<img width="155" alt="image" src="https://github.com/user-attachments/assets/768f864d-9227-4023-86e3-97af9f67a833">
+
  
 ## Animal Design
 * Design Approach: Characters and animals will be designed with exaggerated features in pixel art to ensure they are distinct and easily recognizable. Animals will reflect their assigned traits (e.g., rats/rabbits with infection marks, a robust gorilla, a fierce dog, etc.).
 * Inspiration: An example of these is found in [Animal Asset Pack by DeepDiveGameStudio](https://deepdivegamestudio.itch.io/animalassetpack) which includes pixelated animals matching the game art style.
+<img width="588" alt="image" src="https://github.com/user-attachments/assets/d37b3a6e-6c56-42aa-8be3-d695730dc0a2">
+
  
 ## Thematic Elements
 **1. Facility Environment**
 * Background: The underground facility will feature corridors reminiscent of industrial and experimental lab settings. Elements such as broken cages, scattered scientific equipment, and damaged infrastructure will enhance the atmosphere, creating a sense of chaos and danger.
+
 * Inspiration: The background draws inspiration from Jetpack Joyride's lab settings, though adapted for a more grounded, hazardous environment. Unlike the space-themed visuals in Jetpack Joyride, this game focuses on broken glass, cages, and scientific props to reinforce the experimental nature of the facility.
-[Jetpack Joyride Backgrounds](https://jetpackjoyride.fandom.com/wiki/Backgrounds)
- 
+[Jetpack Joyride Backgrounds](https://jetpackjoyride.fandom.com/wiki/Backgrounds) 
+<img width="355" alt="image" src="https://github.com/user-attachments/assets/39907fa5-5072-4fd5-9625-aeeabb316c11">
+
+
 **2. Attack Visuals**
 Style: Attack animations will feature a "Bloody Hell" style, with exaggerated blood effects in pixel. This adds to the chaotic and desperate tone of the game. A small animation and visual effects will be used to demonstrate the blood spilling everywhere after attacking with knife or shotgun. The image below is taken from [pixel art corpse murder bag](https://www.freepik.com/premium-vector/pixel-art-corpse-bag-murder_62566011.htm) as an example of possible attack outcome. 
+<img width="241" alt="image" src="https://github.com/user-attachments/assets/4a00abd5-6360-4de8-82f9-7f3a5c9aeafd">
+
  
 ## Influences 
 ## **1. Acknowledging and Building on Influences**
