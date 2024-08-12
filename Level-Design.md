@@ -13,5 +13,5 @@ This Solution should give enough randomness to allow for a fresh feel. It should
 # General Room design
 for the sake of adding emotional goals, art – influence, storyline, and gameplay elements. The map design will need to follow those guidelines as stated in other documentation. Thus the game elements will have a more cyber to lab building concept to them to accommodate this, and have some emotional elements in the Room assets to make them more realistic to the setting and story. 
 
-# Randomness of Room design(feasibility assessed)
+# Randomness of Room design(feasibility to be assessed)
 To create a more realistic image, creating a flooring that is random with different combination of broken parts could be added as a method to further differentiate Rooms, these will have their own system of randomness that will be slightly attached to the seed. 
