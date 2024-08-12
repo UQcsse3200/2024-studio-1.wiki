@@ -3,3 +3,4 @@
 * [[Audio Influences]]
 * [[Level Design]]
 * [[Gameplay]]
+* [[Emotional Goals]]
