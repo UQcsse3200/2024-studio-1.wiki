@@ -1,7 +1,12 @@
 # Table of Contents
 [Home](./)
 
+## Design
 [[Design Document]]
+
+## Game Wiki
+[[Gameplay]]
+
 ## Game Engine
 [Getting Started](Getting-Started)
 
