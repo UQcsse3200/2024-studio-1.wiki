@@ -28,6 +28,7 @@ As of first sprint, these are the following options:
 ## Animal Design
 * Design Approach: Characters and animals will be designed with exaggerated features in pixel art to ensure they are distinct and easily recognizable. Animals will reflect their assigned traits (e.g., rats/rabbits with infection marks, a robust gorilla, a fierce dog, etc.).
 * Inspiration: An example of these is found in [Animal Asset Pack by DeepDiveGameStudio](https://deepdivegamestudio.itch.io/animalassetpack) which includes pixelated animals matching the game art style.
+
 <img width="588" alt="image" src="https://github.com/user-attachments/assets/d37b3a6e-6c56-42aa-8be3-d695730dc0a2">
 
  
@@ -36,7 +37,8 @@ As of first sprint, these are the following options:
 * Background: The underground facility will feature corridors reminiscent of industrial and experimental lab settings. Elements such as broken cages, scattered scientific equipment, and damaged infrastructure will enhance the atmosphere, creating a sense of chaos and danger.
 
 * Inspiration: The background draws inspiration from Jetpack Joyride's lab settings, though adapted for a more grounded, hazardous environment. Unlike the space-themed visuals in Jetpack Joyride, this game focuses on broken glass, cages, and scientific props to reinforce the experimental nature of the facility.
-[Jetpack Joyride Backgrounds](https://jetpackjoyride.fandom.com/wiki/Backgrounds) 
+[Jetpack Joyride Backgrounds](https://jetpackjoyride.fandom.com/wiki/Backgrounds)
+
 <img width="355" alt="image" src="https://github.com/user-attachments/assets/39907fa5-5072-4fd5-9625-aeeabb316c11">
 
 
