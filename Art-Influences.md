@@ -8,8 +8,8 @@ This project aims to develop a 2D roguelike game set in an underground facility 
 * Visual Approach: The game will employ a pixel art style with a 2D top-down perspective, allowing for a clear and nostalgic visual experience. This style is popular in roguelike games and will resonate with players familiar with the genre.
 * Justification: Pixel art is selected for its simplicity and clarity, which makes it well-suited for 2D games. The top-down view enhances spatial awareness and tactical gameplay by providing a clear, comprehensive perspective and enabling players to interact with surroundings easily. Furthermore, this visual approach aligns with roguelike genre conventions, offering intuitive controls and envoking nostalgia for classic games, boosting player enjoyment and connection with the game.
 * Inspiration: the game “The Binding of Issac on Steam” was used as a source of inspiration for visual approach. The top-down view used makes it easier for players to comprehend the game and navigate their way easily. 
-![The Binding of Isaac on Steam](https://store.steampowered.com/app/113200/The_Binding_of_Isaac/)
-
+[The Binding of Isaac on Steam](https://store.steampowered.com/app/113200/The_Binding_of_Isaac/)
+![](https://store.steampowered.com/app/113200/The_Binding_of_Isaac/)
 
 ## Colour Scheme and Textures
 * Colour Palette: The facility setting will use a greyish-purple colour scheme to create a moody and tense atmosphere. This palette reflects the underground environment and the serious yet humorous tone of the game.
