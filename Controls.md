@@ -3,6 +3,6 @@ The player character can be controlled in a [twin-stick shooter](https://en.wiki
 # Default Keybindings
 Movement uses [WASD](https://en.wikipedia.org/wiki/Arrow_keys#WASD_keys) by default.
 
-Firing a [Weapon](##melee-weapon) uses [Arrow Keys](https://en.wikipedia.org/wiki/Arrow_keys).
+Firing a [Ranged Weapon](Weapon#ranged-weapon) uses [Arrow Keys](https://en.wikipedia.org/wiki/Arrow_keys).
 
 Making a melee attack uses Q.
