@@ -1,6 +1,6 @@
 # Table of Contents
 [Home](./)
-
+[Design Document](Design Document)
 ## Game Engine
 [Getting Started](Getting-Started)
 
