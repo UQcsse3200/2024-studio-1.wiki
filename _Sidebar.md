@@ -6,6 +6,7 @@
 
 ## Game Wiki
 [[Gameplay]]
+
 [[Controls]]
 
 ## Game Engine
