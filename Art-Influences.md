@@ -44,6 +44,7 @@ As of first sprint, these are the following options:
 
 **2. Attack Visuals**
 Style: Attack animations will feature a "Bloody Hell" style, with exaggerated blood effects in pixel. This adds to the chaotic and desperate tone of the game. A small animation and visual effects will be used to demonstrate the blood spilling everywhere after attacking with knife or shotgun. The image below is taken from [pixel art corpse murder bag](https://www.freepik.com/premium-vector/pixel-art-corpse-bag-murder_62566011.htm) as an example of possible attack outcome. 
+
 <img width="241" alt="image" src="https://github.com/user-attachments/assets/4a00abd5-6360-4de8-82f9-7f3a5c9aeafd">
 
  
