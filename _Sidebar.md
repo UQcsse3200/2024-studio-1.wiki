@@ -9,6 +9,8 @@
 
 [[Controls]]
 
+[[Weapons]]
+
 ## Game Engine
 [Getting Started](Getting-Started)
 
