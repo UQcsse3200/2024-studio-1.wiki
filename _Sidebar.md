@@ -16,6 +16,8 @@
   <summary>Animals</summary>
 
   * [Animal-Statistics-and-NPC-Behavior](Animal-Statistics-and-NPC-Behavior)
+  * [Animal-Movements](Animal-Movements)
+  * [Animal-Animations](Animal-Animations)
 </details>
 
 
