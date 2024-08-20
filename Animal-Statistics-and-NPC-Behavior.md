@@ -30,6 +30,10 @@
 - `createRat(Entity target)`: Creates a Rat NPC.
 - `createDog(Entity target)`: Creates a Dog NPC.
 
+## UML Diagram
+
+![UMLDiagram_Statistics](https://github.com/user-attachments/assets/ae56a378-4d88-4d8a-b8c9-f1aed90e5051)
+
 ## Usage Example
 
 ```java
