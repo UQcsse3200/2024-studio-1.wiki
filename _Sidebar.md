@@ -11,6 +11,14 @@
 
 [[Weapons]]
 
+## Game Features
+<details>
+  <summary>Animals</summary>
+
+  * [Animal Statistics](Animal-Statistics)
+</details>
+
+
 ## Game Engine
 [Getting Started](Getting-Started)
 
