@@ -15,7 +15,7 @@
 <details>
   <summary>Animals</summary>
 
-  * [Animal Statistics](Animal-Statistics)
+  * [Animal-Statistics-and-NPC-Behavior](Animal-Statistics-and-NPC-Behavior)
 </details>
 
 
