@@ -7,7 +7,7 @@
 <details>
   <summary>Design Choices</summary>
 
-  * [[Menu design]](Menu design)
+  * [[Menu design]](https://github.com/UQcsse3200/2024-studio-1/wiki/Menu-design)
 </details>
 
 ## Game Wiki
