@@ -7,7 +7,7 @@
 <details>
   <summary>Design Choices</summary>
 
-  * [Menu design](Menu design)
+  * [[Menu design]](Menu design)
 </details>
 
 ## Game Wiki
