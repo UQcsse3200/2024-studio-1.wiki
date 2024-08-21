@@ -21,6 +21,8 @@
   * [Animal-Animations](Animal-Animations)
 </details>
 
+## User Guide
+[[Starting the game]]
 
 ## Game Engine
 [Getting Started](Getting-Started)
