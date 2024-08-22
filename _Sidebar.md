@@ -27,6 +27,12 @@
   * [Animal-Animations](Animal-Animations)
 </details>
 
+<details>
+  <summary>Menu</summary>
+
+  * [Menu](Menu)
+</details>
+
 ## User Guide
 [[Starting the game]]
 
