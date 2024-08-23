@@ -11,7 +11,7 @@
 </details>
 
 ## Game Wiki
-[[Gameplay]]
+[Gameplay](beast-breakout#gameplay)
 
 [[Controls]]
 
