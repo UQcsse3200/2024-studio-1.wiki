@@ -6,7 +6,7 @@ upon picking up a second weapon of the same type the first will be dropped onto 
 Each different Weapon has a different attack pattern.
 
 ## Melee Weapons
-Melee weapons can be used by pressing the melee attack button (`Z` by default).
+Melee weapons can be used by pressing the melee attack button (`Q` by default).
 
 ## Ranged Weapons
 Ranged Weapons can be used by pressing any combination of the shoot buttons (&#8592;&#8593;&#8595;&#8594; by default).
