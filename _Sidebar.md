@@ -12,6 +12,7 @@
 
 ## Game Wiki
 [Gameplay](beast-breakout#gameplay)
+[Projectiles](Projectiles)
   
 [[Controls]]
 
