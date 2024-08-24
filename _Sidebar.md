@@ -37,7 +37,7 @@
   <summary>Character</summary> 
 
   * [Character's Inventory Display](https://github.com/UQcsse3200/2024-studio-1/wiki/Display-Character's-Inventory)
-
+</details>
 
 ## User Guide
 [[Starting the game]]
