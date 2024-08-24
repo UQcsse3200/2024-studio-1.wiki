@@ -1,5 +1,5 @@
 # **Overview**
-This project aims to develop a 2D roguelike game set in an underground facility where players must manage the chaos caused by escaped experimental animals. The game’s art style is designed to complement its dark, humorous, and strategic gameplay, enhancing player immersion and engagement.
+This project aims to develop a 2D rogue-like game set in an underground facility where players must manage the chaos caused by escaped experimental animals. The game’s art style is designed to complement its dark, humorous, and strategic gameplay, enhancing player immersion and engagement.
 
 # **Core Art Style**
 
