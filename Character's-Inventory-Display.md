@@ -26,6 +26,18 @@ The inventory display is a simple UI componentt placed in the bottom left corner
 ### After collecting some items: 
 <img width="1275" alt="image" src="https://github.com/user-attachments/assets/e5285134-317d-4ad1-a120-19965af43c30">
 
+## Usage
+Here's a basic example of how inventory display component is set up in the game:
 
+**Using LibGDX table**
 
+<img width="376" alt="image" src="https://github.com/user-attachments/assets/35a8cd69-72db-4532-9100-45f14f43a429">
+
+## Behind the Scenes
+### Why a Table-Based UI? 
+Using a Table to display the inventory provides flexibility in layout and easy management of UI elements. The table layout ensures that new items are correctly aligned and spaced, improving readability and user experience.
+
+## Further Reading
+
+For more information on how to `Table` class for UI layout and dynamic updates in libGDX, refers to [LibGDX Scene 2D documentation](https://libgdx.com/wiki/graphics/scene2d)
 
