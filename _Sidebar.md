@@ -12,7 +12,6 @@
 
 ## Game Wiki
 [Gameplay](beast-breakout#gameplay)
-[Projectiles](Projectiles)
   
 [[Controls]]
 
@@ -38,6 +37,7 @@
   <summary>Character</summary> 
 
   * [Character's Inventory Display](https://github.com/UQcsse3200/2024-studio-1/wiki/Display-Character's-Inventory)
+  * [Projectiles](Projectiles)
 </details>
 
 ## User Guide
