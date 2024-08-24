@@ -25,8 +25,6 @@
   * [Animal-Statistics-and-NPC-Behavior](Animal-Statistics-and-NPC-Behavior)
   * [Animal-Movements](Animal-Movements)
   * [Animal-Animations](Animal-Animations)
-</details>
-  * [Character's Inventory Display](https://github.com/UQcsse3200/2024-studio-1/wiki/Display-Character's-Inventory)
 
 <details>
   <summary>Menu</summary>
@@ -35,7 +33,9 @@
 </details>
 
 <details>
-  <summary>Character</summary>
+  <summary>Character</summary> 
+
+  * [Character's Inventory Display]([Character's Inventory Display])
 
 ## User Guide
 [[Starting the game]]
