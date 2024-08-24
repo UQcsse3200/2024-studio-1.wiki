@@ -12,7 +12,7 @@
 
 ## Game Wiki
 [Gameplay](beast-breakout#gameplay)
-
+  
 [[Controls]]
 
 [[Weapons]]
@@ -32,6 +32,9 @@
 
   * [Menu](Menu)
 </details>
+
+<details>
+  <summary>Character</summary>
 
 ## User Guide
 [[Starting the game]]
