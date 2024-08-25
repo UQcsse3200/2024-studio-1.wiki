@@ -47,7 +47,7 @@
 <details>
   <summary>Weapon</summary>
   
-  * [Weapon Component](https://github.com/UQcsse3200/2024-studio-1/wiki/Weapons)
+  * [Weapon Overview](https://github.com/UQcsse3200/2024-studio-1/wiki/Weapons)
 </details>
 
 ## User Guide
