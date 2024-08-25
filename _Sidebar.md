@@ -41,7 +41,7 @@
 <details>
   <summary>Map</summary>
   
-  * [Map Config & Map loader](https://github.com/UQcsse3200/2024-studio-1/wiki/Map-Config-and-Map-Factory)
+  * [Map Configuration and MapFactory](https://github.com/UQcsse3200/2024-studio-1/wiki/Map-Configuration-and-Map-Factory)
 </details>
 
 <details>
