@@ -34,7 +34,7 @@
 <details>
   <summary>Character</summary> 
 
-  * [Character's Inventory Display](https://github.com/UQcsse3200/2024-studio-1/wiki/Character's-Inventory-Display)
+  * [Character's Inventory Displayed](https://github.com/UQcsse3200/2024-studio-1/wiki/Character's-Inventory-Display)
   * [Projectiles](Projectiles)
 </details>
 
