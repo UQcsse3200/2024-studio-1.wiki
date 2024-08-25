@@ -16,12 +16,15 @@ Using the `MapFactory` class is straightforward. After loading the map data, you
 
 ```java
 public class MapFactory {
-    private static final MapConfig mapData = FileLoader.loadClass(MapConfig.class, "configs/mapConfig.json");
-
     public static List<int[]> getRoomConnections(String room) {
-        List<String> connections = mapData.rooms.get(room).connections;
+        List<String> connections = mapData.room_connections.get(room);
+        if (connections == null) {
+            throw new IllegalArgumentException("Room"+ room +"doesn't exist or has no connections");
+        }
         List<int[]> roomConnections = new ArrayList<>();
         for (String connection : connections) {
+            //Splitting the room connection coordinates into a list of [x,y]
+            //coordinates
             String[] parts = connection.split("_");
             int[] coordinates = new int[]{Integer.parseInt(parts[0]), Integer.parseInt(parts[1])};
             roomConnections.add(coordinates);
