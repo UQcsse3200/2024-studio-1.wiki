@@ -55,7 +55,7 @@ The `PlayerConfigGenerator` is responsible for extracting the current state from
 ### 3. SavePlayerService Class
 
 **Purpose**:  
-`SavePlayerService` orchestrates the saving process by utilizing the `PlayerConfigGenerator` to produce a `PlayerConfig` object and then writing this configuration to a JSON file using the `FileLoader` utility.
+`SavePlayerService` orchestrates the saving process by utilising the `PlayerConfigGenerator` to produce a `PlayerConfig` object and then writing this configuration to a JSON file using the `FileLoader` utility.
 
 **Functionality**:
 
@@ -106,12 +106,13 @@ Upon saving, the `player_save.json` file will contain structured data representi
     "gold": 50,
     "baseAttack": 15,
     "favouriteColour": "blue",
-    "items": ["Health Potion", "Mana Potion", "Silver Sword"],
+    "items": ["Health Potion", "Energy Drink", "Shield Potion"],
     "health": 85,
-    "melee": "Silver Sword",
-    "ranged": "Longbow"
+    "melee": "Knife",
+    "ranged": "Shotgun"
 }
 ```
+(NOTE: as items and weapons are not fully implemented, this is based on initial assumptions formed from Collectible Interface)
 
 This JSON structure is easy to read and parse, facilitating straightforward loading and debugging processes.
 
