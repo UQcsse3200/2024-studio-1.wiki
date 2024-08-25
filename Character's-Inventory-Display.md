@@ -10,12 +10,14 @@ To ensure the inventory display updates in real-time, an event system has been i
 
 ### Inventory Display
 The inventory display is a simple UI componentt placed in the bottom left corner of the screen
+- **Heading**: A heading "Collected:" is displayed above the items to label the inventory section.
 - **UI Placement**: Collected items are listed vertically, with each new item added on a new line.
-- **Item Display**: Each item's name is displayed using a Label element, which is updated dynamically as the game progresses.
+
 
 ### UI Structure
 - **Inventory Table**: The items are displayed within a Table, allowing for a flexible position and easy updates.
-- **Heading**: A heading "Collected:" is displayed above the items to label the inventory section.
+- **Item Display**: Each item's name is displayed using a Label element, which is updated dynamically as the game progresses.
+
 
 ## Example
 - An example of this on GUI as of sprint 1 is:  
@@ -27,11 +29,14 @@ The inventory display is a simple UI componentt placed in the bottom left corner
 <img width="1275" alt="image" src="https://github.com/user-attachments/assets/e5285134-317d-4ad1-a120-19965af43c30">
 
 ## Usage
-Here's a basic example of how inventory display component is set up in the game:
+Here's a basic example of how inventory display component can be used: 
 
-**Using LibGDX table**
-
-<img width="376" alt="image" src="https://github.com/user-attachments/assets/35a8cd69-72db-4532-9100-45f14f43a429">
+```
+Entity entity = new Entity();
+// inventory to display 
+InventoryComponent inventoryComponent = new InventoryComponent();
+entity.addComponent(new PlayerInventoryDisplay(new inventoryComponent);
+```
 
 ## Behind the Scenes
 ### Why a Table-Based UI? 
