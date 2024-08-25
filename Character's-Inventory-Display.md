@@ -44,5 +44,5 @@ Using a Table to display the inventory provides flexibility in layout and easy m
 
 ## Further Reading
 
-For more information on how to `Table` class for UI layout and dynamic updates in libGDX, refers to [LibGDX Scene 2D documentation](https://libgdx.com/wiki/graphics/scene2d)
+For more information on how to `Table` class for UI layout and dynamic updates in libGDX, refers to [LibGDX Scene 2D documentation](https://libgdx.com/wiki/graphics/2d/scene2d/scene2d)
 
