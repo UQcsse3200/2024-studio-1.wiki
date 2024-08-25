@@ -15,8 +15,6 @@
   
 [[Controls]]
 
-[[Weapons]]
-
 ## Game Features
 <details>
   <summary>Animals</summary>
