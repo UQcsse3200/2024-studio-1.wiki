@@ -28,7 +28,7 @@
 <details>
   <summary>Menu</summary>
 
-  * [Menu](Menu)
+  * [[Menu]]
 </details>
 
 <details>
