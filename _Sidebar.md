@@ -46,6 +46,12 @@
   * [Map Config & Map loader](https://github.com/UQcsse3200/2024-studio-1/wiki/Map-Config-and-Map-Factory)
 </details>
 
+<details>
+  <summary>Weapon</summary>
+  
+  * [Weapon Component](https://github.com/UQcsse3200/2024-studio-1/wiki/Weapons)
+</details>
+
 ## User Guide
 [[Starting the game]]
 
