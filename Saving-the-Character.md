@@ -112,7 +112,7 @@ Upon saving, the `player_save.json` file will contain structured data representi
     "ranged": "Shotgun"
 }
 ```
-(NOTE: as items and weapons are not fully implemented, this is based on initial assumptions formed from Collectible Interface)
+_(NOTE: as items and weapons are not fully implemented, this is based on initial assumptions formed from Collectible Interface)_
 
 This JSON structure is easy to read and parse, facilitating straightforward loading and debugging processes.
 
