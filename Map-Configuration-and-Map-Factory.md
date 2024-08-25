@@ -15,25 +15,10 @@ The `MapConfig` and `MapFactory` classes are designed to provide a flexible and 
 Using the `MapFactory` class is straightforward. After loading the map data, you can easily access room connections, player start location, and other map-specific data. Here’s an example:
 
 ```java
-public class MapFactory {
-    public static List<int[]> getRoomConnections(String room) {
-        List<String> connections = mapData.room_connections.get(room);
-        if (connections == null) {
-            throw new IllegalArgumentException("Room"+ room +"doesn't exist or has no connections");
-        }
-        List<int[]> roomConnections = new ArrayList<>();
-        for (String connection : connections) {
-            //Splitting the room connection coordinates into a list of [x,y]
-            //coordinates
-            String[] parts = connection.split("_");
-            int[] coordinates = new int[]{Integer.parseInt(parts[0]), Integer.parseInt(parts[1])};
-            roomConnections.add(coordinates);
-        }
-        return roomConnections;
-    }
-}
+    MapFactory.getRoomConnections("0_0");
 ```
 
+This would return the list of rooms that the input room (0_0) is connected to from the data inside the json file. 
 ## Map Seed
 
 The map seed is a key component of procedural generation, allowing the game to generate maps based on a specific seed value. This ensures that the same seed will always produce the same map, providing consistency in map generation. This will be done by @CameronBadman's Random Number Generator.
