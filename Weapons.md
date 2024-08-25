@@ -1,5 +1,3 @@
-# **Weapons Overview**
-
 ## **Introduction**
 Weapons are a core component of the game, providing players with the means to engage enemies, overcome challenges, and progress through the game. This wiki page provides an overview of the weapon system, including types of weapons, key features, mechanics, and guidelines for adding or modifying weapons.
 
