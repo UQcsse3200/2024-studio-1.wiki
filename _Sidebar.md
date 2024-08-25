@@ -35,6 +35,7 @@
   <summary>Character</summary> 
 
   * [Character's Inventory Displayed](https://github.com/UQcsse3200/2024-studio-1/wiki/Character's-Inventory-Display)
+  * [Saving Character](https://github.com/UQcsse3200/2024-studio-1/wiki/Saving-the-Character)
   * [Projectiles](Projectiles)
 </details>
 
