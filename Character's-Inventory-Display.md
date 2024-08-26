@@ -31,7 +31,7 @@ The inventory display is a simple UI componentt placed in the bottom left corner
 ## Usage
 Here's a basic example of how inventory display component can be used: 
 
-```
+```Java
 Entity entity = new Entity();
 // inventory to display 
 InventoryComponent inventoryComponent = new InventoryComponent();
