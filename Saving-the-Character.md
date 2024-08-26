@@ -150,7 +150,7 @@ To ensure reliability, comprehensive testing was conducted:
 * Edge Cases: Test scenarios with missing data, empty inventories, and maximum capacity inventories were converted to ensure robustness.
 
 To view the comprehensive test plan, please read:
-[LINK TBA}
+[Test Plan for Saving Character](https://github.com/UQcsse3200/2024-studio-1/wiki/Test-Plan-for-Saving-Character-State)
 
 ## Further Reading
 
