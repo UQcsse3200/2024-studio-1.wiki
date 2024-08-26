@@ -4,11 +4,9 @@ Weapons are a core component of the game, providing players with the means to en
 ## **Weapon Types**
 Weapons in the game are categorized into 2 types:
 
-### **1. Melee Weapons**
-Close-range weapons that require the player to be in proximity to the target. Deal high damage but have limited range.
+- **Melee weapons**: close-range weapons that require the player to be in proximity to the target. Deal high damage but have limited range.
 
-### **2. Ranged Weapons**
-Weapons designed for long-distance combat. For this project, this category only contains shotguns. Higher range, lower damage than melee, includes ammo management.
+- **Ranged weapons**: Weapons designed for long-distance combat. For this project, this category only contains shotguns. Higher range, lower damage than melee, includes ammo management.
 
 ## **Weapon Features**
 ### **1. Damage**
