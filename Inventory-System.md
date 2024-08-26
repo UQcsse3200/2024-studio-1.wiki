@@ -25,13 +25,13 @@ The `Inventory` class is implemented to provide a structured way to manage the p
 ### Example Usage:
 ```java
 // Creating and using an Inventory instance
-Inventory playerInventory = new Inventory(new InventoryComponent());
+InventoryComponent ic = new InventoryComponent()
 Collectible healthPotion = new HealthPotion();
 Collectible sword = new MeleeWeapon("Sword");
 
 // Adding items to the inventory
-playerInventory.addItem(healthPotion);
-playerInventory.addItem(sword);
+playerInventory.pickup(healthPotion);
+playerInventory.pickup(sword);
 
 ```
 
