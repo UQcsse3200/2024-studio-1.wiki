@@ -1,88 +1,102 @@
 # Objective
-In the design of a game, managing in-game items such as weapons, tools, or consumable efficiently is crucial for a smooth gameplay experience. To achieve this, the project employs several key software design patterns and principles, including interfaces and the factory system.
+Efficiently managing in-game items such as weapons, tools, and consumables is crucial for a smooth gameplay experience. To achieve this, the project utilizes key software design patterns and principles, including interfaces and the factory system, ensuring flexibility, scalability, and consistent item management throughout the game.
 
 # Collectible Interface
-`com.csse3200.game.components.player.inventory.Collectible` Interface
+**`com.csse3200.game.components.player.inventory.Collectible` Interface**
 
-## Explanation of Interfaces
-**Collectible Interface**:
-The Collectible interface defines the basic properties and behaviors of any item that can be collected by the player. By using an interface, the game ensures that any collectible object, whether it's a weapon, item, or other entity, adheres to a consistent structure and can be managed uniformly within the inventory system.
+### What It Does:
+The `Collectible` interface defines a standard structure for any item that can be collected by the player, including weapons and consumable items. This uniformity allows different types of collectibles to be managed seamlessly within the inventory system, ensuring that the game can easily handle various item types without additional complexity.
 
-**Why Interfaces?**
-Flexibility: Interfaces allow different types of collectibles (items, melee weapons, ranged weapons) to be treated uniformly, enabling polymorphism.
-Extensibility: New types of collectibles can be added without modifying existing code, as long as they implement the Collectible interface.
-
-- **`Type getType()`**: Returns the type of the item, determining how it should be used by the player. Types include 'ITEM', 'MELEE_WEAPON', and 'RANGED_WEAPON'.
-- **`String getName()`**: Returns the name of the item.
-- **`Texture getIcon()`**: Returns the texture used as the item's icon.
-- **`String getSpecification()`**: Provides a string representation of the collectible item that can be parsed by the `CollectibleFactory`.
-- **`void pickup(Inventory inventory)`**: Allows the entity to pick up the item, applying any associated effects.
-- **`void drop(Inventory inventory)`**: Removes the item from the entity's inventory.
-
-**`Type` Enum**: Defines the possible types of collectibles: `ITEM`, `MELEE_WEAPON`, `RANGED_WEAPON`.
+### Why It's Implemented:
+The `Collectible` interface is implemented to provide a flexible and extensible framework for adding new items to the game. By enforcing a consistent structure, the interface supports polymorphism, allowing different item types to be treated the same way by the inventory system. This approach simplifies code maintenance and enhances the game's ability to evolve, as new items can be introduced without altering existing code.
 
 
 ---
+
 # Inventory Class
-`com.csse3200.game.components.player.inventory.Inventory` Class**
+**`com.csse3200.game.components.player.inventory.Inventory` Class**
 
-This class represents the inventory system for the player. It tracks the items the player has collected, including melee and ranged weapons.
+### What It Does:
+The `Inventory` class represents the player's inventory system, responsible for tracking and managing all the items the player has collected, including melee and ranged weapons. It serves as the central hub for item management, handling the storage, retrieval, and manipulation of items within the game.
 
-- **`Inventory(InventoryComponent component)`**: Constructs an inventory attached to a specific inventory component.
-- **`Entity getEntity()`**: Returns the entity to which this inventory is attached.
-- **`Optional<MeleeWeapon> getMelee()`**: Returns the currently held melee weapon.
-- **`void setMelee(MeleeWeapon melee)`**: Sets the currently held melee weapon and resets any previous one.
-- **`void resetMelee()`**: Resets the melee weapon to the default (empty).
-- **`Optional<RangedWeapon> getRanged()`**: Returns the currently held ranged weapon.
-- **`void setRanged(RangedWeapon ranged)`**: Sets the currently held ranged weapon and resets any previous one.
-- **`void resetRanged()`**: Resets the ranged weapon to the default (empty).
-- **`Array<Collectible> getItems()`**: Returns a list of currently collected items.
-- **`void addItem(Collectible item)`**: Adds a new item to the inventory and triggers an update event.
+### Why It's Implemented:
+The `Inventory` class is implemented to provide a structured way to manage the player's collected items, ensuring that item management is consistent and organized. By encapsulating the logic for handling various types of collectibles, this class supports smooth gameplay, enabling players to interact with their items in a predictable and intuitive manner.
+
+### Example Usage:
+```java
+// Creating and using an Inventory instance
+Inventory playerInventory = new Inventory(new InventoryComponent());
+Collectible healthPotion = new HealthPotion();
+Collectible sword = new MeleeWeapon("Sword");
+
+// Adding items to the inventory
+playerInventory.addItem(healthPotion);
+playerInventory.addItem(sword);
+
+```
 
 ---
+
 # Inventory Component
 **`com.csse3200.game.components.player.inventory.InventoryComponent` Class**
 
-This class represents a component that manages the player's inventory. It uses an `Inventory` object to track items and weapons.
+### What It Does:
+The `InventoryComponent` class acts as a manager for the player's inventory, integrating with other game components to facilitate item pickup and drop actions. It relies on an `Inventory` object to store and track items, providing methods to add or remove items from the inventory and triggering appropriate in-game events.
 
-- **`InventoryComponent()`**: Constructs a new, empty inventory component.
-- **`void pickup(Collectible item)`**: Adds an item to the inventory by calling its `pickup` method.
-- **`void drop(Collectible item)`**: Removes an item from the inventory by calling its `drop` method.
-- **`Inventory getInventory()`**: Returns the underlying `Inventory` object.
+### Why It's Implemented:
+The `InventoryComponent` class is implemented to link the inventory system directly with the player's actions and the game world. By managing how items are added to and removed from the inventory, this class ensures that the player's interactions with items are handled consistently, supporting a cohesive and immersive gameplay experience.
 
-## USAGE EXAMPLE
-```
+### Example Usage:
+```java
+// Using InventoryComponent to manage items
 InventoryComponent playerInventoryComponent = new InventoryComponent();
 Entity player = new Entity();
 player.addComponent(playerInventoryComponent);
 
-Collectible potion = new Item("Health Potion");
+Collectible potion = new HealthPotion();
+Collectible sword = new MeleeWeapon("Sword");
+
+// Picking up items
 playerInventoryComponent.pickup(potion);
+playerInventoryComponent.pickup(sword);
+
+// Dropping items
+playerInventoryComponent.drop(potion);
 ```
+
 ---
+
 # Collectible Factory
-#### **`com.csse3200.game.entities.factories.CollectibleFactory` Class**
+**`com.csse3200.game.entities.factories.CollectibleFactory` Class**
 
-This factory class is responsible for creating collectible items and converting them into entities.
+### What It Does:
+The `CollectibleFactory` class is responsible for creating instances of collectible items based on given specifications. It converts these items into game entities, allowing them to be used within the game world, whether as part of the player's inventory or as interactable objects within the environment.
 
-- **`Collectible create(String specification)`**: Creates a collectible item based on a specification string. The specification indicates the type of the item (melee, ranged, or item) and the details of the item.
-- **`Entity createCollectibleEntity(Collectible collectible)`**: Converts a collectible item into an entity with components 
+### Why It's Implemented:
+The `CollectibleFactory` class is implemented to streamline the creation and integration of collectible items into the game. By centralizing the item creation process, this factory pattern supports easy item customization and ensures that all collectibles adhere to the game's predefined standards. This approach enhances code reusability and simplifies the addition of new items to the game.
 
-## USAGE EXAMPLE
-```
+### Example Usage:
+```java
+// Creating items using CollectibleFactory
 CollectibleFactory factory = new CollectibleFactory();
 
-// Create a melee weapon collectible
+// Create and add a melee weapon collectible
 Collectible sword = factory.create("melee:Knife");
 
-// Create a ranged weapon collectible
+// Create and add a ranged weapon collectible
 Collectible bow = factory.create("ranged:shotgun");
 
-// Create a generic item collectible
+// Create and add a generic item collectible
 Collectible potion = factory.create("item:health_potion");
+
+// Convert collectibles to entities and add to the game world
+Entity swordEntity = factory.createCollectibleEntity(sword);
+Entity bowEntity = factory.createCollectibleEntity(bow);
+Entity potionEntity = factory.createCollectibleEntity(potion);
 ```
 
 ---
 
 # UML Diagram
 <img width="640" alt="image" src="https://github.com/user-attachments/assets/7ced1772-e34e-42fb-88bb-626f844ede73">
+
