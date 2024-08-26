@@ -43,3 +43,50 @@ The projectile configuration is what assigns all values for any component associ
 
     }
 The reason why the configuration and generation are separated this way is to but able to adjust all values because if there is an item that increases the hitbox of the projectile you would have to create a new factory to include this instead its possible to change the value in the configuration.
+
+# Projectile Attack Component
+Once the Factory creates and config has been passed, it creates the entity that has the following life cycle:
+## 1. Instantiation - creation of the projectile
+    public void create() {
+        combatStats = entity.getComponent(CombatStatsComponent.class);
+        hitboxComponent = entity.getComponent(HitboxComponent.class);
+        entity.getEvents().addListener("collisionStart", this::onCollisionStart);
+    }
+This method after creating the component listens for a collision event.
+
+## 2. Movement - Traveling linearly
+    public ProjectileAttackComponent(Vector2 direction, Vector2 speed) {
+        this.targetLayer = PhysicsLayer.NPC; // Default target layer, update as needed
+
+        // Initialize the projectile movement component
+        ProjectileMovementTask movementComponent = new ProjectileMovementTask(direction, speed);
+        this.entity.addComponent(movementComponent);
+    }
+This Method sets the layer for the projectile and additionally sets the direction and speed
+
+## 3. Collision - When The projectile collides it sends an event registering the hit
+    private void onCollisionStart(Fixture me, Fixture other) {
+        if (hitboxComponent.getFixture() != me) {
+            return; // Not our hitbox
+        }
+
+        if (!PhysicsLayer.contains(targetLayer, other.getFilterData().categoryBits)) {
+            return; // Not our target
+        }
+
+        Entity target = ((BodyUserData) other.getBody().getUserData()).entity;
+        CombatStatsComponent targetStats = target.getComponent(CombatStatsComponent.class);
+
+        if (targetStats != null) {
+            targetStats.hit(combatStats);
+        }
+
+        entity.getComponent(TextureRenderComponent.class).dispose();
+        entity.dispose();
+    }
+
+Check if there are any collision events and if a collision event is heard is it relevant to the projectile if not ignore.
+Otherwise register a hit on the other entity and dispose of the projectile.
+
+4. Disposal - When the projectile collides it is disposed after the hit is registered
+As seen in the code block above the entity is disposed at the end.
