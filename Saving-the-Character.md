@@ -13,7 +13,7 @@ The saving system is composed of three primary  components that work together to
 
 These components are designed with modularity and scalability in mind, allowing for easy extension and maintenance as the game's features evolve.
 
-## Components Breakdown
+# Components Breakdown
 ### PlayerConfig class
 **Purpose**:
 This class serves as a data model that encapsulates all necessary information about the player's state that needs to be saved. It includes attributes such as health, base attack, collected items and equipped weapons.
@@ -71,7 +71,7 @@ The `PlayerConfigGenerator` is responsible for extracting the current state from
 
 ---
 
-### Usage
+# Usage
 
 Implementing and utilizing the saving system in the game involves straightforward steps:
 
@@ -96,7 +96,7 @@ While loading functionality is not covered in this task, a complementary service
 
 ---
 
-### Example Output
+# Example Output
 
 Upon saving, the `player_save.json` file will contain structured data representing the player's state. An example content of the JSON file might look like:
 
@@ -143,6 +143,14 @@ Additional player attributes can be easily incorporated into the `PlayerConfig` 
 The implementation includes checks to handle cases where certain components might be missing from the player entity. This ensures that the save operation does not fail unexpectedly and provides default values where appropriate.
 
 ---
+# Testing And Validation
+To ensure reliability, comprehensive testing was conducted:
+* Unit Tests: JUnit4 testing was used to validate each component individually, ensuring correct data storage.
+* Integration Tests: Testing of file writing was unable to be tested in sprint 1 as gds files are not configured properly in test environment and mock testing is not covered yet.
+* Edge Cases: Test scenarios with missing data, empty inventories, and maximum capacity inventories were converted to ensure robustness.
+
+To view the comprehensive test plan, please read:
+[LINK TBA}
 
 ## Further Reading
 
