@@ -99,3 +99,6 @@ Entity potionEntity = factory.createCollectibleEntity(potion);
 
 # UML Diagram
 <img width="640" alt="image" src="https://github.com/user-attachments/assets/7ced1772-e34e-42fb-88bb-626f844ede73">
+
+# Testing and Validation
+to test the validity and reliability of this class, unit testing was conducted to ensure effective functionality. [Test Plans for Inventory System](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-Plan-for-Inventory-system) describes the steps taken and scenarios that were considered while testing for this component.
