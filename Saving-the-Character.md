@@ -154,23 +154,13 @@ To view the comprehensive test plan, please read:
 
 ## Further Reading
 
-For more information and deeper understanding, consider exploring the following resources:
-
-- **Java Serialization and Deserialization**:
-  - [Java Object Serialization](https://docs.oracle.com/javase/8/docs/platform/serialization/spec/serial-arch.html)
-  - [Jackson Library for JSON Processing](https://github.com/FasterXML/jackson)
-  
+For more information and deeper understanding, consider exploring the following resources:  
 - **LibGDX File Handling**:
-  - [LibGDX File Handling Documentation](https://libgdx.com/wiki/file-handling/files)
+  - [LibGDX File Handling Documentation](https://libgdx.com/wiki/file-handling)
   
 - **Design Patterns**:
   - [Factory Pattern](https://refactoring.guru/design-patterns/factory-method)
   - [Singleton Pattern](https://refactoring.guru/design-patterns/singleton)
-  
-- **Game State Management**:
-  - [Game Programming Patterns - State](http://gameprogrammingpatterns.com/state.html)
-  - [Managing Game States in Game Development](https://www.gamedeveloper.com/programming/managing-game-states-in-game-development)
-
 ---
 
 ## Conclusion
