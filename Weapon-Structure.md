@@ -28,3 +28,5 @@
 - `Entity createKnifeEntity()`: create concrete knife entity.
 
 ## UML Diagram
+
+![UML Diagram](https://github.com/user-attachments/assets/981b6b05-0659-43a9-8705-64b6e16bd283)
