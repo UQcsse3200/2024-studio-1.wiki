@@ -80,6 +80,9 @@ Collectible potion = factory.create("item:health_potion");
 Entity swordEntity = factory.createCollectibleEntity(sword);
 Entity bowEntity = factory.createCollectibleEntity(bow);
 Entity potionEntity = factory.createCollectibleEntity(potion);
+
+// Or do them both in one step
+Entity knifeEntity = factory.createCollectibleEntity("melee:Knife");
 ```
 
 ---
