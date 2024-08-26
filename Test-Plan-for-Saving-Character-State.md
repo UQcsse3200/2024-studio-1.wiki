@@ -7,6 +7,15 @@ The purpose of this test plans to valid the functionality of saving character in
 * **Objects Used**:
 `Entity` class representing the player, `InventoryComponent` and `CombatStatsComponent` representing the player's inventory and combat stats. `PlayerConfigGenerator` class under test.
 
+# SetUp() Method
+
+The `setUp()` method initializes key components before each test case, ensuring a consistent and clean test environment. 
+
+- **Player Entity (`player`)**: A new `Entity` instance is created, representing the player.
+- **InventoryComponent (`inventoryComponent`)**: Manages the player's inventory, crucial for testing item and weapon saving.
+- **CombatStatsComponent (`statsComponent`)**: Stores the player's health and attack stats, initialized with default values.
+
+
 # Test Cases
 ## 1. **Test Case 1: Initialization with Default Player Attributes**
    - **Objective:** Validate that the `PlayerConfigGenerator` correctly saves the player's state.
