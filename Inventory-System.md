@@ -22,19 +22,6 @@ The `Inventory` class represents the player's inventory system, responsible for 
 ### Why It's Implemented:
 The `Inventory` class is implemented to provide a structured way to manage the player's collected items, ensuring that item management is consistent and organized. By encapsulating the logic for handling various types of collectibles, this class supports smooth gameplay, enabling players to interact with their items in a predictable and intuitive manner.
 
-### Example Usage:
-```java
-// Creating and using an Inventory instance
-InventoryComponent ic = new InventoryComponent()
-Collectible healthPotion = new HealthPotion();
-Collectible sword = new MeleeWeapon("Sword");
-
-// Adding items to the inventory
-playerInventory.pickup(healthPotion);
-playerInventory.pickup(sword);
-
-```
-
 ---
 
 # Inventory Component
