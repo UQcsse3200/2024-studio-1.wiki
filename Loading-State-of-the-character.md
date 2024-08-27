@@ -75,9 +75,9 @@ To load the player's state during game initialization, the following steps are p
 ```
 Entity player = PlayerFactory.createPlayer();
 ```
-
 This code will create a player entity that reflects the saved state stored in player_save.json.
 
 # UML Diagram
+![Untitled Diagram drawio (8)](https://github.com/user-attachments/assets/7d6b98eb-0e80-4234-a37f-1f59ced3e0c5)
 # Testing and Validation
 A testing planning is created to ensure the functionality of the loading system. Testing Planning for Loading system describes the steps taken and scenarios that were considered while testing for this component.
