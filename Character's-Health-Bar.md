@@ -28,6 +28,7 @@ player.addComponent(new PlayerHealthDisplay());
 This example shows how to attach `PlayerHealthDisplay` component to a player entity with `CombatStatComponent`. The health bar will automatically display and update as the player's health changes.
 
 ## UML Diagram
+<img width="462" alt="image" src="https://github.com/user-attachments/assets/ba3c92b9-dd2b-4e76-91e5-75c038205ec0">
 
 
 ## Behind The Scenes 
