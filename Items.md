@@ -6,7 +6,7 @@ Items objects spawn on the level, and can be 'picked up' by the player. 'Picking
 ### Medkits/Bandages
 Medkits and bandages are items that increase the player's health by 100 and 20 respectively. A cap is made on the health so that these health boost items can only increase the player's health to a maximum of 100. 
 ### Shield potion
-The Shield potion is an item that grants the player temporary immunity against damage. The shield protects the player from taking two hits, after which, the shield is 'broken' and the player loses immunity. 
+The shield potion is an item that grants the player temporary immunity against damage. The shield protects the player from taking two hits, after which, the shield is 'broken' and the player loses immunity. 
 ### Energy drink
 The Energy drink is an item that when picked up by the player, immediately increases the speed of the player by a set value. The effect of this item lasts the duration of the whole level. 
 ### Usable items vs Buff items
