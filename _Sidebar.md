@@ -64,6 +64,9 @@
 <details>
   <summary>Projectile</summary>
 
+*[Weapon Overview](https://github.com/UQcsse3200/2024-studio-1/wiki/Projectile)
+
+
 </details>
 
 <details>
