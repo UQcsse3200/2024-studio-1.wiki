@@ -2,7 +2,7 @@ The purpose of this plan is to test the basic functionality of all four items, t
 
 # Test Environment
 * **Framework:** JUnit 4
-* **Objects Used:**  
+
 
 # Test Cases - Testing 'get()' methods of all items
 ### 1. Retrieving name of the item
