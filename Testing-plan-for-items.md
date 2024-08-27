@@ -1,10 +1,10 @@
-## Testing that methods of the `Collectible` interface are working, and the classes that extend from it can use the methods correctly
-**What is to be tested:** The 'get()' methods such as `getType()`, `getSpecification()`, `getName()`, `getIcon()`
+## Testing all 'get()' methods of classes that extend from the `UsableItem` class
+**Which classes will be tested/how:** Implement JUnit tests for `ShieldPotion`, `MedKit`, `Bandage` classes
 
-**What will be tested/how:** Implement JUnit tests for `EnergyDrink`, `ShieldPotion`, `MedKit`, `Bandage` classes
-
-**Still to do:** Test the `pickup()` and `drop()` methods of the `Collectible` interface
+**What is to be tested:** Methods such as `getType()`, `getSpecification()`, `getName()`, `getIcon(), `getItemSpecification()`
 
 
-## 
+## Testing all 'get()' methods of classes that extend from the 'BuffItem' class
+**Which classes will be tested/how:** Implement JUnit tests for `EnergyDrink` class
 
+**What is to be tested:** Methods such as `getType()`, `getSpecification()`, `getName()`, `getIcon(), `getBuffSpecification()`
