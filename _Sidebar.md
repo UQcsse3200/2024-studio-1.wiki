@@ -39,9 +39,10 @@
   * [Character's Inventory On Display](https://github.com/UQcsse3200/2024-studio-1/wiki/Character's-Inventory-Display)
   * [Character's Inventory System](https://github.com/UQcsse3200/2024-studio-1/wiki/Inventory-System)
   * [Character's HealthBar](https://github.com/UQcsse3200/2024-studio-1/wiki/Character's-Health-Bar)
-  * [Projectiles](Projectiles)
   * [Saving Character](https://github.com/UQcsse3200/2024-studio-1/wiki/Saving-the-Character)
   * [Player-(and-other-NPC)-invincibility-frames](https://github.com/UQcsse3200/2024-studio-1/wiki/Player-(and-other-NPC)-invincibility-frames)
+  * [Test Plan for Inventory System](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-Plan-for-Inventory-system)
+  * [Test Plan for Saving Character State](https://github.com/UQcsse3200/2024-studio-1/wiki/Test-Plan-for-Saving-Character-State)
 </details>
 
 
