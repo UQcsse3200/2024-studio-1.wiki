@@ -1,6 +1,8 @@
 The purpose of this plan is to test the basic functionality of all four items, through testing of the their 'get()' methods extending from the `Collectible` class. This includes getting the specification and name. 
 
 # Test Environment
+* **Framework:** JUnit 4
+* **Objects Used:**  
 
 
 
