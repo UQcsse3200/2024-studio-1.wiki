@@ -63,7 +63,7 @@
   * [Items overview](https://github.com/UQcsse3200/2024-studio-1/wiki/Items)
   * [Items structure](https://github.com/UQcsse3200/2024-studio-1/wiki/Items-structure)
   * [Player interaction with item](https://github.com/UQcsse3200/2024-studio-1/wiki/Player-interaction-with-item)
-  * [Buff item](https://github.com/UQcsse3200/2024-studio-1/wiki/Buffs)
+  * [Testing plan for items](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-plan-for-items)
 </details>
 
 ## User Guide
