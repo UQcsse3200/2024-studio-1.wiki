@@ -23,13 +23,20 @@ The `ChargeTask` class is responsible for making an animal charge towards a spec
 **Usage:**
 ```java
 ChargeTask chargeTask = new ChargeTask(target);
-animal.setTask(chargeTask);
+animal.addTask(chargeTask);
 ```
 
 ### ChaseTask
 
+**Purpose:** 
+The `ChaseTask` class is responsible for making an animal chase a given entity. Unlike the `ChargeTask` task, `ChaseTask` will continue to update the given target's location, meaning it will follow the targets current location.
 
 ### WanderTask
 
+**Purpose:**  
+The `WanderTask` class makes animals move in random directions for a given distance, followed by waiting for a given amount of time. After this the entity will continue to move.
 
 ### StraightWanderTask
+
+**Purpose:**  
+The `StraightWanderTask` class causes the animal to move in a straight line until it encounters an obstacle, at which point it will adjust its direction and continue wandering.
