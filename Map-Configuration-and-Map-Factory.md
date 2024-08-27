@@ -4,7 +4,7 @@ The `MapConfig` and `MapFactory` classes are designed to provide a flexible and 
 
 - **MapConfig Class**: This class defines the structure of the map configuration, including room connections, player start location, seed, and map size. The `MapConfig` class acts as a blueprint for the map, storing essential data that the game engine uses to render the map and manage gameplay.
   
-- **MapFactory Class**: The `MapFactory` class handles the loading of map data from a JSON configuration file and provides methods to retrieve specific map details such as room connections, item locations, and animal indices. It ensures that the map is correctly initialised and accessible throughout the game. The `FileLoader` class with the readClass method provided in the game engine help in loading the data from the json file into the `MapConfig` class as highlighted below. 
+- **MapFactory Class**: The `MapFactory` class handles the loading of map data from a JSON configuration file and provides methods to retrieve specific map details such as room connections, item locations, and animal indices. It ensures that the map is correctly initialised and accessible throughout the game. The `FileLoader` class with the readClass method provided in the game engine help in loading the data from the json file into the `MapConfig` class as highlighted below. Furthermore when a json file path isn't provided it loads the map data from the Map generator created by @CameronBadman.
 
 ```java 
  public static final MapConfigs mapData = FileLoader.readClass(MapConfigs.class, "configs/map.json");
