@@ -14,7 +14,7 @@ The purpose of this plan is to test the basic functionality of all four items, t
 ### 2. Retrieving the specific specification of the item
 * **Purpose:** To verify that the specific specification of the item is correctly returned
 * **Test methods**: `testGetItemSpecification()` and `getItemSpecificatonTest()`
-* **Expected outcome**: The string retrieved using the `getItemSpecification()` and `getBuffSpecification()`method should correctly return the specification associated with item (but not the full specification, which has a ":")
+* **Expected outcome**: The string retrieved using the `getItemSpecification()` and `getBuffSpecification()`method should correctly return the specification associated with item (eg. "bandage")
 
 
 ### 3. Retrieving the full specification of the item
