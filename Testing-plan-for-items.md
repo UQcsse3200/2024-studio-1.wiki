@@ -5,21 +5,19 @@ The purpose of this plan is to test the basic functionality of all four items, t
 * **Objects Used:**  
 
 # Test Cases
-1. Retrieving name of the item
+### 1. Retrieving name of the item
 * **Purpose:** To verify that the name of the specific item is correctly returned
 * **Test methods**: `testGetName()` and `getNameTest()`
 * **Expected outcome**: The name retrieved using the `getName()` method should correctly return the name of the item
 
 
-2. Retrieving the specific specification of the item
+### 2. Retrieving the specific specification of the item
 * **Purpose:** To verify that the specific specification of the item is correctly returned
 * **Test methods**: `testGetItemSpecification()` and `getItemSpecificatonTest()`
 * **Expected outcome**: The string retrieved using the `getItemSpecification()` and `getBuffSpecification()`method should correctly return the specification associated with item (but not the full specification, which has a ":")
 
 
-***
-
-3. Retrieving the full specification of the item
+### 3. Retrieving the full specification of the item
 * **Purpose:** To verify that the full specification of the item is correctly returned
 * **Test methods**: `testGetSpecification()` and `getSpecificationTest()`
 * **Expected outcome**: The string retrieved using the `getSpecification()` method should correctly return the full specification associated with item. For example, "item:bandage"
