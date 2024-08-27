@@ -1,3 +1,1 @@
-# Energy drink
-
 ## Header
