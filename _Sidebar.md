@@ -57,6 +57,7 @@
 
 <details>
   <summary>Items</summary>
+
   * [Energy Drink item](https://github.com/UQcsse3200/2024-studio-1/wiki/Energy-Drink)
 </details>
 
