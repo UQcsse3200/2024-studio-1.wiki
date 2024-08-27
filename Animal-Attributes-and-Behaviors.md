@@ -17,9 +17,11 @@ Some snakes may be trained to assist the facility staff, making them more intell
 Powerful and heavily armored, dinosaurs are immune to most ranged attacks, requiring the player to use melee weapons to defeat them.
 Gorillas have devastating close-range AOE damage that have a charge up time that can quickly deplete the player's health if they don't escape it’s attack range during the attack charge time 
 Their size and strength allow them to smash through certain environmental obstacles, opening up new pathways for the player to explore.
-* ### Crocodile :
+* ### Crocodiles:
 Stationary and if player gets too close then it one shot bites 
 Crocodiles are resilient to most melee attacks, requiring the player to use ranged weapons or specific tactics to effectively take them down.
+* ### Dogs:
+Dogs are characterised by their fast charges towards the player and relentless pursuit. While not engaged with the player, they wander around a point at a regular speed, while watching for any player that gets too close. They have medium health and damage.
 * ### Final Boss (Minotaur):
 The final boss of the game, minotaur is a terrifying hybrid creature that combines the traits of multiple animal types.
 It will possess a variety of powerful attacks and abilities, such as ranged projectiles, area-of-effect attacks, or call the other animals to assist it. 
