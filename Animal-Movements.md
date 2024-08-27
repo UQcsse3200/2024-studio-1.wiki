@@ -24,7 +24,7 @@ The `ChargeTask` class is responsible for making an animal charge towards a spec
 ```java
 ChargeTask chargeTask = new ChargeTask(target);
 animal.setTask(chargeTask);
-```java
+```
 
 ### ChaseTask
 
