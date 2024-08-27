@@ -9,24 +9,45 @@ The purpose of this plan is to test the basic functionality of Inventory System 
 
 # Test Cases
 
-## 1. **Test Case 1: Pickup Melee Weapon**
-   - **Objective:** Verify that a melee weapon can be picked up and retrieved correctly.
-   - **Setup:**
-     - A player entity is created with an `InventoryComponent`.
-     - A `MeleeWeapon` instance is created with specific attributes.
-     - The melee weapon is picked up using the pickup() method of `InventoryComponent`.
-   - **Expected Outcome:**
-     - The `InventoryComponent` should contain the melee weapon after pickup.
-     - The weapon retrieved from the inventory should match the one added.
+1. **Entity Association Test**
+   - **Purpose**: Verify that the entity associated with the `InventoryComponent` is correctly linked with the underlying `Inventory`.
+   - **Test Method**: `testEntityIsSame()`
+   - **Expected Outcome**: The entity in the `InventoryComponent` should match the entity retrieved from the `Inventory`.
 
-## 2. **Test Case 2: Reset Melee Weapon**
-   - **Objective:** Ensure that the melee weapon can be reset correctly in the inventory.
-   - **Setup:**
-     - A player entity with an `InventoryComponent` and a picked-up melee weapon.
-     - Call `resetMelee()` on `InventoryComponent` to remove the melee weapon.
-   - **Expected Outcome:**
-     - The inventory should be empty for melee weapons after the reset.
+2. **Empty Weapons Test**
+   - **Purpose**: Confirm that a newly created `InventoryComponent` starts with empty melee and ranged weapon slots.
+   - **Test Method**: `testWeaponsAreEmpty()`
+   - **Expected Outcome**: Both melee and ranged weapon slots in the inventory should be empty upon initialization.
 
+3. **Empty Items Test**
+   - **Purpose**: Ensure that the items list in the inventory is empty upon the creation of a new `InventoryComponent`.
+   - **Test Method**: `testItemsAreEmpty()`
+   - **Expected Outcome**: The items list should be empty in the newly initialized `InventoryComponent`.
+
+4. **Melee Weapon Pickup Test**
+   - **Purpose**: Validate that a melee weapon can be picked up and correctly stored in the inventory.
+   - **Test Method**: `testPickupMelee()`
+   - **Expected Outcome**: The melee weapon slot should contain the picked-up melee weapon.
+
+5. **Ranged Weapon Pickup Test**
+   - **Purpose**: Verify that a ranged weapon can be picked up and stored in the inventory.
+   - **Test Method**: `testPickupRanged()`
+   - **Expected Outcome**: The ranged weapon slot should contain the picked-up ranged weapon.
+
+6. **Ranged Weapon Drop Test**
+   - **Purpose**: Ensure that a ranged weapon can be dropped from the inventory and that it triggers the correct behavior.
+   - **Test Method**: `testRangedDrop()`
+   - **Expected Outcome**: The ranged weapon should be removed from the inventory after being dropped, and a `TestException` should be thrown to confirm the drop logic.
+
+7. **Melee Weapon Drop Test**
+   - **Purpose**: Verify that a melee weapon can be dropped from the inventory and triggers the correct behavior.
+   - **Test Method**: `testMeleeDrop()`
+   - **Expected Outcome**: The melee weapon should be removed from the inventory after being dropped, and a `TestException` should be thrown to confirm the drop logic.
+
+8. **Item Addition Test**
+   - **Purpose**: Validate that an item, such as a `MedKit`, can be added to the inventory.
+   - **Test Method**: `testItemAdded()`
+   - **Expected Outcome**: The inventory should contain the added item, confirming that item pickup is functioning correctly.
 
 # Conclusion
 This test plan provides comprehensive coverage of the `InventoryComponent` functionality, ensuring that the class correctly handles picking up, retrieving, and resetting melee weapons.
