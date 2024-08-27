@@ -29,7 +29,7 @@ The inventory display is a simple UI componentt placed in the bottom left corner
 
 ### After collecting some items: 
 <img width="1198" alt="image" src="https://github.com/user-attachments/assets/5d81d1e4-0f89-4cce-a315-8381876b70e9">
-(NOTE: This design is initial design and is to be enhanced in later sprints after considering the maps and menus
+(NOTE: This design is initial design and is to be enhanced in later sprints after considering the maps and menus)
 
 ## Usage
 Here's a basic example of how inventory display component can be used: 
