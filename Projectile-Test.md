@@ -38,6 +38,8 @@ The `ProjectileAttackComponentTest` class uses JUnit 5 framework and integrates 
 - **Entity createTarget()**
     - **Description**: Creates and returns a new target entity configured with health and a physics component, designed to interact with the projectile.
 
+---
+
 ## ProjectileActionsTest
 
 `ProjectileActionsTest` is a unit test class focused on validating the behavior of the `ProjectileActions` component. The tests ensure that projectiles move correctly in specified directions and at expected speeds during the game.
