@@ -1,6 +1,6 @@
 # Beast Breakout
 Beast Breakout  is a [top-down](https://en.wikipedia.org/wiki/Video_game_graphics#Top-down_perspective) [dungeon crawler](https://en.wikipedia.org/wiki/Dungeon_crawl) game, presented using [two-dimensional sprites](https://en.wikipedia.org/wiki/Sprite_(computer_graphics)), 
-in which the player controls an unnamed [character](Player.md) in a non-specific "facility".
+in which the player controls an unnamed [character](Player) in a non-specific "facility".
 
 ## Gameplay
 The game's mechanics and presentation is similar to the dungeons of [The Binding of Isaac](https://en.wikipedia.org/wiki/The_Binding_of_Isaac_(video_game)), while incorporating random, [procedurally-generated](https://en.wikipedia.org/wiki/Procedural_generation) levels in the manner of a [roguelike](https://en.wikipedia.org/wiki/Roguelike) game.
