@@ -34,10 +34,11 @@
 <details>
   <summary>Character</summary> 
 
+  * [Character Animations](https://github.com/UQcsse3200/2024-studio-1/wiki/Character-Animations)
   * [Character's Inventory On Display](https://github.com/UQcsse3200/2024-studio-1/wiki/Character's-Inventory-Display)
-  * [Saving Character](https://github.com/UQcsse3200/2024-studio-1/wiki/Saving-the-Character)
   * [Character's Inventory System](https://github.com/UQcsse3200/2024-studio-1/wiki/Inventory-System)
   * [Projectiles](Projectiles)
+  * [Saving Character](https://github.com/UQcsse3200/2024-studio-1/wiki/Saving-the-Character)
 </details>
 
 <details>
