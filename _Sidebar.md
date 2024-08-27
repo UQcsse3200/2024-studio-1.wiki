@@ -64,7 +64,7 @@
 <details>
   <summary>Projectile</summary>
 
-<details>
+</details>
 
 <details>
   <summary>Items</summary>
