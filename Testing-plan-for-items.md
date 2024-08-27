@@ -1,4 +1,4 @@
-The purpose of this plan is to test the basic functionality of all four items, through testing of the their 'get()' methods extending from the `UsableItem` and `BufItem` classes, as well as testing methods that are unique to each item. 
+The purpose of this plan is to test the basic functionality of all four items, through testing of the their 'get()' methods extending from the `UsableItem` and `BufItem` classes, as well as testing methods that 'apply to' or 'affect' the player. Such methods are unique to each item. 
 
 # Test Environment
 * **Framework:** JUnit 4
@@ -28,6 +28,7 @@ The purpose of this plan is to test the basic functionality of all four items, t
 * **Test methods**: `getTypeTest()` in EnergyDrinkTest
 * **Expected outcome**: The Type returned by this method should be the Type.BUFF_ITEM
 
+# Test Cases - Testing methods that 'apply to' or 'affect' the player
 
 
 
