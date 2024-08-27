@@ -22,8 +22,7 @@ The `ChargeTask` class is responsible for making an animal charge towards a spec
 
 **Usage:**
 ```java
-AITaskComponent aicomponent = new AITaskComponent()
-                              .addTask(chargeTask);
+AITaskComponent aicomponent = new AITaskComponent().addTask(ChargeTask);
 ```
 
 ### ChaseTask
@@ -31,12 +30,27 @@ AITaskComponent aicomponent = new AITaskComponent()
 **Purpose:** 
 The `ChaseTask` class is responsible for making an animal chase a given entity. Unlike the `ChargeTask` task, `ChaseTask` will continue to update the given target's location, meaning it will follow the targets current location.
 
+**Usage:**
+```java
+AITaskComponent aicomponent = new AITaskComponent().addTask(ChaseTask);
+```
+
 ### WanderTask
 
 **Purpose:**  
 The `WanderTask` class makes animals move in random directions for a given distance, followed by waiting for a given amount of time. After this the entity will continue to move.
 
+**Usage:**
+```java
+AITaskComponent aicomponent = new AITaskComponent().addTask(WanderTask);
+```
+
 ### StraightWanderTask
 
 **Purpose:**  
 The `StraightWanderTask` class causes the animal to move in a straight line until it encounters an obstacle, at which point it will adjust its direction and continue wandering.
+
+**Usage:**
+```java
+AITaskComponent aicomponent = new AITaskComponent().addTask(StraightWanderTask);
+```
