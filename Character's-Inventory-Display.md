@@ -38,7 +38,7 @@ InventoryComponent inventoryComponent = new InventoryComponent();
 entity.addComponent(new PlayerInventoryDisplay(new inventoryComponent);
 ```
 ## UML DIAGRAM for this class
-<img width="731" alt="image" src="https://github.com/user-attachments/assets/427df004-2680-4c24-aed3-c07c6a68548f">
+<img width="617" alt="image" src="https://github.com/user-attachments/assets/dc32dda0-99d7-4789-816d-140b356b38f5">
 
 ## Behind the Scenes
 ### Why a Table-Based UI? 
