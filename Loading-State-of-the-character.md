@@ -78,6 +78,6 @@ Entity player = PlayerFactory.createPlayer();
 This code will create a player entity that reflects the saved state stored in player_save.json.
 
 # UML Diagram
-![Untitled Diagram drawio (8)](https://github.com/user-attachments/assets/7d6b98eb-0e80-4234-a37f-1f59ced3e0c5)
+![Untitled Diagram drawio (9)](https://github.com/user-attachments/assets/81c68d6c-c2d9-4b86-88bb-e48b556875f3)
 # Testing and Validation
 A testing planning is created to ensure the functionality of the loading system. Testing Planning for Loading system describes the steps taken and scenarios that were considered while testing for this component.
