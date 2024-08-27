@@ -11,10 +11,11 @@ Upon receiving events that affect the character, the corresponding animation sho
 The <code>PlayerAnimationController</code> class has been implemented for handling all the player animations. This helps organise and manage every animation relevant to the player. The class is used to listen and respond to the triggered events, by starting or stopping the relevant animations.<br>
 
 ### KeyboardPlayerInput class
-This class is an existing input handler for keyboard and touch input. Primarily for the player animation, this class has been updated to include the necessary event triggers for the <code>PlayerAnimationController</code> class to handle. The function <code>getDirection(Vector2 vector)</code> was implemented to convert the <code>Vector2</code> type to a simplified <code>String</code> for easy referral. This is then used in the <code>triggerWalkEvent()</code> function, which has been updated to trigger "walkLeft", "walkUp", "walkRight" and "walkDown" events upon receiving the walkDirection.
+This class is an existing input handler for keyboard and touch input. <br>
+Primarily for the player animation, this class has been updated to include the necessary event triggers for the <code>PlayerAnimationController</code> class to handle. The function <code>getDirection(Vector2 vector)</code> was implemented to convert the <code>Vector2</code> direction to a simplified <code>String</code> for easy referral. This is then used in the <code>triggerWalkEvent()</code> function, which has been updated to trigger "walkLeft", "walkUp", "walkRight" and "walkDown" events upon receiving the walkDirection.
 
 ### PlayerFactory class
-This class creates the player entity. In regard to the player animation, a <code>AnimationRenderComponent</code> object has been added, which is used to add all the player animations from the <code>player.atlas</code> file. This provides the player entity with all the animations, which the <code>PlayerAnimationController</code> class then controls.
+This is an existing class that creates the player entity. <br> In regard to the player animation, a <code>AnimationRenderComponent</code> object has been added, which is used to add all the player animations from the <code>player.atlas</code> file. This provides the player entity with all the animations, which the <code>PlayerAnimationController</code> class then controls.
 
 ## Example of this on GUI
 #### The following is the character's animation in the idle state: <br>
@@ -38,7 +39,7 @@ An overview of how the PlayerAnimationController interacts with the other classe
 The player animation should be contained within a png file, and the associated atlas file needs to be generated.
 *Note: To set up the animations, refer to* [Animations](https://github.com/UQcsse3200/2024-studio-1/wiki/Animations).<br>
 
-#### The following is an example of how the walk left animation is set up.<br>
+The following is an example of how the walk left animation is set up.<br>
 #### ***Within the PlayerFactory:***
 The "walk-left" animation needs to be added to the player factory. Since walking is a repeated animation, the PlayMode is set to LOOP.
 ```
