@@ -32,7 +32,7 @@
 
 ## UML Diagram
 
-![UMLDiagram_Statistics](https://github.com/user-attachments/assets/ae56a378-4d88-4d8a-b8c9-f1aed90e5051)
+![UML_Statistics](https://github.com/user-attachments/assets/4f638772-87f3-4a21-98a5-b2aef775560e)
 
 ## Usage Example
 
