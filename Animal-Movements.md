@@ -1,8 +1,8 @@
-# Animal Movement in [Your Application Name]
+# Animal Movement
 
 ## Introduction
 
-In [Your Application Name], animal movement is controlled by various task classes that dictate different types of behavior. These classes allow animals to exhibit complex and varied movement patterns, enhancing the realism and interactivity of the environment.
+In our game, animal movement is controlled by various task classes that dictate different types of behaviour. These classes allow animals to exhibit complex and varied movement patterns, enhancing the realism and interactivity of the environment.
 
 This page provides an overview of the primary movement tasks available in the application, including `ChargeTask`, `ChaseTask`, `StraightWanderTask`, and `WanderTask`.
 
