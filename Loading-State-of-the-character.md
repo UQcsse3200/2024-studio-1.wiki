@@ -72,7 +72,9 @@ To load the player's state during game initialization, the following steps are p
 
 **Example:**
 
-`Entity player = PlayerFactory.createPlayer();`
+```
+Entity player = PlayerFactory.createPlayer();
+```
 
 This code will create a player entity that reflects the saved state stored in player_save.json.
 
