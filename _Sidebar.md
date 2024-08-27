@@ -67,7 +67,7 @@
   * [Projectile Overview](https://github.com/UQcsse3200/2024-studio-1/wiki/Projectile)
   * [Projectile Structure](https://github.com/UQcsse3200/2024-studio-1/wiki/Projectile-Structure)
   * [Projectile Actions](https://github.com/UQcsse3200/2024-studio-1/wiki/ProjectileActions)
-  * [Projectile Attack] (https://github.com/UQcsse3200/2024-studio-1/wiki/Projectile-Attack)
+  * [Projectile Attack](https://github.com/UQcsse3200/2024-studio-1/wiki/Projectile-Attack)
 
 
 
