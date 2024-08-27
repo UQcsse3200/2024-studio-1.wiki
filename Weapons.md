@@ -11,18 +11,15 @@ Weapons in the game are categorized into 2 types:
 ## **Weapon Features**
 ### **1. Damage**
 - **Description:** The amount of health a weapon can remove from an enemy.
-- **Factors:** Base damage
 
 ### **2. Range**
 - **Description:** The effective distance within which the weapon can hit a target.
-- **Factors:** Maximum range, spread (for ranged weapons).
 
 ### **3. Fire Rate**
-- **Description:** The speed at which a weapon can be used or fired.
-- **Factors:** Rounds per second (RPS), reload time.
+- **Description:** The speed at which a weapon can be used or fired in rounds per second.
 
 ### **4. Ammo**
-- **Description:** 
+- **Description:** Only for ranged weapon, indicate how many shots the player can fire consecutively before reloading.
 
 ## **Weapon Mechanics**
 ### **1. Weapon Equip**
