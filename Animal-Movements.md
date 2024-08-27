@@ -22,8 +22,7 @@ The `ChargeTask` class is responsible for making an animal charge towards a spec
 
 **Usage:**
 ```java
-ChargeTask chargeTask = new ChargeTask(target);
-animal.addTask(chargeTask);
+AITaskComponent aicomponent = new AITaskComponent().addTask(chargeTask);
 ```
 
 ### ChaseTask
