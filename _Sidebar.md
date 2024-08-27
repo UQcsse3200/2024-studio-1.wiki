@@ -55,10 +55,13 @@
   * [Testing Planning for Weapon Factory](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-Planning-for-Weapon-Factory)
 </details>
 
-<details>
+<details>https://github.com/UQcsse3200/2024-studio-1/wiki/Player-interaction-with-item
   <summary>Items</summary>
 
-  * [Energy Drink item](https://github.com/UQcsse3200/2024-studio-1/wiki/Energy-Drink)
+  * [Items overview](https://github.com/UQcsse3200/2024-studio-1/wiki/Items)
+  * [Items structure](•	https://github.com/UQcsse3200/2024-studio-1/wiki/Items-structure)
+  * [Player interaction with item](https://github.com/UQcsse3200/2024-studio-1/wiki/Player-interaction-with-item)
+  * [Buff item](https://github.com/UQcsse3200/2024-studio-1/wiki/Buffs)
 </details>
 
 ## User Guide
