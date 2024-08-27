@@ -18,7 +18,3 @@
 
 ### Key Methods:
 - `spawnProjectile(Weapon weapon, Vector2 position, Vector2 direction)`: Spawns a projectile at the specified position in the direction of the weapon fire.
-
-## UML Diagram
-
-![UML Diagram](https://github.com/user-attachments/assets/your-project-uml-diagram.png)  <!-- Update this link with the actual UML diagram URL -->
