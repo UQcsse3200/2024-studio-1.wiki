@@ -20,7 +20,7 @@ The purpose of this plan is to test the basic functionality of all four items, t
 ### 3. Retrieving the full specification of the item
 * **Purpose:** To verify that the full specification of the item is correctly returned
 * **Test methods**: `testGetSpecification()` and `getSpecificationTest()`
-* **Expected outcome**: The string retrieved using the `getSpecification()` method should correctly return the full specification associated with item. For example, "item:bandage"
+* **Expected outcome**: The string retrieved using the `getSpecification()` method should correctly return the full specification associated with item (eg. "item:bandage")
 
 
 ### 4. Retrieving the type of the buff item
