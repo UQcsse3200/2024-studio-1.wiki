@@ -55,7 +55,7 @@
   * [Testing Planning for Weapon Factory](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-Planning-for-Weapon-Factory)
 </details>
 
-<details>https://github.com/UQcsse3200/2024-studio-1/wiki/Player-interaction-with-item
+<details>
   <summary>Items</summary>
 
   * [Items overview](https://github.com/UQcsse3200/2024-studio-1/wiki/Items)
