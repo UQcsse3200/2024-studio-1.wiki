@@ -23,7 +23,3 @@ The `ProjectileActions` class is responsible for handling projectile-related act
 
 ### Usage
 The `ProjectileActions` class is utilized by the `ProjectileAttackComponent` to manage projectile motion when a weapon is fired. This component ensures that projectiles behave consistently with the game's physics and mechanics upon activation.
-
-## UML Diagram
-
-![UML Diagram](https://github.com/user-attachments/assets/your-project-uml-diagram.png) <!-- Update this link with the actual UML diagram URL -->
