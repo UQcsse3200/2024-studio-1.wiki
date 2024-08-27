@@ -80,4 +80,4 @@ This code will create a player entity that reflects the saved state stored in pl
 # UML Diagram
 ![Untitled Diagram drawio (9)](https://github.com/user-attachments/assets/81c68d6c-c2d9-4b86-88bb-e48b556875f3)
 # Testing and Validation
-A testing planning is created to ensure the functionality of the loading system. Testing Planning for Loading system describes the steps taken and scenarios that were considered while testing for this component.
+A testing planning is created to ensure the functionality of the loading system. Testing Planning for Loading system describes the steps taken and scenarios that were considered while testing for this component. [Testing plan](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-Planning-for-Loading-system)
