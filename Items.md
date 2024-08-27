@@ -9,7 +9,10 @@ Medkits and bandages are items that increase the player's health by 100 and 20 r
 ### Shield potion
 The shield potion, represented as 
 ### Energy drink
+Jas to do
 ### Usable items vs Buff items
+Jas to do
 
 
 # Key methods
+Divyanshu to do
