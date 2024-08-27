@@ -56,7 +56,8 @@
   
   * [Weapon Overview](https://github.com/UQcsse3200/2024-studio-1/wiki/Weapons)
   * [Weapon Structure](https://github.com/UQcsse3200/2024-studio-1/wiki/Weapon-Structure)
-  * [Testing Planning for Weapon Factory](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-Planning-for-Weapon-Factory)
+  * [Testing Plan for Weapon Factory](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-Planning-for-Weapon-Factory)
+  * [Testing Plan for Weapon Component](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-Plan-for-Weapon-Component)
 </details>
 
 
