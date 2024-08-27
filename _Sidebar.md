@@ -39,6 +39,7 @@
   * [Character's Inventory System](https://github.com/UQcsse3200/2024-studio-1/wiki/Inventory-System)
   * [Projectiles](Projectiles)
   * [Saving Character](https://github.com/UQcsse3200/2024-studio-1/wiki/Saving-the-Character)
+  * [Player-(and-other-NPC)-invincibility-frames](https://github.com/UQcsse3200/2024-studio-1/wiki/Player-(and-other-NPC)-invincibility-frames)
 </details>
 
 <details>
