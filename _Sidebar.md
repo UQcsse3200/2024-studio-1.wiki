@@ -55,6 +55,13 @@
   * [Testing Planning for Weapon Factory](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-Planning-for-Weapon-Factory)
 </details>
 
+<details>
+  <summary>Items</summary>
+  * [Items Overview](https://github.com/UQcsse3200/2024-studio-1/wiki/Weapons)
+  * [Energy Drink item](https://github.com/UQcsse3200/2024-studio-1/wiki/Energy-Drink)
+  * [Buff item](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-Planning-for-Weapon-Factory)
+</details>
+
 ## User Guide
 [[Starting the game]]
 
