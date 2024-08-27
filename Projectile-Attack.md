@@ -26,7 +26,3 @@ The `ProjectileAttackComponent` is responsible for the lifecycle management of p
 - **Shooting**: The projectile is shot in a specified direction with a defined speed upon creation, enabling it to move through the game world.
 - **Collision Handling**: Upon collision with a valid target, the component applies damage using the combat stats associated with both the projectile and the target entity.
 - **Disposal**: After a collision, the projectile cleans up its resources by disposing of its texture and unregistering itself from the entity service.
-
-### UML Diagram
-
-![UML Diagram](https://github.com/user-attachments/assets/your-project-uml-diagram.png) <!-- Update this link with the actual UML diagram URL -->
