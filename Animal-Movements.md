@@ -14,11 +14,9 @@ This page provides an overview of the primary movement tasks available in the ap
 The `ChargeTask` class is responsible for making an animal charge towards a specific target's current position in a straight line. Upon arrival to the target's old position, the animal will wait for a given time.
 
 **Key Features:**
-- Direct movement towards a target.
-- View distance that will activate this task if the player gets in range can be changed.
-- Modifiable chase distance that give the range the animal will continue to activate this task.
-- Variable speed in which the entity charges at the player.
-- The wait time between charges can be passed as a parameter.
+- Once the target steps within a given range of the entity, the task will be active.
+- Straight movement towards a target's position at one given moment.
+- Waits for a set amount of time after the charge.
 
 **Usage:**
 ```java
@@ -30,6 +28,10 @@ AITaskComponent aicomponent = new AITaskComponent().addTask(ChargeTask);
 **Purpose:** 
 The `ChaseTask` class is responsible for making an animal chase a given entity. Unlike the `ChargeTask` task, `ChaseTask` will continue to update the given target's location, meaning it will follow the targets current location.
 
+**Key Features:**
+- Continuously updates the target's position.
+- Moves towards the target position indefinitely if they are within a given range.
+
 **Usage:**
 ```java
 AITaskComponent aicomponent = new AITaskComponent().addTask(ChaseTask);
@@ -40,6 +42,10 @@ AITaskComponent aicomponent = new AITaskComponent().addTask(ChaseTask);
 **Purpose:**  
 The `WanderTask` class makes animals move in random directions for a given distance, followed by waiting for a given amount of time. After this the entity will continue to move.
 
+**Key Features:**
+- Randomised, movement within a range of starting position
+- Waits between movements
+
 **Usage:**
 ```java
 AITaskComponent aicomponent = new AITaskComponent().addTask(WanderTask);
@@ -49,6 +55,10 @@ AITaskComponent aicomponent = new AITaskComponent().addTask(WanderTask);
 
 **Purpose:**  
 The `StraightWanderTask` class causes the animal to move in a straight line until it encounters an obstacle, at which point it will adjust its direction and continue wandering.
+
+**Key Features:**
+- Moves in a random direction
+- Direction changes upon obstacle collision
 
 **Usage:**
 ```java
