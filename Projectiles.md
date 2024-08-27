@@ -7,19 +7,22 @@ To generate a projectile it involves 2 separate functions; a projectile factory 
 ## Projectile Factory
 The projectile factory creates the instance of the projectile by applying components as seen below:
   
-    public Entity createProjectile(ProjectileConfig stats, Vector2 position, Vector2 direction) {
+    public static Entity createProjectile(ProjectileConfig stats, Vector2 direction) {
+
+
         Entity projectile =
                 new Entity()
+                        .addComponent(new TextureRenderComponent(stats.projectileTexturePath))
                         .addComponent(new PhysicsComponent())
+                        .addComponent(new PhysicsMovementComponent())
                         .addComponent(new ColliderComponent())
                         .addComponent(new HitboxComponent().setLayer(stats.Layer))
                         .addComponent(new CombatStatsComponent(stats.health, stats.baseAttack))
-                        .addComponent(new ProjectileAttackComponent(direction, stats.speed))
-                        .addComponent(new PhysicsMovementComponent())
-                        .addComponent(new TextureRenderComponent(stats.projectileTexturePath));
+                        .addComponent(new ProjectileAttackComponent(stats.Layer, direction, stats.speed))
+                        .addComponent(new ProjectileActions());
 
 
-        projectile.setPosition(position);
+
         PhysicsUtils.setScaledCollider(projectile, stats.scaleX, stats.scaleY);
         projectile.getComponent(ColliderComponent.class).setDensity(1.5f);
         projectile.getComponent(TextureRenderComponent.class).scaleEntity();
