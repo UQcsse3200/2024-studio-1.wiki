@@ -4,7 +4,7 @@
 
 In our game, animal movement is controlled by various task classes that dictate different types of behaviour. These classes allow animals to exhibit complex and varied movement patterns, enhancing the realism and interactivity of the environment.
 
-This page provides an overview of the primary movement tasks available in the application, including `ChargeTask`, `ChaseTask`, `StraightWanderTask`, and `WanderTask`.
+This page provides an overview of the primary movement tasks available in the application, including `ChargeTask`, `ChaseTask`, `StraightWanderTask`,  `WanderTask`, and `AttackTask`.
 
 ## Class Descriptions
 
@@ -53,4 +53,14 @@ The `StraightWanderTask` class causes the animal to move in a straight line unti
 **Usage:**
 ```java
 AITaskComponent aicomponent = new AITaskComponent().addTask(StraightWanderTask);
+```
+
+### AttackTask
+
+**Purpose:**  
+The `AttackTask` class makes animals execute a quick movement towards player when in attack range. Usually being the task with the highest priority value, after this the entity will continue to execute other movement tasks with lower priorities.
+
+**Usage:**
+```java
+AITaskComponent aicomponent = new AITaskComponent().addTask(AttackTask);
 ```
