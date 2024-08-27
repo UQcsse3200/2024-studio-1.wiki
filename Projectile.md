@@ -33,7 +33,9 @@ Depending on the type of projectile, various behaviors may occur upon impact, su
 
 - **Area of Effect**: Explosive projectiles cause damage to all nearby enemies, affecting all targets within a specified radius, facilitating strategic gameplay.
 
+### **UML**
+![UML_FINAL](https://github.com/UQcsse3200/2024-studio-1/blob/team-4-Projectiles/assets/wiki/projectile%20uml.png)
+
 ### **Conclusion**
 
 By implementing a well-defined projectile system that includes the `ProjectileFactory`, `ProjectileAttackComponent`, and `ProjectileActions`, the game significantly enhances the combat experience. This provides players with various strategic options when using different weapons, ensuring a more engaging and dynamic gameplay experience. Understanding projectile behavior and their interactions within the game world is crucial for maintaining fun and challenge.
-![UML_FINAL](https://github.com/UQcsse3200/2024-studio-1/blob/team-4-Projectiles/assets/wiki/projectile%20uml.png)
