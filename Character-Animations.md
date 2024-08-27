@@ -56,3 +56,7 @@ Listen for the walk left event and start the animation.<br>
 entity.getEvents().addListener("walkLeft", this::walkLeft);
 void walkLeft() { animationController.startAnimation("walk-left"); }
 ```
+## Sample Testing
+Linked below is the sample of the working of the player animations in-game. <br>
+
+https://github.com/user-attachments/assets/e197c4a9-3c67-4000-96b3-c7be301103d2
