@@ -19,9 +19,10 @@ Using the `MapFactory` class is straightforward. After loading the map data, you
 ```
 
 This would return the list of rooms that the input room (0_0) is connected to from the data inside the json file. 
-## Map Seed
 
-The map seed is a key component of procedural generation, allowing the game to generate maps based on a specific seed value. This ensures that the same seed will always produce the same map, providing consistency in map generation. This will be done by @CameronBadman's Random Number Generator.
+## UML Diagram
+<img width="917" alt="image" src="https://github.com/user-attachments/assets/e3fd471e-dfc7-44f8-86a7-372a4366f193">
+
 
 ## Behind The Scenes 
 
