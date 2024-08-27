@@ -117,6 +117,8 @@ _(NOTE: as items and weapons are not fully implemented, this is based on initial
 This JSON structure is easy to read and parse, facilitating straightforward loading and debugging processes.
 
 ---
+## UML Diagram
+<img width="538" alt="image" src="https://github.com/user-attachments/assets/58bbe778-a86e-4bae-ab57-4082b9d61310">
 
 ## Behind the Scenes
 
