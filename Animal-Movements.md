@@ -11,13 +11,24 @@ This page provides an overview of the primary movement tasks available in the ap
 ### ChargeTask
 
 **Purpose:**  
-The `ChargeTask` class is responsible for making an animal charge towards a specific target with increased speed. This behavior is often used when the animal is aggressively pursuing an objective or enemy.
+The `ChargeTask` class is responsible for making an animal charge towards a specific target's current position in a straight line. Upon arrival to the target's old position, the animal will wait for a given time.
 
 **Key Features:**
-- Direct, high-speed movement towards a target.
-- Ignores obstacles in its path.
+- Direct movement towards a target.
+- View distance that will activate this task if the player gets in range can be changed.
+- Modifiable chase distance that give the range the animal will continue to activate this task.
+- Variable speed in which the entity charges at the player.
+- The wait time between charges can be passed as a parameter.
 
 **Usage:**
 ```java
 ChargeTask chargeTask = new ChargeTask(target);
 animal.setTask(chargeTask);
+
+### ChaseTask
+
+
+### WanderTask
+
+
+### StraightWanderTask
