@@ -28,7 +28,29 @@ The purpose of this plan is to test the basic functionality of all four items, t
 * **Test methods**: `getTypeTest()` in EnergyDrinkTest
 * **Expected outcome**: The Type returned by this method should be the Type.BUFF_ITEM
 
-# Test Cases - Testing methods that 'apply to' or 'affect' the player
+# Test Cases - Testing methods that 'apply to' or 'affect' the player 
+### 1. Bandage effects
+* **Purpose:** To verify that the the `apply()` method of the Bandage increases the player's health by the expected amount
+* **Test methods**: `testApplyIncreasesHealth()` in BandageTest
+* **Expected outcome**: The name `addHealth` method should be called with the correct amount (20)
+
+### 2. Medkit effects
+* **Purpose:** To verify that the the `apply()` method of the Medkit increases the player's health by the expected amount
+* **Test methods**: `testApplyIncreasesHealth()` in MedkitTest
+* **Expected outcome**: The name `addHealth` method should be called with the correct amount (100)
+
+### 3. Shield potion effects
+* **Purpose:** To verify that the the `apply()` method of the shield potion works as expected 
+* **Test methods**: `testApply()`, `testNegateHit()`, `testNegateHitWhenInactive()` in ShieldPotionTest
+* **Expected outcome**: In the first test, the number of charges should be 0 before application, and 2 after applying the potion. In the second test, upon triggering the "hit" event after applying the potion, the number of charges should decrease. In the third test, upon triggering the "hit" event when the potion has not been applied, the number of charges should still remain 0.
+
+### 4. Energy drink effects
+* **Purpose:** Although there are difficulties in testing the actual effect on the player, this test verifies that the correct speed value is retrieved, which essential in the `effect()`method. 
+* **Test methods**: `getSpeedTest()`in EnergyDrinkTest
+* **Expected outcome**: The `new Vector2(6f, 6f)` should match the vector retrieved by the `getSpeed()` method
+
+
+
 
 
 
