@@ -51,6 +51,8 @@
   <summary>Map</summary>
   
   * [Map Configuration and MapFactory](https://github.com/UQcsse3200/2024-studio-1/wiki/Map-Configuration-and-Map-Factory)
+  * [Map Builder and Exporter](https://github.com/UQcsse3200/2024-studio-1/wiki/Map-builder-&-Exporter)
+
 </details>
 
 <details>
