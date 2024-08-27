@@ -1,5 +1,5 @@
 # NPC Factory
-
+This factory adds specific listeners 
 
 # Sprite Sheets and Atlas Files 
 Most open source sprite sheets will provide sprite sheets collated together. These will have to be split into individual frames of animation and named in the format action_index (death_1). These can then be imported into the [Texture Packer GUI](https://github.com/crashinvaders/gdx-texture-packer-gui) to produce the associated atlas file. PLEASE NOTE. A frame needs to be allocated as the default frame for any entity which has an animation render component. 
@@ -25,59 +25,4 @@ bounds:352,2,48,48
 attack
 index:2
 bounds:552,2,48,48
-death
-index:3
-bounds:152,2,48,48
-death
-index:4
-bounds:502,2,48,48
-default
-bounds:202,2,48,48
-attack
-index:1
-bounds:202,2,48,48
-death
-index:1
-bounds:202,2,48,48
-gesture
-index:3
-bounds:202,2,48,48
-gesture
-index:1
-bounds:202,2,48,48
-gesture
-index:2
-bounds:252,2,48,48
-death
-index:2
-bounds:252,2,48,48
-walk
-index:1
-bounds:2,2,48,48
-idle
-index:1
-bounds:2,2,48,48
-walk
-index:6
-bounds:102,2,48,48
-walk
-index:3
-bounds:302,2,48,48
-idle
-index:3
-bounds:302,2,48,48
-walk
-index:5
-bounds:402,2,48,48
-walk
-index:2
-bounds:452,2,48,48
-idle
-index:2
-bounds:452,2,48,48
-walk
-index:4
-bounds:602,2,48,48
-idle
-index:4
-bounds:602,2,48,48
+...
