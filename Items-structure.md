@@ -3,5 +3,7 @@
 
 
 # Further of description of how classes are connected
--Collectible class, ItemFactory, Usable item, Buff item
+-Keagan to do: Collectible class, ItemFactory, Usable item, Buff item
+
+
 
