@@ -4,9 +4,9 @@ The `NPCFactory` is in charge of loading the assets for all NPC's and the base c
 # Sprite Sheets and Atlas Files 
 Most open source sprite sheets will provide sprite sheets collated together. These will have to be split into individual frames of animation and named in the format action_index (death_1). These can then be imported into the [Texture Packer GUI](https://github.com/crashinvaders/gdx-texture-packer-gui) to produce the associated atlas file. PLEASE NOTE. A frame needs to be allocated as the default frame for any entity which has an animation render component. 
 
-## Spritesheet found online 
+### Spritesheet found online 
 ![Attack](https://github.com/user-attachments/assets/26d5d44f-41f6-4ba6-addf-d627865bd816)
-## Split with correct naming convention
+### Split with correct naming convention
 ![attack_1](https://github.com/user-attachments/assets/296dd53f-3b4a-4683-b2af-e7ddf063cf1d)
 ![attack_2](https://github.com/user-attachments/assets/3be3c43b-07f3-410f-afb8-0a346beef2c8)
 ![attack_3](https://github.com/user-attachments/assets/8a9d89bf-77af-48b4-8173-8b4a5b10c0a0)
