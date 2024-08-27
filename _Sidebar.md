@@ -29,6 +29,7 @@
   <summary>Menu</summary>
 
   * [[Menu]]
+  * [[How To Play Menu]]
 </details>
 
 <details>
