@@ -1,2 +1,2 @@
 Menu design
-[[Art-Influences]]
+[[Art Influences]]
