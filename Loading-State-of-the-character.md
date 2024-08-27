@@ -3,7 +3,6 @@ The objective of this task is to implement a reliable system to load and restore
 
 # Player Factory class
 `package com.csse3200.game.entities.factories;`
-Implementation Details
 
 ## Overview
 
