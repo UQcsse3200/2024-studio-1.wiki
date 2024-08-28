@@ -98,51 +98,56 @@ If user testing is conducted, consider the following methods and topics:
 ### ChargeTask
 The `ChargeTask` class component can be tested to verify to following aspects:
 
-* Initialisation of subtasks: `movementTask` and `waitTask` are properly initialised when `ChargeTask` starts.
-* Task lifestyle: `start()` method correctly initialises, the `update()` method correctly switches between waiting and moving, and `stop()` will end the `currentTask` and `chargeTask`.
-* Task priority: both `getActivePriority()` and `getInactivePriority() return the correct values when within a certain range of the target`
-* Distance calculations: accurate distance calculations between the owner and target are given from `getDistanceToTarget()`.
-* Target visibility: determines if the emery is visible based on the raycast.
-* Edge cases: handling of initialisation with null or invalid targets during initialisation and updates.
-* Event triggers: "walk" and "gesture" triggers are appropriately called during the task lifecycle.
+* **Initialisation of subtasks**: `movementTask` and `waitTask` are properly initialised when `ChargeTask` starts.
+* **Task lifestyle**: `start()` method correctly initialises, the `update()` method correctly switches between waiting and moving, and `stop()` will end the `currentTask` and `chargeTask`.
+* **Task priority**: Both `getActivePriority()` and `getInactivePriority() return the correct values when within a certain range of the target`
+* **Distance calculations**: Accurate distance calculations between the owner and target are given from `getDistanceToTarget()`.
+* **Target visibility**: Determines if the emery is visible based on the raycast.
+* **Edge cases**: Handling of initialisation with null or invalid targets during initialisation and updates.
+* **Event triggers**: "walk" and "gesture" triggers are appropriately called during the task lifecycle.
 
 ### ChaseTask
 The `ChaseTask` class component can be tested to verify the following aspects:
 
-* Initialisation of subtasks: movementTask is properly initialised with the target’s position and `chaseSpeed` when `ChaseTask` starts.
-* Task lifecycle: `start()` correctly initialises, `update()` continuously updates the target’s position and resumes `movementTask` if inactive, and `stop()` ends the `movementTask` and `ChaseTask`.
-* Task priority: `getActivePriority()` and `getInactivePriority()` return correct values based on the target’s distance and visibility.
-* Distance calculations: Accurate distance calculations between the owner and target are provided by `getDistanceToTarget()`.
-* Target visibility: Correctly determines if the target is visible based on raycast results.
-* Edge cases: Handles null or invalid targets during initialisation and updates.
-* Event triggers: “walk” event is appropriately triggered when the task starts.
+* **Initialisation of subtasks**: movementTask is properly initialised with the target’s position and `chaseSpeed` when `ChaseTask` starts.
+* **Task lifecycle**: `start()` correctly initialises, `update()` continuously updates the target’s position and resumes `movementTask` if inactive, and `stop()` ends the `movementTask` and `ChaseTask`.
+* **Task priority**: `getActivePriority()` and `getInactivePriority()` return correct values based on the target’s distance and visibility.
+* **Distance calculations**: Accurate distance calculations between the owner and target are provided by `getDistanceToTarget()`.
+* **Target visibility**: Correctly determines if the target is visible based on raycast results.
+* **Edge cases**: Handles null or invalid targets during initialisation and updates.
+* **Event triggers**: “walk” event is appropriately triggered when the task starts.
 
 ### WanderTask
 
 The `WanderTask` class component can be tested to verify the following aspects:
 
-* Initialisation of subtasks: `movementTask` and `waitTask` are properly initialised when `WanderTask` starts, with `movementTask` set to a random position within the `wanderRange` and `wonderSpeed`.
-* Task lifecycle: `start()` correctly initialises, `update()` switches between waiting and moving based on task status, and `stop()` ends the `currentTask`.
-* Random position generation: `getRandomPosInRange()` accurately generates a random position within the specified wanderRange relative to `startPos`.
-* Task transitions: `startWaiting()` and `startMoving()` properly transition between `waitTask` and `movementTask`.
-* Edge cases: handles scenarios such as very small or large `wanderRange` values, ensuring proper functionality.
-* Event triggers: “walk” and “idle” events are appropriately triggered during the task lifecycle.
+* **Initialisation of subtasks**: `movementTask` and `waitTask` are properly initialised when `WanderTask` starts, with `movementTask` set to a random position within the `wanderRange` and `wonderSpeed`.
+* **Task lifecycle**: `start()` correctly initialises, `update()` switches between waiting and moving based on task status, and `stop()` ends the `currentTask`.
+* **Random position generation**: `getRandomPosInRange()` accurately generates a random position within the specified wanderRange relative to `startPos`.
+* **Task transitions**: `startWaiting()` and `startMoving()` properly transition between `waitTask` and `movementTask`.
+* **Edge cases**: Handles scenarios such as very small or large `wanderRange` values, ensuring proper functionality.
+* **Event triggers**: “walk” and “idle” events are appropriately triggered during the task lifecycle.
 
 ### StraightWanderTask
 
 The StraightWanderTask class component can be tested to verify the following aspects:
 
-* Initialisation of movement: `movementTask` is properly initialised when `StraightWanderTask` starts, setting a random direction and the `wanderSpeed`.
-* Task lifecycle: `start()` initialises the task and registers the collision listener, `update()` keeps the entity moving and restarts movement if needed, and `stop()` ends the `movementTask`.
-* Random direction generation: `getRandomDirectionVector()` accurately generates a random direction vector within a 360-degree range, scaled by `MAX_WANDER_LIMIT`.
-* Collision handling: `onCollisionStart()` correctly triggers a direction change by restarting the movement in a new random direction.
-* Edge cases: Handles cases such as no collisions occurring for an extended period or frequent collisions.
-* Event triggers: “walk” event is triggered on start, and appropriate logging occurs during collision and movement initiation.
+* **Initialisation of movement**: `movementTask` is properly initialised when `StraightWanderTask` starts, setting a random direction and the `wanderSpeed`.
+* **Task lifecycle**: `start()` initialises the task and registers the collision listener, `update()` keeps the entity moving and restarts movement if needed, and `stop()` ends the `movementTask`.
+* **Random direction generation**: `getRandomDirectionVector()` accurately generates a random direction vector within a 360-degree range, scaled by `MAX_WANDER_LIMIT`.
+* **Collision handling**: `onCollisionStart()` correctly triggers a direction change by restarting the movement in a new random direction.
+* **Edge cases**: Handles cases such as no collisions occurring for an extended period or frequent collisions.
+* **Event triggers**: “walk” event is triggered on start, and appropriate logging occurs during collision and movement initiation.
 
 ## Integration Testing
 The approach to make sure movement tasks integrate well with other components like physics, AI and animation is outlined below.
 
-
+1. **NPC Creation**: Use the NPCFactory to create different NPCs (e.g., Rat, Bear, Snake) and verify that their movement tasks (StraightWanderTask, WanderTask, ChaseTask, etc.) work as expected.
+2. **Task Execution**: Verify that the tasks execute correctly in the game environment:
+- Movement: Check that NPCs move according to their assigned tasks.
+- Collisions: Test that StraightWanderTask correctly handles direction changes on collisions.
+- Task Transitions: Ensure smooth transitions between tasks (e.g., from wandering to chasing).
+3. **Animation Synchronisation**: Ensure that NPC animations are correctly triggered and synchronized with their movements and actions.
 
 ## Playtesting
 
