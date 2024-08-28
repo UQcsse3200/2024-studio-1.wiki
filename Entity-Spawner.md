@@ -18,9 +18,14 @@ The `EntitySpawner` class is responsible for generating and placing animals and 
 
 ##Usage 
 Firstly set the game area for the spawner
+
 ![image_2024-08-28_135657429](https://github.com/user-attachments/assets/66e6509c-3d01-488c-b899-5eafd723a985)
+
 After that, we should add some components to the `animals` and `items` through their helper functions
+
 ![image_2024-08-28_135720338](https://github.com/user-attachments/assets/03149a66-3871-42cb-a5dd-6c3aa741b994)
+
 Finally, call spawnAnimalGroup() and spawnItemGroup() (please note that in this picture indexes are set to 0 but they are intended to be set to `animal_index` and `item_index`
+
 ![image_2024-08-28_135730753](https://github.com/user-attachments/assets/ac42ea00-7585-4158-9cae-25c6176d1cf3)
 
