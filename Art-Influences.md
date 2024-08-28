@@ -44,7 +44,7 @@ As of first sprint, these are the following options:
 
 ## UI Skin
 **1. Icons**
-* Usage: Asset used in main menu options like exit etc
+* Usage: Asset used in game screen options like exit the game.
 ![image](https://github.com/user-attachments/assets/95cace81-f34e-4579-b70e-5c2450a2ea3d)
 
 **2. Fonts**
