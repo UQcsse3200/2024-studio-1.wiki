@@ -36,6 +36,16 @@ As of first sprint, these are the following options:
 **1. Facility Environment**
 * Background: The underground facility will feature corridors reminiscent of industrial and experimental lab settings. Elements such as broken cages, scattered scientific equipment, and damaged infrastructure will enhance the atmosphere, creating a sense of chaos and danger.
 
+## Main Menu Screen 
+**1. Start Screen**
+* Background: Broken lab facility with empty shelves and vague contents of research apparatus shown along with the title " BEAST BREAKOUT " stated at top
+
+![image](https://github.com/user-attachments/assets/b2c61d59-d1cd-4b0d-9bfa-bd6ffcfd9b4a)
+
+
+
+
+
 * Inspiration: The background draws inspiration from Jetpack Joyride's lab settings, though adapted for a more grounded, hazardous environment. Unlike the space-themed visuals in Jetpack Joyride, this game focuses on broken glass, cages, and scientific props to reinforce the experimental nature of the facility.
 [Jetpack Joyride Backgrounds](https://jetpackjoyride.fandom.com/wiki/Backgrounds)
 
