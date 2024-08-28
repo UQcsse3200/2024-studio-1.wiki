@@ -22,3 +22,20 @@ String[][] paragraphs = {{
             }
         };
 ```
+```
+Table table = new Table();
+        table.add(instruction).left().padRight(10f);
+        table.row().padTop(40f);
+
+        for (String[] paragraph : paragraphs) {
+            for (int i = 0; i < paragraph.length; i++) {
+                String line = paragraph[i];
+                Label label = new Label(line, skin);
+                table.add(label).left().expandX();
+
+                // Different padding for end of paragraph
+                boolean lastLine = (i + 1 == paragraph.length);
+                table.row().padTop(lastLine ? 40f : 10f);
+            }
+        }
+```
