@@ -74,3 +74,6 @@ The `AttackTask` class makes animals execute a quick movement towards player whe
 ```java
 AITaskComponent aicomponent = new AITaskComponent().addTask(AttackTask);
 ```
+
+![UML_Movements](https://github.com/user-attachments/assets/d1170ae3-832d-4c6b-8429-3c7cea40c58b)
+
