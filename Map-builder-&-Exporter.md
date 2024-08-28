@@ -30,10 +30,6 @@ to get data from this class you can use `getPositions` to get a Hashmap<List<Str
 This would return the list of rooms or data(animal_index and item_index) that the input room (e.g "0_0") is
 
 
-## UML Diagram
-<img width="917" alt="image" src="https://github.com/user-attachments/assets/e3fd471e-dfc7-44f8-86a7-372a4366f193">
-
-
 ## Inside the code
 
 ### Why JSON Configuration?
