@@ -70,6 +70,9 @@ AITaskComponent aicomponent = new AITaskComponent().addTask(StraightWanderTask);
 **Purpose:**  
 The `AttackTask` class makes animals execute a quick movement towards player when in attack range. Usually being the task with the highest priority value, after this the entity will continue to execute other movement tasks with lower priorities.
 
+**Key Features:**
+- Close-range fast movement
+
 **Usage:**
 ```java
 AITaskComponent aicomponent = new AITaskComponent().addTask(AttackTask);
