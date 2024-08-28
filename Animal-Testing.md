@@ -144,9 +144,9 @@ The approach to make sure movement tasks integrate well with other components li
 
 1. **NPC Creation**: Use the NPCFactory to create different NPCs (e.g., Rat, Bear, Snake) and verify that their movement tasks (StraightWanderTask, WanderTask, ChaseTask, etc.) work as expected.
 2. **Task Execution**: Verify that the tasks execute correctly in the game environment:
-- Movement: Check that NPCs move according to their assigned tasks.
-- Collisions: Test that StraightWanderTask correctly handles direction changes on collisions.
-- Task Transitions: Ensure smooth transitions between tasks (e.g., from wandering to chasing).
+   - Movement: Check that NPCs move according to their assigned tasks.
+   - Collisions: Test that StraightWanderTask correctly handles direction changes on collisions.
+   - Task Transitions: Ensure smooth transitions between tasks (e.g., from wandering to chasing).
 3. **Animation Synchronisation**: Ensure that NPC animations are correctly triggered and synchronised with their movements and actions.
 
 ## Playtesting
@@ -160,5 +160,5 @@ A few key elements to observe in the NPC behaviour during gameplay are listed be
 A few potential approaches for user testing are listed below.
 
 * **Direct player feedback**: Have a group of users play the game and provide feedback specifically on how NPCs move and interact with the environment.
-* Surveys/Interviews: Conduct surveys or interviews to understand how players perceive NPC behaviour, such as whether the movement feels realistic and whether NPCs are challenging or fun to interact with.
-* User Experience (UX) Metrics: Track metrics like time spent engaging with NPCs, player frustration, or enjoyment levels, and correlate these with the NPC movement behaviour.
+* **Surveys/Interviews**: Conduct surveys or interviews to understand how players perceive NPC behaviour, such as whether the movement feels realistic and whether NPCs are challenging or fun to interact with.
+* **User Experience (UX) Metrics**: Track metrics like time spent engaging with NPCs, player frustration, or enjoyment levels, and correlate these with the NPC movement behaviour.
