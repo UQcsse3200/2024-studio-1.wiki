@@ -39,3 +39,14 @@ Can be easily integrated with the map generation system and entity management
 
 ![image](https://github.com/user-attachments/assets/529bbc1c-5b79-4aac-8675-5eec47aaf124)
 
+
+## UML 
+
+The UML diagram shows:
+The `Entity class` as the base class for Room.
+The `Room class` with its properties and methods, including its relationships with Entity (for items) and other Room instances (for connections).
+The `RoomDirection enum` with its values and method.
+The `RoomFactory class` with its static methods for creating rooms and connections.
+
+![image](https://github.com/user-attachments/assets/d08fdd1a-a0ec-422a-8210-a109f2a2de23)
+
