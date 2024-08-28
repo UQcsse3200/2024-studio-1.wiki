@@ -38,7 +38,7 @@ Using JSON files for map configuration allows for greater flexibility and ease o
 
 ### Extensibility and Flexibility
 
-The RandomNumberGenerator function was built with the intent of being reusable and flexible for different situations in mind,
+The RandomNumberGenerator function was built with the intent of being reusable and flexible for different situations in mind
 
 the MapGenerator class was built with the flexibility to allow the consumer to both export a json, or take information using the getters, however for this class, its primary reason for existing is to be as pure as possible, allow for as little changes as possible to be as repeatable as possible this class being flexible is against its intent  
 
