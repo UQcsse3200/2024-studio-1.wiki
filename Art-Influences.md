@@ -43,10 +43,14 @@ As of first sprint, these are the following options:
 ![image](https://github.com/user-attachments/assets/b2c61d59-d1cd-4b0d-9bfa-bd6ffcfd9b4a)
 
 ## UI Skin
-**1. Buttons**
-*![image](https://github.com/user-attachments/assets/463da384-0d84-48cb-9049-190c4c2a451b)
-**2. Font**
-*![image](https://github.com/user-attachments/assets/4e8c3a59-af8e-4504-9dec-d8feb4ea80c0)
+**1. Icons**
+* Usage: Asset used in main menu options like exit etc
+![image](https://github.com/user-attachments/assets/95cace81-f34e-4579-b70e-5c2450a2ea3d)
+
+**2. Fonts**
+* Usage: Respective Fonts 
+![image](https://github.com/user-attachments/assets/004d4fb0-216e-4f40-8bb1-ef610212cd43)
+
 
 
 
