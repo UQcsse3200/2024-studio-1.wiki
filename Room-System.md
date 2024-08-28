@@ -1,0 +1,41 @@
+# Room Class
+Room extends Entity and represents a single room in the game.
+## Key Features
+1. Manages connections to other rooms
+1. Stores items within the room
+1. Tracks whether the player is inside the room
+1. Stores the room's position on the grid
+## Important Methods
+`connectRoom(RoomDirection direction, Room connectedRoom)`: Establishes a two-way connection between rooms
+`getConnectedRoom(RoomDirection roomDirection)`: Retrieves the connected room in a specific direction
+`addItem(Entity item)`: Adds an item to the room
+`enter() and exit()`: Manages the player's presence in the room
+`setRoomPosition(GridPoint2 roomPos)`: Sets the room's position on the grid
+## Potential Extensions
+_Room Types_: Implement different room types by extending the Room class
+_Enhancement  Effects_: Add methods to apply room-specific effects (e.g., darkness, hazards)
+_Capacity Limit_: Implement a maximum capacity for items and entities in a room
+
+# RoomDirection Enum
+RoomDirection defines the possible directions for room connections.
+## Key Method
+`getOppositeDirection()`: Returns the opposite direction
+Values - 'NORTH, SOUTH, EAST, WEST
+
+## Potential Extensions
+_Diagonal Directions_: Add NORTHEAST, NORTHWEST, SOUTHEAST, SOUTHWEST for more complex layouts
+_3D Support_: Extend to include UP and DOWN for multi-level structures
+
+# RoomFactory 
+RoomFactory is responsible for creating and configuring Room entities.
+
+## Key Methods
+`createRoom(boolean isInside)`: Creates a basic room entity
+`createConnections(Room mainRoom, Room north, Room south, Room east, Room west)`: Establishes connections between rooms
+Utilizes the physics system through `PhysicsComponent` and `ColliderComponent`
+Can be easily integrated with the map generation system and entity management
+
+## Usage
+
+![image](https://github.com/user-attachments/assets/529bbc1c-5b79-4aac-8675-5eec47aaf124)
+
