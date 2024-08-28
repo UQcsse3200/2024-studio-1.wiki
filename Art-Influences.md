@@ -44,9 +44,9 @@ As of first sprint, these are the following options:
 
 ## UI Skin
 **1. Buttons **
-![image](https://github.com/user-attachments/assets/463da384-0d84-48cb-9049-190c4c2a451b)
+*![image](https://github.com/user-attachments/assets/463da384-0d84-48cb-9049-190c4c2a451b)
 **2. Font **
-![image](https://github.com/user-attachments/assets/4e8c3a59-af8e-4504-9dec-d8feb4ea80c0)
+*![image](https://github.com/user-attachments/assets/4e8c3a59-af8e-4504-9dec-d8feb4ea80c0)
 
 
 
