@@ -50,3 +50,6 @@ The `RoomFactory class` with its static methods for creating rooms and connectio
 
 ![image](https://github.com/user-attachments/assets/d08fdd1a-a0ec-422a-8210-a109f2a2de23)
 
+## TEST PLAN
+
+[ROOM CLASS TEST PLAN](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-plan-for-ROOM-class/_edit)
