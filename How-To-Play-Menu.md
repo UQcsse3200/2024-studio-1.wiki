@@ -9,5 +9,16 @@ The How To Play button can be found in the main menu, which leads to the How To 
 ## **Technical Information**
 `HowToPlayMenuDisplay.java` Java class contains all necessary components for the How To Play menu.
 
-Components are positioned in the table, and texts of instruction are stored in an array.
-
+Components are positioned in the table, and texts of instruction are stored in the paragraphs array.
+```
+String[][] paragraphs = {{
+                "Text goes here... "
+                        + "...",
+                "..."
+            }, {
+                "... "
+            }, {
+                "..."
+            }
+        };
+```
