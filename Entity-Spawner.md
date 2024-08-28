@@ -29,3 +29,6 @@ Finally, call spawnAnimalGroup() and spawnItemGroup() (please note that in this 
 
 ![image_2024-08-28_135730753](https://github.com/user-attachments/assets/ac42ea00-7585-4158-9cae-25c6176d1cf3)
 
+## UML Diagram
+![image_2024-08-28_141459576](https://github.com/user-attachments/assets/a9d00d77-9a0e-471b-8e79-ea0bce0af7a0)
+
