@@ -1,9 +1,25 @@
+# Structure of associated item classes and how they work together
+
+## CollectibleFactory Class
+When a new collectible entity needs to be created, the CollectibleFactory is called with a specification. Depending on the type (item, buff, melee, or ranged) it will call either the ItemFactory or WeaponFactory to create the appropriate CollectibleItem. Once a 'Collectible' is created, CollectibleFactory can be used to compose an 'Entity' with the 'Collectible' previously created. 
+
+## ItemFactory Class
+Creates 'Collectible' items that are either a 'UsableItem' or a 'BuffItem'. A usable item is an item that can be stored in the inventory and used for later purposes whereas a buff item is an item that provides an immediate effect to the player upon pickup. 
+
+## Collectible Interface
+An interface implemented by various items that can be picked up and used in the game.
+
+## UsableItem Class
+Implements the 'Collectible' interface and represents items that can be stored in the players inventory (e.g., 'MedKit', 'Bandage', 'ShieldPotion').
+
+## BuffItem Class
+Implementes the 'Collectible' interface and represents items that apply effects to the player immediately upon pickup (e.g., EnergyDrink)
+
+## Medkit, Bandage, ShieldPotion Classes
+All of these classes extend the 'UsableItem' class and each of these classes apply specific effects to the player.
+
+## EnergyDrink Class
+This class extends the 'BuffItem' class and gives the player a specific buff.
+
 # UML diagram
 ![UML_FINAL](https://github.com/user-attachments/assets/f4b34edc-8115-476b-9b67-e71bc3f5f1db)
-
-
-# Further of description of how classes are connected
--Keagan to do: Collectible class, ItemFactory, Usable item, Buff item
-
-
-
