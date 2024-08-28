@@ -13,27 +13,38 @@ the `RandomNumberGenerator` is a utility class, that acts for the intent of crea
 
 ## Usage
 
-Using the `MapGenerator` class is straightforward and pure. After creating the class, create the map with MapGenerator.create_map(), this will then generate all the map connections, animalIndexes, and ItemIndexes access room connections, player start location, and other map-specific data. Here’s an example:
+Using the `MapGenerator` class is straightforward and pure. After creating the class, create the map with MapGenerator.create_map(), this will then generate all the map connections, animalIndexes, and ItemIndexes access room connections, player start location, and other map-specific data.
 
 ```java
     MapFactory.getRoomConnections("0_0");
 ```
 
-This would return the list of rooms that the input room (0_0) is connected to from the data inside the json file. 
+to get data from this class you can use `getPositions` to get a Hashmap<List<String>>
+
+```java
+    MapFactory.getPostion()
+    MapFactory.getRoomDetails()
+```
+
+
+This would return the list of rooms or data(animal_index and item_index) that the input room (e.g "0_0") is
+
 
 ## UML Diagram
 <img width="917" alt="image" src="https://github.com/user-attachments/assets/e3fd471e-dfc7-44f8-86a7-372a4366f193">
 
 
-## Behind The Scenes 
+## Inside the code
 
 ### Why JSON Configuration?
 
-Using JSON files for map configuration allows for greater flexibility and ease of use. Team Members can quickly tweak map properties, add or remove rooms, and adjust connections without needing to recompile the game. This approach also supports rapid iteration and testing, making it ideal for game development.
+Using JSON files for map configuration allows for greater flexibility and ease of use when creating maps, it also allows for most of the code for future features like "save" to be done with relative ease. It also has the interaction of allows the user to look at the map in the json if needed, because having a full map showing feature would be too difficult to implement. 
 
 ### Extensibility and Flexibility
 
-The MapConfig and MapFactory classes are designed to be extensible. As the game grows and new features are added, these classes can be expanded to support additional map features 
+The RandomNumberGenerator function was built with the intent of being reusable and flexible for different situations in mind,
+
+the MapGenerator class was built with the flexibility to allow the consumer to both export a json, or take information using the getters, however for this class, its primary reason for existing is to be as pure as possible, allow for as little changes as possible to be as repeatable as possible this class being flexible is against its intent  
 
 ## References
 https://blog.hubspot.com/website/json-files#:~:text=A%20JSON%20file%20stores%20data,the%20values%20containing%20related%20data.
