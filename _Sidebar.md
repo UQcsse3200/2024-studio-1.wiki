@@ -29,7 +29,7 @@
 <details>
   <summary>Menu</summary>
 
-  * [[Menu]]
+  * [[Difficulty selection from main menu]]
   * [[How To Play Menu]]
 </details>
 
