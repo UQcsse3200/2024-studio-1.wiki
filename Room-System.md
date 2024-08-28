@@ -53,3 +53,4 @@ The `RoomFactory class` with its static methods for creating rooms and connectio
 ## TEST PLAN
 
 [ROOM CLASS TEST PLAN](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-plan-for-ROOM-class/_edit)
+REFRENCES - AI FOR LANGAUGE AND ENHANCEMENT PURPOSES
