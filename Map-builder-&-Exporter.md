@@ -5,6 +5,8 @@ the `RandomNumberGenerator` is a utility class, that acts for the intent of crea
 - **MapGenerator Class**: the Map generation class handler the creation of room to room connections and some difficulty system via these the a amount of rooms and connections. for this, the class takes a map size argument that when generating the rooms is used as a variable in a log function, this log function is to prevent linear and exponential behaviour with rooms. Thus allowing for difficulty to be artificially create by adding more rooms. To generate the rooms, it uses the RandomNumberGenerator child class, that is used with the second argument `seed` which is used to allow for repeatable behaviours between different maps based off the room. The Map generator would then be able to either export to be imported by `mapFactory` to allow for easy importation and saves later on, or would use the getter function to programmatically get the map and connection data. 
   
 - **RandomNumberGenerator Class**: the `RandomNumberGenerator` was built with the intent to 
+![image](https://github.com/user-attachments/assets/8836e431-053b-4a8f-b0b5-a9d3d6619476)
+
 
 ```java 
  public MapGenerator Map = MapGenerator(int mapSize, String seed)
