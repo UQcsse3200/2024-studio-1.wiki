@@ -147,9 +147,18 @@ The approach to make sure movement tasks integrate well with other components li
 - Movement: Check that NPCs move according to their assigned tasks.
 - Collisions: Test that StraightWanderTask correctly handles direction changes on collisions.
 - Task Transitions: Ensure smooth transitions between tasks (e.g., from wandering to chasing).
-3. **Animation Synchronisation**: Ensure that NPC animations are correctly triggered and synchronized with their movements and actions.
+3. **Animation Synchronisation**: Ensure that NPC animations are correctly triggered and synchronised with their movements and actions.
 
 ## Playtesting
+A few key elements to observe in the NPC behaviour during gameplay are listed below.
 
+* **Natural and responsive movements**: Watch the NPC's to see if their movement feels natural and are responsive to their environment.
+* **Response to player**: Observe how the NPC's act around the player and compare to the expected interaction.
+* **Edge case scenarios**: Assess how NPC's movements responds in several game situations, such as crowded environments or complex terrain.
 
 ## Potential User Testing
+A few potential approaches for user testing are listed below.
+
+* **Direct player feedback**: Have a group of users play the game and provide feedback specifically on how NPCs move and interact with the environment.
+* Surveys/Interviews: Conduct surveys or interviews to understand how players perceive NPC behaviour, such as whether the movement feels realistic and whether NPCs are challenging or fun to interact with.
+* User Experience (UX) Metrics: Track metrics like time spent engaging with NPCs, player frustration, or enjoyment levels, and correlate these with the NPC movement behaviour.
