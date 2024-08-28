@@ -62,4 +62,7 @@ Add it to an entity in your game -> Call `triggerBlackout(duration)` when you wa
 
 ### UML DIAGRAM
 
+![image](https://github.com/user-attachments/assets/9665127c-2962-45d1-b8d9-eb10f65da01c)
+
+
 
