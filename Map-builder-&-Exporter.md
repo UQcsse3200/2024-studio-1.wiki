@@ -13,6 +13,14 @@ the `RandomNumberGenerator` is a utility class, that acts for the intent of crea
  public RandomNumberGenerator rng = RandomNumberGenerator("testseed")
 ```
 
+
+### MapGenerator Testing and RandomNumberGenerator testing 
+both classes have automated testing for all code that can be tested automatically
+
+for the export mechanism it has to be tested manually
+
+
+
 ## Usage
 
 Using the `MapGenerator` class is straightforward and pure. After creating the class, create the map with MapGenerator.create_map(), this will then generate all the map connections, animalIndexes, and ItemIndexes access room connections, player start location, and other map-specific data.
