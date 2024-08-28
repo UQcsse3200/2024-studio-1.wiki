@@ -52,6 +52,8 @@
   
   * [Map Configuration and MapFactory](https://github.com/UQcsse3200/2024-studio-1/wiki/Map-Configuration-and-Map-Factory)
   * [Map Builder and Exporter](https://github.com/UQcsse3200/2024-studio-1/wiki/Map-builder-&-Exporter)
+  * [Grid renderer and Room\Level Connection] (https://github.com/UQcsse3200/2024-studio-1/wiki/Grid-Rendering-and-Room-Level-Connection)
+
 
 </details>
 
