@@ -1,18 +1,19 @@
-The `MapConfig` and `MapFactory` classes are designed to provide a flexible and dynamic way to load and manage game maps. These classes allow for easy configuration and retrieval of map data from JSON files, making it simpler to manage complex maps with multiple rooms, connections, items, and animals.
+The `MapGenerator` class is responsible for dynamically creating and managing game maps. It provides functionality to generate rooms, connect them, and manipulate the map structure, and store item and animal information.
 
-## Key Components
+the `RandomNumberGenerator` is a utility class, that acts for the intent of creating repeatable seeds in actions. 
 
-- **MapConfig Class**: This class defines the structure of the map configuration, including room connections, player start location, seed, and map size. The `MapConfig` class acts as a blueprint for the map, storing essential data that the game engine uses to render the map and manage gameplay.
+- **MapGenerator Class**: the Map generation class handler the creation of room to room connections and some difficulty system via these the a amount of rooms and connections. for this, the class takes a map size argument that when generating the rooms is used as a variable in a log function, this log function is to prevent linear and exponential behaviour with rooms. Thus allowing for difficulty to be artificially create by adding more rooms. To generate the rooms, it uses the RandomNumberGenerator child class, that is used with the second argument `seed` which is used to allow for repeatable behaviours between different maps based off the room. The Map generator would then be able to either export to be imported by `mapFactory` to allow for easy importation and saves later on, or would use the getter function to programmatically get the map and connection data. 
   
-- **MapFactory Class**: The `MapFactory` class handles the loading of map data from a JSON configuration file and provides methods to retrieve specific map details such as room connections, item locations, and animal indices. It ensures that the map is correctly initialised and accessible throughout the game. The `FileLoader` class with the readClass method provided in the game engine help in loading the data from the json file into the `MapConfig` class as highlighted below. Furthermore when a json file path isn't provided it loads the map data from the Map generator created by @CameronBadman.
+- **RandomNumberGenerator Class**: the `RandomNumberGenerator` was built with the intent to 
 
 ```java 
- public static final MapConfigs mapData = FileLoader.readClass(MapConfigs.class, "configs/map.json");
+ public MapGenerator Map = MapGenerator(int mapSize, String seed)
+ public RandomNumberGenerator rng = RandomNumberGenerator("testseed")
 ```
 
 ## Usage
 
-Using the `MapFactory` class is straightforward. After loading the map data, you can easily access room connections, player start location, and other map-specific data. Here’s an example:
+Using the `MapGenerator` class is straightforward and pure. After creating the class, create the map with MapGenerator.create_map(), this will then generate all the map connections, animalIndexes, and ItemIndexes access room connections, player start location, and other map-specific data. Here’s an example:
 
 ```java
     MapFactory.getRoomConnections("0_0");
