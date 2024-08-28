@@ -138,3 +138,13 @@ The StraightWanderTask class component can be tested to verify the following asp
 * Collision handling: `onCollisionStart()` correctly triggers a direction change by restarting the movement in a new random direction.
 * Edge cases: Handles cases such as no collisions occurring for an extended period or frequent collisions.
 * Event triggers: “walk” event is triggered on start, and appropriate logging occurs during collision and movement initiation.
+
+## Integration Testing
+The approach to make sure movement tasks integrate well with other components like physics, AI and animation is outlined below.
+
+
+
+## Playtesting
+
+
+## Potential User Testing
