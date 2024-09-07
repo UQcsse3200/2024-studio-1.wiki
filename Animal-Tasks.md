@@ -1,5 +1,3 @@
-# Animal Tasks Wiki
-
 ## Description
 
 The Animal Tasks system is a collection of AI behavior components designed to create realistic and dynamic animal behaviors in our game. These tasks are built on top of the AI task framework, which allows for priority-based task execution and seamless switching between different behaviors.
