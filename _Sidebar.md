@@ -23,6 +23,7 @@
   * [Animal-Statistics-and-NPC-Behavior](Animal-Statistics-and-NPC-Behavior)
   * [Animal-Movements](Animal-Movements)
   * [Animal-Animations](Animal-Animations)
+  * [Animal-Tasks](Animal-Tasks)
   * [Animal-Test-Plan](Animal-Testing)
 </details>
 
