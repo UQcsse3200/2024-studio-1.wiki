@@ -163,4 +163,5 @@ These changes resulted in a more robust, performant, and visually appealing syst
 
 ## UML Diagram
 
-![UML_Statistics](https://github.com/user-attachments/assets/4f638772-87f3-4a21-98a5-b2aef775560e)
+![UML_Statistics_Updated](https://github.com/user-attachments/assets/4c5e1827-6c28-4d4f-92ff-791e0d83170c)
+
