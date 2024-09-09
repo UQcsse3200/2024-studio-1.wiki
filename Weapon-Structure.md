@@ -5,7 +5,7 @@
 
 - **`updateWeapon()`**: Updates the component with the specifications of the newly equipped weapon, either melee or ranged.
   - **`updateWeapon(RangedWeapon rangedWeapon)`**: Updates the component with the stats of the specified ranged weapon and recalculates the attack interval based on its fire rate.
-    ```java
+   ```java
     public void updateWeapon(RangedWeapon rangedWeapon) {
         this.damage = rangedWeapon.getDamage();
         this.range = rangedWeapon.getRange();
@@ -22,7 +22,7 @@
     }
     ```
   - **`updateWeapon(MeleeWeapon meleeWeapon)`**: Updates the component with the attributes of the specified melee weapon and recalculates the swing interval based on its swing rate.
-    ```java
+   ```java
     public void updateWeapon(MeleeWeapon meleeWeapon) {
         this.swingDamage = meleeWeapon.getDamage();
         this.swingRange = meleeWeapon.getRange();
