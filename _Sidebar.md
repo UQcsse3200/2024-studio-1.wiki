@@ -22,6 +22,7 @@
   * [Animal Attributes and Behaviours](Animal-Attributes-and-Behaviors)
   * [Animal Statistics and NPC Behaviour](Animal-Statistics-and-NPC-Behavior)
   * [Animal Movements](Animal-Movements)
+  * [Animal Attacks](Animal-Attacks)
   * [Animal Animations](Animal-Animations)
   * [Animal Tasks](Animal-Tasks)
   * [Animal Test Plan](Animal-Testing)
