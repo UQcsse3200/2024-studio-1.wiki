@@ -8,7 +8,7 @@ The `ProjectileActions` class is responsible for handling projectile-related act
 ### Key Methods:
 - `void create()`: Initializes the component and retrieves the associated `PhysicsComponent` from the entity, allowing for physical interactions in the game world.
 
-- `void update()`: Called during each frame, updates the projectile's speed if it is currently in motion.
+- `void update()`: Called during each frame, updates the projectile's speed if it is currently in motion. It starts 'not in motion' for this first update, the projectile is moved to the position of the parent. From here the projectile is moved in a straight line and moving var is updated to true. 
 
 - `private void updateSpeed()`: Calculates and applies the necessary impulse to the projectile's body to change its speed based on the desired direction and speed.
 
