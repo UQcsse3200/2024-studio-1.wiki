@@ -14,6 +14,4 @@ The `BossRoom` class is designed to provide a flexible way to load and manage th
 
 The Boss Room system and the base room system are extremely flexible and new features can be added very easily
 
-## References
-https://blog.hubspot.com/website/json-files#:~:text=A%20JSON%20file%20stores%20data,the%20values%20containing%20related%20data.
 
