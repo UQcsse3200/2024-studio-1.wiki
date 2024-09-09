@@ -19,12 +19,12 @@
 <details>
   <summary>Animals</summary>
 
-  * [Animal Attributes and Behaviors](Animal-Attributes-and-Behaviors)
-  * [Animal-Statistics-and-NPC-Behavior](Animal-Statistics-and-NPC-Behavior)
-  * [Animal-Movements](Animal-Movements)
-  * [Animal-Animations](Animal-Animations)
-  * [Animal-Tasks](Animal-Tasks)
-  * [Animal-Test-Plan](Animal-Testing)
+  * [Animal Attributes and Behaviours](Animal-Attributes-and-Behaviors)
+  * [Animal Statistics and NPC Behaviour](Animal-Statistics-and-NPC-Behavior)
+  * [Animal Movements](Animal-Movements)
+  * [Animal Animations](Animal-Animations)
+  * [Animal Tasks](Animal-Tasks)
+  * [Animal Test Plan](Animal-Testing)
 </details>
 
 <details>
