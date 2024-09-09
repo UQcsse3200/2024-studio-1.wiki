@@ -4,8 +4,11 @@
 #### Key Methods:
 
 - **`updateWeapon()`**: Updates the component with the specifications of the newly equipped weapon, either melee or ranged.
+  
   - **`updateWeapon(RangedWeapon rangedWeapon)`**: Updates the component with the stats of the specified ranged weapon and recalculates the attack interval based on its fire rate.
-   ```java
+  
+    **Implementation:**
+    ```java
     public void updateWeapon(RangedWeapon rangedWeapon) {
         this.damage = rangedWeapon.getDamage();
         this.range = rangedWeapon.getRange();
@@ -21,8 +24,11 @@
         }
     }
     ```
+
   - **`updateWeapon(MeleeWeapon meleeWeapon)`**: Updates the component with the attributes of the specified melee weapon and recalculates the swing interval based on its swing rate.
-   ```java
+  
+    **Implementation:**
+    ```java
     public void updateWeapon(MeleeWeapon meleeWeapon) {
         this.swingDamage = meleeWeapon.getDamage();
         this.swingRange = meleeWeapon.getRange();
@@ -36,8 +42,11 @@
     }
     ```
 
+
 - **`attack()`**: Executes a melee attack in the direction of character walking based on the swing interval. Also , it updates the last swing time and plays an attack sound.
-   ```java
+  
+    **Implementation:**
+    ```java
     public void attack() {
         Entity entity = this.getEntity();
         long currentTime = System.currentTimeMillis();
@@ -58,7 +67,9 @@
    ```
 
 - **`shoot(Vector2 direction)`**: Fires a ranged weapon in the specified direction, handles ammo and reloading, plays shooting and reloading sounds.
-   ```java
+
+  **Implementation:**   
+     ```java
    public void shoot(Vector2 direction) {
         Entity entity = this.getEntity();
         long currentTime = System.currentTimeMillis();
