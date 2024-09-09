@@ -48,7 +48,7 @@ This call create a list of two entities which are players for users to select.
 Entity player = players.get(0) 
 ```
 This line retrieves the first player from the players list using the get(0) method, which accesses the element at index 0 (lists in Java are 0-indexed). This means that player will now hold the reference to the first Entity in the list of players, which can then be used for further game logic or actions.
-
 # UML Diagram
+![LoadPlayer](https://github.com/user-attachments/assets/3b4ffacc-a198-4027-a1f9-0e85b28687ed)
 # Sequential Diagram
 # Testing and Validation
