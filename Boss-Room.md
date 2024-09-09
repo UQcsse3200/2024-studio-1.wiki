@@ -1,0 +1,19 @@
+The `BossRoom` class is designed to provide a flexible way to load and manage the boss room spawning. This classes allow for easy configuration of different features that the boss room is supposed to have (for example: stairs to go to the next level). It spawns one boss per level and also a specific set of items after the boss is defeated. 
+
+## Key Components
+
+- **Boss Room**: This class defines any extra features the boss room itself will have other than what's included in the base room class which it extends, for now it handles spawning the stairs to go to the next level.
+ 
+- **Base Room**: This is the base room which contains all the basic stuff a normal room is supposed to contain such as walls, tiles and textures for the rooms, etc. 
+
+- **MainGameLevelFactory**: Creates the different rooms and adds them into a map of rooms and their room key.
+
+- **MainGameArea**: spawns the specific rooms present in the map in `MainGameLevelFactory`. The boss room is only spawned after the player travels through 8 rooms checked by a counter (int roomTraversals).
+
+### Extensibility and Flexibility
+
+The Boss Room system and the base room system are extremely flexible and new features can be added very easily
+
+## References
+https://blog.hubspot.com/website/json-files#:~:text=A%20JSON%20file%20stores%20data,the%20values%20containing%20related%20data.
+
