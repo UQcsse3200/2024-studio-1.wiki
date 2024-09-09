@@ -1,7 +1,7 @@
 ## Combat Mechanic
 `WeaponComponent` manages the player's weapon. Player will have 2 weapon components at all time. WeaponComponent suppports 3 main weapon types: melee, range, and none (bare hand).
 
-### Key Methods:
+#### Key Methods:
 <ul>
 <li> `updateWeapon(RangedWeapon rangedWeapon)` | `updateWeapon(MeleeWeapon meleeWeapon)` |`updateWeapon()`: Update this component with corresponding specification of the new weapon or drop weapon. </li>
 <li> `attack()`: activate melee weapon in the walk direction of character.</li>
