@@ -64,19 +64,16 @@
         long currentTime = System.currentTimeMillis();
         if (entity != null) {
             if (currentTime - this.lastAttack <= this.attackInterval) {
-                // Weapon not ready
                 logger.info("Ranged weapon not ready");
                 return;
             }
             if (this.getAmmo() == 0) {
                 // Reloading
                 this.setAmmo(-2);
-                // Offset time so that the weapon must wait extra long for reload time
                 currentTime += this.getReloadTime() * 1000L - this.attackInterval;
                 ServiceLocator.getResourceService()
                         .getAsset("sounds/shotgun1_r.ogg", Sound.class)
                         .play();
-
                 logger.info("Ranged weapon reloading");
                 entity.getEvents().trigger("RELOAD");
             } else {
@@ -89,9 +86,7 @@
                 ProjectileFactory.createProjectile(this.bulletConfig, direction);
                 logger.info("Ranged weapon shoot");
                 entity.getEvents().trigger("RANGED_ATTACK");
-
             }
-            // Reset lastAtttack time
             this.lastAttack = currentTime;
         } else {
             logger.info("No ranged weapon");
