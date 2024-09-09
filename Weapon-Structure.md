@@ -6,8 +6,7 @@
 <li> `updateWeapon(RangedWeapon rangedWeapon)` | `updateWeapon(MeleeWeapon meleeWeapon)` |`updateWeapon()`: Update this component with corresponding specification of the new weapon or drop weapon. </li>
 <li> `attack()`: activate melee weapon in the walk direction of character.</li>
 <li> `shoot(Vector2 direction)`: activate ranged weapon, spawn projectile in the `direction`.</li>
-
-
+</ul>
 ## Pickup and drop mechanic
 `RangedWeapon` | `MeleeWeapon` implement `Collectable` interface, handle updating the WeaponComponent.
 
