@@ -6,6 +6,43 @@ The animal system in the game serves as a core gameplay element, providing playe
 All animals are created using the `NPCFactory` class, which provides a `create()` method to instantiate animals based on their specifications. The configuration for each animal, including its tasks, animations, and combat stats, is defined in a JSON file (`NPCs.json`). The factory uses these configurations to build animals with various components that dictate their behaviour and abilities.
 
 ## Configuration of Animals
+The behaviour and characteristics of each animal are defined in the `NPCs.json` file. This file specifies key parameters such as health, attack range, attack rate, and movement tasks, which the factory uses to assemble each animal entity. A section of this file containing the dog configuration is shown below.
+
+```json
+  "dog": {
+    "health": 300,
+    "baseAttack": 20,
+    "attackRange": 1.5,
+    "attackRate": 1,
+    "isDirectional": true,
+    "tasks": {
+      "wander": {
+        "wanderRadius": 4,
+        "waitTime": 2,
+        "wanderSpeed": 0.7
+      },
+      "charge": {
+        "priority": 10,
+        "viewDistance": 5,
+        "chaseDistance": 6,
+        "chaseSpeed": 2.5,
+        "waitTime": 2
+      }
+    },
+    "animations": [
+      {"name": "idle_left", "frameDuration": 0.1, "playMode": "LOOP"},
+      {"name": "idle_right", "frameDuration": 0.1, "playMode": "LOOP"},
+      {"name": "gesture_left", "frameDuration": 0.1, "playMode": "LOOP"},
+      {"name": "gesture_right", "frameDuration": 0.1, "playMode": "LOOP"},
+      {"name": "walk_left", "frameDuration": 0.1, "playMode": "LOOP"},
+      {"name": "walk_right", "frameDuration": 0.1, "playMode": "LOOP"},
+      {"name": "attack_left", "frameDuration": 0.1, "playMode": "NORMAL"},
+      {"name": "attack_right", "frameDuration": 0.1, "playMode": "NORMAL"},
+      {"name": "death_left", "frameDuration": 0.1, "playMode": "NORMAL"},
+      {"name": "death_right", "frameDuration": 0.1, "playMode": "NORMAL"}
+    ]
+  },
+```
 
 ## Key Components
 
