@@ -47,8 +47,21 @@ The behaviour and characteristics of each animal are defined in the `NPCs.json` 
 ## Key Components
 The following components are used in animal creation:
 - **`AITaskComponent`**: 
-- **`AnimationRenderComponent`**: 
+- **`AnimationRenderComponent`**:
+- **`ColliderComponent`**: 
+- **`CombatStatsComponent`**: 
+- **`DirectionalNPCComponent`**: 
+- **`HitboxComponent`**: 
+- **`MeleeAttackComponent`**: 
+- **`NPCAnimationController`**: 
+- **`NPCDeathHandler`**: 
+- **`NPCHealthBarComponent`**: 
+- **`PhysicsComponent`**: 
+- **`PhysicsMovementComponent`**: 
 
 # Integration with Whole System
+- **AI System**: Animals use the AI Task system, where tasks are prioritised and executed based on their configuration. This allows animals to react dynamically to the player and environment.
+- **Physics and Interaction**: Managed by physics components, animals interact with the game world and player through collisions and movement dynamics.
+- **Animation and Rendering**: The AnimationRenderComponent synchronises animations with the animal’s actions, ensuring great visual representation of behaviour.
 
 # Future Plans
