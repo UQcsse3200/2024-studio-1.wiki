@@ -45,7 +45,9 @@ The behaviour and characteristics of each animal are defined in the `NPCs.json` 
 ```
 
 ## Key Components
-
+The following components are used in animal creation:
+- **`AITaskComponent`**: 
+- **`AnimationRenderComponent`**: 
 
 # Integration with Whole System
 
