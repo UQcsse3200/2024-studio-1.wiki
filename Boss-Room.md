@@ -10,6 +10,15 @@ The `BossRoom` class is designed to provide a flexible way to load and manage th
 
 - **MainGameArea**: spawns the specific rooms present in the map in `MainGameLevelFactory`. The boss room is only spawned after the player travels through 8 rooms checked by a counter (int roomTraversals).
 
+## Usage
+
+The boss is created in the `MainGameLevelFactory` in the following way
+
+```java
+        rooms.put("BOSS", roomFactory.createBossRoom(List.of("", "", "", "", ""),
+                "0,0,14,10," + levelNumber + "," + levelNumber));
+        return new Level(map, levelNumber, rooms);
+```
 ### Extensibility and Flexibility
 
 The Boss Room system and the base room system are extremely flexible and new features can be added very easily
