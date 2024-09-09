@@ -19,6 +19,7 @@
 <details>
   <summary>Animals</summary>
 
+  * [Overview](Animal-Overview)
   * [Animal Types](Animal-Attributes-and-Behaviors)
   * [Health and Death Handling](Animal-Statistics-and-NPC-Behavior)
   * [AI Behaviour](Animal-Movements)
