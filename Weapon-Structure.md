@@ -3,7 +3,7 @@
 
 #### Key Methods:
 <ul>
-<li> `updateWeapon(RangedWeapon rangedWeapon)` | `updateWeapon(MeleeWeapon meleeWeapon)` |`updateWeapon()`: Update this component with corresponding specification of the new weapon or drop weapon. 
+<li> <code>updateWeapon(RangedWeapon rangedWeapon)</code>| `updateWeapon(MeleeWeapon meleeWeapon)` |`updateWeapon()`: Update this component with corresponding specification of the new weapon or drop weapon. 
 <ul>
 <li>
 </li>
