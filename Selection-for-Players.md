@@ -50,6 +50,5 @@ Entity player = players.get(0)
 This line retrieves the first player from the players list using the get(0) method, which accesses the element at index 0 (lists in Java are 0-indexed). This means that player will now hold the reference to the first Entity in the list of players, which can then be used for further game logic or actions.
 
 # UML Diagram
-![Untitled Diagram drawio (9)](https://github.com/user-attachments/assets/81c68d6c-c2d9-4b86-88bb-e48b556875f3)
+# Sequential Diagram
 # Testing and Validation
-A testing planning is created to ensure the functionality of the loading system. Testing Planning for Loading system describes the steps taken and scenarios that were considered while testing for this component. [Testing plan](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-Planning-for-Loading-system)
