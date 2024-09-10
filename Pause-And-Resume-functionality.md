@@ -25,7 +25,7 @@ public void render(float delta) {
     }
 ```
 
-All Created pauseGame and unpause function in MainGameExitDisplay.java. Assign the isPaused value based on the function being called.
+Created pauseGame and unpause function in MainGameExitDisplay.java. Assign the isPaused value based on the function being called.
 ```
 public void pauseGame() {
     MainGameScreen.isPaused = true;
@@ -37,3 +37,21 @@ public void pauseGame() {
     pauseTable.remove();
     stage.addActor(table);
   }
+```
+Added an listener to pause button and it will be triggered pauseGame() function and Added an listener to resume button and it will be triggered unpause()
+in MainGameExitDisplay.java file.
+```
+pauseBtn.addListener(
+      new ChangeListener() {
+        @Override
+        public void changed(ChangeEvent changeEvent, Actor actor) {
+          pauseGame();
+        }
+      });
+    resumeBtn.addListener(
+      new ChangeListener() {
+          @Override
+          public void changed(ChangeEvent changeEvent, Actor actor) {
+             unpause();
+          }
+      });
