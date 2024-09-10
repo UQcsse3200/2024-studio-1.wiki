@@ -32,7 +32,7 @@ Before Key Press:
  
 After Key Press:
 ![image](https://github.com/user-attachments/assets/ea2c18de-ec22-4ed3-b1a4-78b668b501af)
-
+---
  - **Scenario 2: Basic Item Usage**
      - **Objective**: Verify that pressing the correct key triggers the usage of Shield Potion.
      - **Steps**:
@@ -43,7 +43,7 @@ After Key Press:
        5. Observe the UI to confirm the Shield Potion is removed from the inventory.
        6. Verify that any effects of using this item are applied to the player.
      - **Expected Result**: The Shield Potion is removed from the inventory, and the player's health is updated.
-
+---
 - **Scenario 3: Basic Item Usage**
      - **Objective**: Verify that pressing the correct key triggers the usage of Bandage.
      - **Steps**:
@@ -56,17 +56,21 @@ After Key Press:
 
      - **Expected Result**: The Bandage is removed from the inventory, and the player's health is updated.
 ---
-   - **Scenario 2: Multiple Items**
+   - **Scenario 4: Multiple Items**
      - **Objective**: Ensure that using one item does not affect other items in the inventory.
      - **Steps**:
        1. Start the game and navigate to the main screen.
        2. Open the inventory UI.
-       3. Pick up a MedKit and Bandage and ensure the inventory contains a MedKit by checking the count of MedKit displayed in the UI.
+       3. Pick up a MedKit and Shield Potion and ensure the inventory contains a MedKit by checking the count of MedKit displayed in the UI.
        4. Press 1
-       5. Verify the MedKit is removed from the inventory but the Bandage remains.
-       6. Ensure the Bandage is still usable if its key is pressed.
+       5. Verify the MedKit is removed from the inventory but the Shield remains.
+       6. Ensure the Shield is still usable if its key is pressed.
      - **Expected Result**: The MedKit is removed from the inventory, and the Bandage remains.
+_Successful when tested_
+Evidence: 
+A Medkit and a Shield Potion is picked up
 
+A
    - **Scenario 3: Non-Existent Item Usage**
      - **Objective**: Verify that trying to use an item not present in the inventory has no effect.
      - **Steps**:
