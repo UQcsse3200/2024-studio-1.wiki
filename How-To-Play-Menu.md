@@ -23,7 +23,7 @@ String[][] paragraphs = {{
         };
 ```
 
-Components of the menu are displayed in a table, which makes everything aligned and have the same structure with every other screens:
+Components of the menu are displayed in tables, which makes everything aligned and have the same structure with every other screens:
 ```
 Table table = new Table();
         table.add(instruction).left().padRight(10f);
