@@ -4,7 +4,7 @@ The `BossRoom` class is designed to provide a flexible way to load and manage th
 
 - **Boss Room**: This class defines any extra features the boss room itself will have other than what's included in the base room class which it extends, for now it handles spawning the stairs to go to the next level.
  
-- **Base Room**: This is the base room which contains all the basic stuff a normal room is supposed to contain such as walls, tiles and textures for the rooms, etc. 
+- **Base Room**: This is the base room which contains all the basic functionality a normal room needs, such as walls, tiles and textures for the rooms, etc. 
 
 - **MainGameLevelFactory**: Creates the different rooms and adds them into a map of rooms and their room key.
 
