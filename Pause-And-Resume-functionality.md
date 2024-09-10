@@ -1,5 +1,5 @@
 # Introduction
-The Pause and resume feature provides user the ability to pause the current game process (that is stopping all the entities) and continue playing after resume time in the future.
+The Pause and resume feature provides user the ability to pause the current game process (that is freezing all the entities) and continue playing after resume time in the future.
 
 # Overview
 The "pause symbol" button and the pause functionality can be found in the main game area screen.
