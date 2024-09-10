@@ -163,7 +163,6 @@ Both `RangedWeapon` and `MeleeWeapon` implement the `Collectible` interface and 
 
 **Key Methods:**
 - `Collectible create(Collectible.Type type, String specification)`: create weapon with of type `type` using `specification`.
-- `Entity createKnifeEntity()`: create concrete knife entity.
 
 ## UML Diagram
 
