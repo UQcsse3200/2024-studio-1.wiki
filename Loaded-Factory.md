@@ -18,7 +18,7 @@ This made it unclear when assets would be loaded or unloaded which marked a chal
 ### Implementation
 Many factories were converted from static factories to instantiated factories, this makes the lifespan of the assets much clearer, when a factory is instantiated it's assets are loaded, when it is disposed it's assets are unloaded, they were also given different protected methods to register the assets they need to load, this is done by overriding the following methods:
 
-```
+```java
     /**
      * Get all the filepaths to sounds needed by this Factory
      *
@@ -48,7 +48,7 @@ Many factories were converted from static factories to instantiated factories, t
     protected String[] getMusicFilepaths();
 ```
 this can be implemented by sub classes in the following way (snippet from NPCFactory):
-```
+```java
   @Override
   protected String[] getTextureFilepaths() {
     return new String[]{
