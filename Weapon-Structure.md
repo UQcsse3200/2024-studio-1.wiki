@@ -137,17 +137,18 @@ Both `RangedWeapon` and `MeleeWeapon` implement the `Collectible` interface and 
         }
     }
     ```
+
 - `drop(Inventory inventory)`: Removes this weapon from the specified inventory and switches the `WeaponComponent` of the entity to a default weapon (bare hands).
- 
   - **Implementation of drop in `RangedWeapon`:**
     ```java
-   public void drop(Inventory inventory) {
+    public void drop(Inventory inventory) {
         inventory.resetRanged();
         if (inventory.getEntity() != null && inventory.getEntity().getComponent(WeaponComponent.class) != null) {
             inventory.getEntity().getComponent(WeaponComponent.class).dropRangeWeapon();
         }
     }
     ```
+
   - **Implementation of drop in `MeleeWeapon`:**
     ```java
     public void drop(Inventory inventory) {
@@ -157,12 +158,6 @@ Both `RangedWeapon` and `MeleeWeapon` implement the `Collectible` interface and 
         }
     }
     ```
-`ConcreteRangedWeapon` | `ConcreteMeleeWeapon` extends `RangedWeapon` and `MeleeWeapon` respectively. Used to store specific weapon properties (fire rate, ammo, etc).
-
-**Key Method:**
-- `ConcreteRangedWeapon(String specification)`: construct a ranged weapon from a specification string.
-- `ConcreteMeleeWeapon(String specification)`: construct a melee weapon from a specification string.
-
 ## Spawn mechanic
 `WeaponFactory` create weapon as collectables or entities on the map.
 
