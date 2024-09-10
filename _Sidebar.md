@@ -43,6 +43,7 @@
   * [[Animal details]]
   * [[Weapon details]]
   * [[Saving/Loading Feature]]
+  * [[Pause and Resume Feature]]
 </details>
 
 <details>
