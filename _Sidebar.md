@@ -43,7 +43,7 @@
   * [[Animal details]]
   * [[Weapon details]]
   * [[Saving/Loading Feature]]
-  * [[Pause and Resume Feature]]
+  * [Pause and Resume Feature](https://github.com/UQcsse3200/2024-studio-1/wiki/Pause-And-Resume-functionality)
 </details>
 
 <details>
