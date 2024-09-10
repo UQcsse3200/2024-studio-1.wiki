@@ -33,6 +33,7 @@ The animals with larger sprites were changed so that they accounted for directio
 There is a isDirectable variable in the NPCs.json which when true makes the animationcontroller call for direction based animations. 
 
 Basic structure of tasks in NPCAnimationController but for all animation types. 
+
     void animateIdle() {
         if (animator.hasAnimation("idle_right") && animator.hasAnimation("idle_left")) {
             triggerDirectionalAnimation("idle");
