@@ -33,7 +33,7 @@ Before Key Press:
 After Key Press:
 ![image](https://github.com/user-attachments/assets/ea2c18de-ec22-4ed3-b1a4-78b668b501af)
 
- - **Scenario 1: Basic Item Usage**
+ - **Scenario 2: Basic Item Usage**
      - **Objective**: Verify that pressing the correct key triggers the usage of Shield Potion.
      - **Steps**:
        1. Start the game and navigate to the main screen.
@@ -44,7 +44,7 @@ After Key Press:
        6. Verify that any effects of using this item are applied to the player.
      - **Expected Result**: The Shield Potion is removed from the inventory, and the player's health is updated.
 
-- **Scenario 1: Basic Item Usage**
+- **Scenario 3: Basic Item Usage**
      - **Objective**: Verify that pressing the correct key triggers the usage of Bandage.
      - **Steps**:
        1. Start the game and navigate to the main screen.
