@@ -26,5 +26,34 @@ attack\
 index:2\
 bounds:552,2,48,48\
 ...
+# NPCs.json Rework(Sprint 2)
+This file now stores the values for animations, playback modes, tasks and directible value. 
+# Animal Directions (Sprint 2)
+The animals with larger sprites were changed so that they accounted for directions when animating their sprites in relation to the player character. 
+There is a isDirectable variable in the NPCs.json which when true makes the animationcontroller call for direction based animations. 
+
+Basic structure of tasks in NPCAnimationController but for all animation types. 
+    void animateIdle() {
+        if (animator.hasAnimation("idle_right") && animator.hasAnimation("idle_left")) {
+            triggerDirectionalAnimation("idle");
+        } else if (animator.hasAnimation("idle")) {
+            animator.startAnimation("idle");
+        } else {
+            throw new IllegalStateException("No idle animation found");
+        }
+    }
+
+    private void triggerDirectionalAnimation(String baseAnimation) {
+        String direction = directionalComponent.getDirection();
+        if (direction.equals("right")) {
+            animator.startAnimation(baseAnimation + "_right");
+        } else {
+            animator.startAnimation(baseAnimation + "_left");
+        }
+    }
+The tasks then trigger the actions (idle, walk etc) and those depending on if the sprite accepts directions or not. The overall structure of the animations process is visible in the sequence diagram as below. 
+# Sequence Diagram 
+![image](https://github.com/user-attachments/assets/40960090-cff7-41af-95c4-ca743ceae6a3)
+
 # UML Diagram
 ![UML_Animation](https://github.com/user-attachments/assets/a2d25e62-7f2e-4414-a6ae-596656c0144d)
