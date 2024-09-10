@@ -43,4 +43,5 @@ Table table = new Table();
         table.add(animalBtn).left().expandX();
         table.row().padTop(10f);
         table.add(weaponBtn).left().expandX();
+return table;
 ```
