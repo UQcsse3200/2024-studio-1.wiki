@@ -12,7 +12,7 @@ The `BossRoom` class is designed to provide a flexible way to load and manage th
 
 ## Usage
 
-The boss is created in the `MainGameLevelFactory` in the following way
+The boss is created in the `MainGameLevelFactory` in the following way using the createBossRoom Method situated in RoomFactory
 
 ```java
         rooms.put("BOSS", roomFactory.createBossRoom(List.of("", "", "", "", ""),
