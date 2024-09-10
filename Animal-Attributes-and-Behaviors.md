@@ -1,5 +1,7 @@
 # Main Description of Animal Attributes and Behaviours
 The game features a variety of escaped experimental animals that the player must contend with as they progress through the facility. Each animal type has unique attributes and behaviours that present distinct challenges for the player to overcome.
+
+* ##Basic Animals
 * ### Rats:
 Highly mobile and agile, these small animals can quickly dart around the environment.
 They have the ability to "dash" the player, dealing damage.
@@ -22,6 +24,7 @@ Stationary and if player gets too close then it one shot bites
 Crocodiles are resilient to most melee attacks, requiring the player to use ranged weapons or specific tactics to effectively take them down.
 * ### Dogs:
 Dogs are characterised by their fast charges towards the player and relentless pursuit. While not engaged with the player, they wander around a point at a regular speed, while watching for any player that gets too close. They have medium health and damage.
+* ## Boss Animals
 * ### Final Boss (Minotaur):
 The final boss of the game, minotaur is a terrifying hybrid creature that combines the traits of multiple animal types.
 It will possess a variety of powerful attacks and abilities, such as ranged projectiles, area-of-effect attacks, or call the other animals to assist it. 
