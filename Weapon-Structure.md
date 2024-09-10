@@ -106,12 +106,57 @@
   ```
 
 ## Pickup and drop mechanic
-`RangedWeapon` | `MeleeWeapon` implement `Collectable` interface, handle updating the WeaponComponent.
+Both `RangedWeapon` and `MeleeWeapon` implement the `Collectible` interface and are responsible for managing weapon pickup and drop in the inventory system.
 
 **Key Method:**
-- `pickup(Inventory inventory)`: Update the inventory of the character pick up this weapon.
-- `drop(Inventory inventory)`: remove the weapon from the inventory and switch to default weapon (bare hands).
-
+- `pickup(Inventory inventory)`: Add this weapon to the inventory and update the `WeaponComponent` of the entity with the newly equipped weapon.
+ 
+  - **Implementation of pickup in `RangedWeapon`:**
+    ```java
+    public void pickup(Inventory inventory, Entity itemEntity) {
+        logger.info("Picking up ranged weapon - with entity");
+        inventory.setRanged(this);
+        // Add a Weapon Component
+        if (inventory.getEntity() != null && inventory.getEntity().getComponent(WeaponComponent.class) != null) {
+            logger.info("Setting ranged weapon in inventory");
+            inventory.getEntity().getComponent(WeaponComponent.class).updateWeapon(this, itemEntity);
+        } else {
+            logger.info("Inventory entity or WeaponComponent is null");
+        }
+    }
+    ```
+  - **Implementation of pickup in `MeleeWeapon`:**
+    ```java
+    public void pickup(Inventory inventory, Entity itemEntity) {
+        inventory.setMelee(this);
+        // Add a Weapon Component
+        if (inventory.getEntity() != null && inventory.getEntity().getComponent(WeaponComponent.class) != null) {
+            inventory.getEntity().getComponent(WeaponComponent.class).updateWeapon(this,
+                    itemEntity);
+            // update existing weapon
+        }
+    }
+    ```
+- `drop(Inventory inventory)`: Removes this weapon from the specified inventory and switches the `WeaponComponent` of the entity to a default weapon (bare hands).
+ 
+  - **Implementation of drop in `RangedWeapon`:**
+    ```java
+   public void drop(Inventory inventory) {
+        inventory.resetRanged();
+        if (inventory.getEntity() != null && inventory.getEntity().getComponent(WeaponComponent.class) != null) {
+            inventory.getEntity().getComponent(WeaponComponent.class).dropRangeWeapon();
+        }
+    }
+    ```
+  - **Implementation of drop in `MeleeWeapon`:**
+    ```java
+    public void drop(Inventory inventory) {
+        inventory.resetMelee();
+        if (inventory.getEntity() != null && inventory.getEntity().getComponent(WeaponComponent.class) != null) {
+            inventory.getEntity().getComponent(WeaponComponent.class).dropMeleeWeapon(); // remove weapon
+        }
+    }
+    ```
 `ConcreteRangedWeapon` | `ConcreteMeleeWeapon` extends `RangedWeapon` and `MeleeWeapon` respectively. Used to store specific weapon properties (fire rate, ammo, etc).
 
 **Key Method:**
