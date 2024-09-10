@@ -17,6 +17,11 @@
 
 ## Game Features
 <details>
+  <summary>Utilities</summary>
+  * [Loaded Factory](Loaded-Factory)
+</details>
+
+<details>
   <summary>Animals</summary>
 
   * [Overview](Animal-Overview)
