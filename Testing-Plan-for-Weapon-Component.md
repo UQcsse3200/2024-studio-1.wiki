@@ -259,6 +259,84 @@ The purpose of this test plan is to validate the functionality of the WeaponComp
 
 **Expected Outcome:** `getReloadTime()` returns `Integer.MAX_VALUE`.
 
+---
+
+## Integration Testing
+
+1. **Weapon-Entity Integration**: 
+   - Test the complete lifecycle of a weapon from creation to association with a player entity.
+   - Verify that weapon attributes are correctly applied when the weapon is equipped by a player.
+
+2. **Weapon Switching**: 
+   - Ensure smooth transitions when switching between different weapons.
+   - Verify that weapon attributes are updated correctly during switches.
+
+3. **Combat System Integration**: 
+   - Test how the WeaponComponent interacts with the game's combat system.
+   - Verify damage calculation, range detection, and ammo management during combat scenarios.
+
+4. **UI Integration**: 
+   - Ensure that weapon information is correctly displayed in the game's UI.
+   - Test UI updates when weapon attributes change (e.g., ammo count, reload status).
+
+5. **Physics System Integration**: 
+   - Verify correct interaction between weapon range and the game's physics system.
+   - Test projectile creation and movement for ranged weapons.
+
+6. **Audio System Integration**: 
+   - Ensure that appropriate sound effects are triggered for weapon actions (firing, reloading, etc.).
+
+## Playtesting
+
+Focus on the following aspects:
+
+1. **Weapon Feel**: 
+   - Ensure that using different weapons feels satisfying and impactful.
+   - Verify that weapon attributes (damage, range, fire rate) feel balanced and appropriate.
+
+2. **Weapon Variety**: 
+   - Assess if the range of available weapons provides enough variety and strategic options.
+
+3. **Ammo Management**: 
+   - Check if ammo management feels challenging but fair.
+   - Evaluate the balance of ammo availability in the game.
+
+4. **Reload Mechanics**: 
+   - Ensure that reload times feel appropriate for each weapon type.
+   - Verify that reload animations (if present) are smooth and satisfying.
+
+5. **Weapon Switching**: 
+   - Assess the fluidity and responsiveness of weapon switching during gameplay.
+
+6. **Edge Case Scenarios**: 
+   - Test weapon behavior in various game situations (e.g., low ammo, rapid switching, environmental interactions).
+
+## Potential User Testing
+
+Consider the following methods and topics:
+
+1. **Think-aloud Protocol**: 
+   - Have users verbalize thoughts as they use different weapons and manage their attributes.
+
+2. **Questionnaires**: 
+   - Ask about the intuitiveness of weapon mechanics and attribute management.
+   - Gather opinions on the balance and feel of different weapon types.
+
+3. **Interviews**: 
+   - Conduct post-play interviews for detailed feedback on weapon mechanics and overall combat experience.
+
+4. **Direct Player Feedback**: 
+   - Get feedback on weapon responsiveness, visual and audio feedback, and overall satisfaction.
+
+5. **Surveys**: 
+   - Understand player preferences for different weapon types and attributes.
+   - Assess player perception of weapon balance and variety.
+
+6. **User Experience (UX) Metrics**: 
+   - Track engagement time with different weapons, frustration levels with ammo/reload mechanics, and overall enjoyment related to weapon interactions.
+
+7. **A/B Testing**:
+   - Test different configurations of weapon attributes (e.g., varying reload times or damage values) to find the most satisfying balance.
 
 # Conclusion
-This test plan provides comprehensive coverage of the `WeaponComponent` functionality, ensuring that all key attributes are correctly handled, initialized, and modified across different scenarios.
+This expanded test plan provides comprehensive coverage of the WeaponComponent functionality, ensuring that all key attributes are correctly handled, initialized, and modified across different scenarios. The addition of integration testing, playtesting, and user testing ensures a thorough evaluation of the weapon system from both technical and user experience perspectives. This approach will help identify any issues with the component's implementation and its impact on overall gameplay, allowing for refinement and optimization of the weapon mechanics to create a more enjoyable and balanced gaming experience.
