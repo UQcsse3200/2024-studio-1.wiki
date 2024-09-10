@@ -69,7 +69,80 @@ The purpose of this test plan is to validate the functionality of the RangeDetec
 * getEntities() returns a non-null ArrayList.
 * The size of the returned list matches the number of added entities.
 ---
-Note: some functionality such as add element or remove elements from the entities list can not be test as this will be triggered via events service call (CollisionStart).
+
+* Note: some functionality such as add element or remove elements from the entities list can not be test as this will be triggered via events service call (CollisionStart).
+
+---
+# Integration Testing
+
+1. **Entity Lifecycle with Range Detection**:
+   - Test the complete lifecycle of an entity with RangeDetectionComponent from creation to destruction.
+   - Verify that range detection works correctly with physics components and entity movement.
+
+2. **Range Transitions**:
+   - Ensure smooth transitions when entities enter and exit the detection range.
+
+3. **Component Interaction**:
+   - Verify that RangeDetectionComponent interacts correctly with CombatStatsComponent and WeaponComponent.
+
+4. **Multi-Entity Scenarios**:
+   - Test range detection with multiple entities of different types (e.g., players, NPCs, projectiles).
+
+5. **Physics Layer Interaction**:
+   - Verify correct execution of range detection across different physics layers:
+     - Entity Detection: Check that only entities on the specified layer are detected.
+     - Layer Transitions: Test behavior when entities change layers.
+
+6. **Event System Integration**:
+   - Verify correct triggering and handling of events related to range detection (e.g., entity entered/exited range).
+
+---
+## Playtesting
+
+Focus on the following aspects:
+
+1. **Detection Behavior**:
+   - Ensure that entities are detected consistently and accurately within the specified range.
+   - Verify that detection feels natural and doesn't cause unexpected gameplay behavior.
+
+2. **Visual Feedback**:
+   - Check that there's clear visual feedback when entities enter or exit the detection range (if applicable).
+
+3. **Performance**:
+   - Assess any performance issues with multiple entities being detected simultaneously.
+
+4. **Range Consistency**:
+   - Observe if the detection range feels consistent across different scenarios and environments.
+
+5. **Interaction with Game Mechanics**:
+   - Assess how range detection affects other game mechanics (e.g., combat, AI behavior).
+
+6. **Edge Case Scenarios**:
+   - Evaluate range detection in various game situations (e.g., crowded environments, through obstacles, at map edges).
+
+---
+## Potential User Testing
+
+Consider the following methods and topics:
+
+1. **Think-aloud Protocol**:
+   - Have users verbalize thoughts as they interact with entities that have range detection capabilities.
+
+2. **Questionnaires**:
+   - Ask about the intuitiveness of range-based mechanics in the game.
+   - Gather opinions on the perceived accuracy and consistency of range detection.
+
+3. **Interviews**:
+   - Conduct post-play interviews for detailed feedback on how range detection affects gameplay experience.
+
+4. **Direct Player Feedback**:
+   - Get feedback on how noticeable and impactful range detection is during gameplay.
+
+5. **Surveys**:
+   - Understand player perception of range-based mechanics and their impact on game strategies.
+
+6. **User Experience (UX) Metrics**:
+   - Track engagement time with range-based mechanics, frustration levels, and overall enjoyment related to range detection interactions.
 
 # Conclusion
-This test plan provides comprehensive coverage of the RangeDetectionComponent functionality, ensuring that entity detection, range management, and physics layer interactions are correctly handled across different scenarios. The tests validate the component's ability to track entities within its range and interact with other game components, which is crucial for proper game mechanics and interactions.
+This expanded test plan provides comprehensive coverage of the RangeDetectionComponent functionality, ensuring that range detection, entity tracking, and related gameplay mechanics are correctly handled across different scenarios. The inclusion of integration testing, playtesting, and user testing ensures a thorough evaluation of the range detection system from both technical and user experience perspectives. This approach will help identify any issues with the component's implementation and its impact on overall gameplay, allowing for refinement and optimization of the range detection mechanics.
