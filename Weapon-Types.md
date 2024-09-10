@@ -1,1 +1,1 @@
-Weapon
+There are two types of Weapons categoreis avalibe that are MeleeWeapon and RangedWeapon which inherits from WeaponComponet.Furthermore then we have Knife,ConcreteMeleeWeapon that inherits from MeleeWeapon and Shotgun, ConcreteRangedWeapon  that inherits from RangedWeapon.
