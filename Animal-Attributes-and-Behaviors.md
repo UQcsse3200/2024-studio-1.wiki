@@ -1,7 +1,7 @@
 # Main Description of Animal Attributes and Behaviours
 The game features a variety of escaped experimental animals that the player must contend with as they progress through the facility. Each animal type has unique attributes and behaviours that present distinct challenges for the player to overcome.
 
-* ###Basic Animals
+* ## Basic Animals
 * ### Rats:
 Highly mobile and agile, these small animals can quickly dart around the environment.
 They have the ability to "dash" the player, dealing damage.
