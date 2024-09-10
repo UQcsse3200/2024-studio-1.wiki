@@ -24,6 +24,9 @@ Stationary and if player gets too close then it one shot bites
 Crocodiles are resilient to most melee attacks, requiring the player to use ranged weapons or specific tactics to effectively take them down.
 * ### Dogs:
 Dogs are characterised by their fast charges towards the player and relentless pursuit. While not engaged with the player, they wander around a point at a regular speed, while watching for any player that gets too close. They have medium health and damage.
+* ### Dragon:
+Dragons are characterized by their fast charges towards the player and releasing a projectile on it , upon collision of projectile with the player health will be reduced.
+
 * ## Boss Animals
 * ### Final Boss (Minotaur):
 The final boss of the game, minotaur is a terrifying hybrid creature that combines the traits of multiple animal types.
