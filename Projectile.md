@@ -33,23 +33,7 @@ ProjectileAttackComponent. This component depends on projectileActions, Collider
 3. **Collision Detection**
    - **Description**: Projectiles utilize the collision detection mechanisms provided by the `HitboxComponent`. When a projectile collides with an enemy, terrain, or other objects, the `ProjectileAttackComponent` oncollision() is activated. 
 
-### **Features**
 
-- **Damage Output**: Each projectile can deal varying amounts of damage to targets upon impact, influenced by the attributes set in the `ProjectileConfig` and the weapon that fired it.
-
-- **Speed and Velocity**: Projectiles have defined speeds based on their configuration, affecting how quickly they reach their targets. The movement speed can also be modified by the weapon's firing mechanics and the projectile's initialization.
-
-- **Status Effects**: Specific projectiles can impose status effects on targets (e.g., freezing, burning, poisoning), altering enemy behaviors and health over time.
-
-- **Visual and Audio Effects**: Projectiles come equipped with animations as defined in the `ProjectileConfig`, providing feedback to players and enhancing the overall combat experience.
-
-### **Types of Projectile Effects**
-
-Depending on the type of projectile, various behaviours may occur upon impact, such as:
-
-- **Damage Application**: Standard projectiles deal direct damage to enemies upon impact, calculated using the combat stats defined in the `CombatStatsComponent`.
-
-- **Area of Effect**: Explosive projectiles cause damage to all nearby enemies, affecting all targets within a specified radius, facilitating strategic gameplay.
 
 ### **Conclusion**
 
