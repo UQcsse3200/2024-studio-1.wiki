@@ -101,6 +101,7 @@
   * [Items structure](https://github.com/UQcsse3200/2024-studio-1/wiki/Items-structure)
   * [Player interaction with item](https://github.com/UQcsse3200/2024-studio-1/wiki/Player-interaction-with-item)
   * [Testing plan for items](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-plan-for-items)
+  * [Items key methods](https://github.com/UQcsse3200/2024-studio-1/wiki/Items-key-methods)
 </details>
 
 ## User Guide
