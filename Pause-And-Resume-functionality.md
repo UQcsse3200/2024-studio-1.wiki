@@ -5,8 +5,11 @@ The Pause and resume feature provides user the ability to pause the current game
 The "pause symbol" button and the pause  functionality can be found in the main game area screen.
 The "resume" button and the resume functionality can be found in the pause menu.
 
-
+# This is Paused screen
 ![Paused image](https://github.com/UQcsse3200/2024-studio-1/blob/main/assets/wiki/Screenshot%20(751).png)
+
+# This is Resumed screen
+![Resumed image](https://github.com/UQcsse3200/2024-studio-1/blob/main/assets/wiki/Screenshot%20(754).png)
 
 ## **Technical Information**
 The updated render function inside MainGameScreen.java is used to call renderer.render() method based on value of the idPaused varible
