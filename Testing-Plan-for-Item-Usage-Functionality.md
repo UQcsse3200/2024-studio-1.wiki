@@ -26,12 +26,15 @@ This manual testing plan details the process for verifying the functionality of 
        6. Verify that any effects of using the MedKit (e.g., health restoration) are applied to the player.
      - **Expected Result**: The MedKit is removed from the inventory, and the player's health is updated.
    
-  * Evidence: 
+   - Evidence: 
+_Successful upon testing_
 Before Key Press:
 ![image](https://github.com/user-attachments/assets/a2f9d427-87d8-4859-b20a-30b739f47237)
  
 After Key Press:
+
 ![image](https://github.com/user-attachments/assets/ea2c18de-ec22-4ed3-b1a4-78b668b501af)
+
 ---
  - **Scenario 2: Basic Item Usage**
      - **Objective**: Verify that pressing the correct key triggers the usage of Shield Potion.
@@ -43,6 +46,14 @@ After Key Press:
        5. Observe the UI to confirm the Shield Potion is removed from the inventory.
        6. Verify that any effects of using this item are applied to the player.
      - **Expected Result**: The Shield Potion is removed from the inventory, and the player's health is updated.
+_Successful upon testing_
+Evidence: 
+When shield is picked up: 
+![image](https://github.com/user-attachments/assets/5a6bca0e-1fc1-44a1-998f-2a1c8ebd15f9)
+
+When `2` is pressed, the shield is applied to the player:
+![image](https://github.com/user-attachments/assets/5b108c8b-680b-44dd-af3f-1594ca2c5424)
+
 ---
 - **Scenario 3: Basic Item Usage**
      - **Objective**: Verify that pressing the correct key triggers the usage of Bandage.
@@ -55,6 +66,7 @@ After Key Press:
        6. Verify that any effects of using the bandage ( are applied to the player.
 
      - **Expected Result**: The Bandage is removed from the inventory, and the player's health is updated.
+_Successful upon testing_
 ---
    - **Scenario 4: Multiple Items**
      - **Objective**: Ensure that using one item does not affect other items in the inventory.
@@ -69,9 +81,14 @@ After Key Press:
 _Successful when tested_
 Evidence: 
 A Medkit and a Shield Potion is picked up
+![image](https://github.com/user-attachments/assets/9aeeb406-3e4a-4c23-ba25-e2461ff77cfa)
 
-A
-   - **Scenario 3: Non-Existent Item Usage**
+Medkit is used by pressing `1`, causing player's health to increase to 100, but shield potion is still in player's inventory
+
+Press `2` to verify that shield potion is still usable
+
+
+   - **Scenario 5: Non-Existent Item Usage**
      - **Objective**: Verify that trying to use an item not present in the inventory has no effect.
      - **Steps**:
        1. Start the game and navigate to the main screen.
@@ -87,7 +104,7 @@ After pressing `1`, `2`, `3`, no effects on player's state were observed as the 
 
 2. **Edge Case Tests**
 
-   - **Scenario 4: Invalid Key Binding**
+   - **Scenario 6: Invalid Key Binding**
      - **Objective**: Ensure the system handles invalid key presses properly.
      - **Steps**:
        1. Start the game and navigate to the main screen.
