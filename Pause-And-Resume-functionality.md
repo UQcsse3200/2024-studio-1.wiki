@@ -8,27 +8,21 @@ The "resume" button and the resume functionality can be found in the pause menu.
 ![Screenshot 2024-09-11 at 00 01 19](https://github.com/user-attachments/assets/9087e9d9-032e-4922-a33a-011826ed2980)
 
 ## **Technical Information**
-The "Save" button and save game functionality are saved in `MainGameExitDisplay.java`.
-
-The newly-added EntityCoordinates class is used to save the coordinates of the enitities in the map.
+The updated render function inside MainGameScreen.java is used to call renderer.render() method based on value of the idPaused varible
 ```
-public class EntityCoordinates {
-    private float x;
-    private float y;
+public void render(float delta) {
+        ui.earlyUpdate();
+        ui.update();
 
-    public EntityCoordinates(float x, float y) {
-      this.x = x;
-      this.y = y;
+        if (isPaused) {
+            renderer.render();
+            return;
+        }
+        physicsEngine.update();
+        ServiceLocator.getEntityService().update();
+        ServiceLocator.getGameAreaService().update();
+        renderer.render();
     }
-
-    public float getX() {
-      return x;
-    }
-
-    public float getY() {
-      return y;
-    }
-  }
 ```
 
 All entity coordinates will be added into the entities array as in the loop below. Then the coordinates in the array will be added to the `save.json` file located in the configs folder.
