@@ -22,15 +22,25 @@ String[][] paragraphs = {{
             }
         };
 ```
-Components like texts and buttons of the menu are displayed in a table, which makes everything aligned and have the same structure with every other screens. A for loop is used to add every descriptions and pictures into the table:
+
+Components of the menu are displayed in a table, which makes everything aligned and have the same structure with every other screens:
 ```
 Table table = new Table();
-for (int i = 0; i < animalDescriptions.length; i++) {
-            Image animalImage = new Image(new Texture(Gdx.files.internal(animalImagePaths[i])));
-            Label animalLabel = new Label(animalDescriptions[i], skin);
+        table.add(instruction).left().padRight(10f);
+        table.row().padTop(40f);
 
-            table.add(animalImage).size(75, 70).pad(10);
-            table.add(animalLabel).pad(10).left().row();
+        for (String[] paragraph : paragraphs) {
+            for (int i = 0; i < paragraph.length; i++) {
+                String line = paragraph[i];
+                Label label = new Label(line, skin);
+                table.add(label).left().expandX();
+
+                // Different padding for end of paragraph
+                boolean lastLine = (i + 1 == paragraph.length);
+                table.row().padTop(lastLine ? 40f : 10f);
+            }
         }
-return table;
+        table.add(animalBtn).left().expandX();
+        table.row().padTop(10f);
+        table.add(weaponBtn).left().expandX();
 ```
