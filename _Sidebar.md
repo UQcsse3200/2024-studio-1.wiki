@@ -40,6 +40,7 @@
 
   * [[Difficulty selection from main menu]]
   * [[How To Play Menu]]
+  * [[Saving/Loading Feature]]
 </details>
 
 <details>
