@@ -6,16 +6,16 @@ Animal attacks are a core component of enemy behaviour in the game, providing un
 ## Attack Components
 Animal attacks are managed through AttackComponent classes, which handle the logic for executing attacks when certain conditions are met (e.g., proximity to the player). The architecture includes:
 
-- **`AttackBehaviour` Interface**: Defines the key methods `performAttack`, `applyEffects`, and `canAttack`, ensuring consistency across different attack types.
-- **`AttackComponent` (Abstract Class)**: Implements `AttackBehaviour` and extends `Component`. It provides the base functionality for attacks, including cooldown management and effect application.
-- **`MeleeAttackComponent`**: Extends `AttackComponent` and handles close-range attacks. This component triggers when the animal is within a specified attack range of the target (usually the player).
-- **`RangeAttackComponent`**: Extends `AttackComponent`, handling ranged attacks. This component also triggers when the target is within a specified range. It takes an extra parameter for the type of ranged attack - single shot or spread shot.
+- **AttackBehaviour Interface**: Defines the key methods `performAttack`, `applyEffects`, and `canAttack`, ensuring consistency across different attack types.
+- **AttackComponent (Abstract Class)**: Implements `AttackBehaviour` and extends `Component`. It provides the base functionality for attacks, including cooldown management and effect application.
+- **MeleeAttackComponent**: Extends `AttackComponent` and handles close-range attacks. This component triggers when the animal is within a specified attack range of the target (usually the player).
+- **RangeAttackComponent**: Extends `AttackComponent`, handling ranged attacks. This component also triggers when the target is within a specified range. It takes an extra parameter for the type of ranged attack - single shot or spread shot.
 
 ## Effects
 Attack effects are additional actions triggered by attacks, such as knockback, poison, or stun. These effects can be applied to the target to enhance the complexity and strategy of combat. The architecture includes:
 
-- **`Effect` Interface**: Defines effect's key methods, `apply`, `update` and `remove`.
-- **`Effect Factory`**: Responsible for creating various effects based on configurations specified in the `NPCs.json` file. The factory supports different types of effects, with some currently implemented such as knockback, and others planned for future updates.
+- **Effect Interface**: Defines effect's key methods, `apply`, `update` and `remove`.
+- **Effect Factory**: Responsible for creating various effects based on configurations specified in the `NPCs.json` file. The factory supports different types of effects, with some currently implemented such as knockback, and others planned for future updates.
 
 # Configuration
 Animal attacks are configured in the `NPCs.json` file, where parameters for each animal's attack component can be changed. Example configuration for a dragon is shown below.
