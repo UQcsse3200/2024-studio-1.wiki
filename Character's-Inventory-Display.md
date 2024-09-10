@@ -46,6 +46,15 @@ entity.addComponent(new PlayerInventoryDisplay(new inventoryComponent);
 ## UML DIAGRAM
 <img width="617" alt="image" src="https://github.com/user-attachments/assets/dc32dda0-99d7-4789-816d-140b356b38f5">
 
+## SEQUENCE DIAGRAM
+Player Inventory Display
+
+<img width="591" alt="image" src="https://github.com/user-attachments/assets/07364011-3a18-4a91-a9c9-a98668d75617">
+
+Player Health Display
+
+<img width="806" alt="image" src="https://github.com/user-attachments/assets/59311a85-5150-4483-9471-1cd3aec8db1a">
+
 ## Behind the Scenes
 ### Why a Table-Based UI? 
 Using a Table to display the inventory provides flexibility in layout and easy management of UI elements. The table layout ensures that new items are correctly aligned and spaced, improving readability and user experience.
