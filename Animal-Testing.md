@@ -9,6 +9,8 @@
 - WaitTask
 - BossAttackTask
 - RunAwayTask
+- MeleeAttackComponent
+- RangeAttackComponent
 
 ## Unit Testing
 
@@ -87,6 +89,46 @@
 3. **Range-based Activation**: Test that entity doesn't run if target is not within specified range.
 4. **Auto-stop Behavior**: Verify automatic stopping when far enough from target.
 5. **Configuration Handling**: Test correct use of provided configuration.
+
+### MeleeAttackComponent
+
+1. **Perform Attack In-range**: 
+   - Check if an attacker successfully damages the target when the target is within attack range and sufficient time has passed for the attack to occur.
+   - Verify that the target's health decreases as expected, indicating the attack was successful.
+   - Time is simulated to allow an attack.
+
+2. **No Attack during Cooldown**: 
+   - Verify that the attacker cannot deal damage during the attack cooldown period.
+   - The attacker and target are positioned within attack range.
+
+3. **No Attack Out-of-range**: 
+   - Ensure that the attacker cannot damage the target if the target is out of attack range.
+   - The attacker and target are positioned far apart, beyond the attack range.
+   - Time is simulated to pass and then verify that no damage is inflicted on the target since it is out of range.
+
+### RangeAttackComponent
+
+1. **Perform Attack In-range**: 
+   - Tests if the RangeAttackComponent successfully creates and shoots a projectile towards the target when within range.
+   - The attacker and target are positioned within shooting range and simulates time passage to trigger the attack.
+   - After triggering the attack, it verifies that the projectile moves by comparing its position before and after updates.
+
+2. **No Attack during Cooldown**: 
+   - Ensures that a new projectile is not created during the attack cooldown period.
+   - The attacker and target are positioned within attack range. The attacker updates, firing a projectile.
+   - Simulates a time passage of 0.2f seconds (not enough to reset the cooldown)
+   - Check whether the same projectile is still the latest one after another update call, meaning no new projectile was created.
+
+3. **Attack after Cooldown**: 
+   - Tests whether a new projectile is created after the attack cooldown period has elapsed.
+   - The attacker and target are positioned within attack range. The attacker updates, firing a projectile.
+   - Simulates a time passage of 5f seconds (enough for cooldown).
+   - Check if a new projectile is created after the cooldown period by comparing the old and new projectiles.
+
+3. **No Attack Out-of-range**: 
+   - Verifies that no projectile is created when the target is out of the attack range.
+   - The attacker and target are positioned far apart, beyond the attack range. Simulates time passage to allow for an attack attempt.
+   - Checks whether a projectile is created.
 
 ## Integration Testing
 
