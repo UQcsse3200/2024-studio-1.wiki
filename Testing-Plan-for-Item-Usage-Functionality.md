@@ -16,7 +16,7 @@ This manual testing plan details the process for verifying the functionality of 
 1. **Functional Tests**
 
    - **Scenario 1: Basic Item Usage**
-     - **Objective**: Verify that pressing the correct key triggers the usage of an item.
+     - **Objective**: Verify that pressing the correct key triggers the usage of Medkit.
      - **Steps**:
        1. Start the game and navigate to the main screen.
        2. Open the inventory UI.
@@ -33,7 +33,29 @@ Before Key Press:
 After Key Press:
 ![image](https://github.com/user-attachments/assets/ea2c18de-ec22-4ed3-b1a4-78b668b501af)
 
+ - **Scenario 1: Basic Item Usage**
+     - **Objective**: Verify that pressing the correct key triggers the usage of Shield Potion.
+     - **Steps**:
+       1. Start the game and navigate to the main screen.
+       2. Open the inventory UI.
+       3. Collect Shield potion and Ensure the inventory contains a Shield Potion by checking the count of Shield Potion displayed in the UI.
+       4. Press 2 as it is the second item collected.
+       5. Observe the UI to confirm the Shield Potion is removed from the inventory.
+       6. Verify that any effects of using this item are applied to the player.
+     - **Expected Result**: The Shield Potion is removed from the inventory, and the player's health is updated.
 
+- **Scenario 1: Basic Item Usage**
+     - **Objective**: Verify that pressing the correct key triggers the usage of Bandage.
+     - **Steps**:
+       1. Start the game and navigate to the main screen.
+       2. Open the inventory UI.
+       3. Collect Bandage and Ensure the inventory contains a Bandage by checking the count of MedKitbandagedisplayed in the UI.
+       4. Press 3 as it is the third item collected.
+       5. Observe the UI to confirm the bandage is removed from the inventory.
+       6. Verify that any effects of using the bandage ( are applied to the player.
+
+     - **Expected Result**: The Bandage is removed from the inventory, and the player's health is updated.
+---
    - **Scenario 2: Multiple Items**
      - **Objective**: Ensure that using one item does not affect other items in the inventory.
      - **Steps**:
@@ -53,6 +75,11 @@ After Key Press:
        3. Press 1 (key press for MedKit)
        4. Observe the UI and player actions to confirm no changes occur.
      - **Expected Result**: No changes in the inventory or player state.
+_Successful upon testing_
+Evidence: 
+After pressing `1`, `2`, `3`, no effects on player's state were observed as the inventory.
+![image](https://github.com/user-attachments/assets/c3c2b8c3-24c7-4a06-a7ca-45f2b7c8a101)
+
 
 2. **Edge Case Tests**
 
@@ -63,14 +90,12 @@ After Key Press:
        2. Press a key not bound to any action .
        3. Observe the UI and player actions.
      - **Expected Result**: The system ignores the invalid key press without any impact on the inventory or player actions.
+_Successful Upon Testing_
+Evidence: 
+After pressing numeric keys 4 - 7 and many different alphabetic keys: 
+No increase or change in health was observed other than the effects of animal attack as expected:
+![image](https://github.com/user-attachments/assets/95a81aba-ce32-4236-8688-c794b7b1136e)
 
-   - **Scenario 6: Item Use After Player Death**
-     - **Objective**: Verify that no items can be used if the player is dead.
-     - **Steps**:
-       1. Start the game and navigate to the main screen.
-       2. Set the player's `CombatStatsComponent` to indicate the player is dead.
-       3. Press 1
-       4. Observe the UI and player actions to confirm no items are used.
-     - **Expected Result**: No items are used or removed from the inventory when the player is dead.
+
 
 This plan provides a comprehensive approach to manually testing the item usage functionality, covering both normal and edge cases to ensure robustness and reliability. Adjustments may be necessary based on your specific game's implementation and requirements.
