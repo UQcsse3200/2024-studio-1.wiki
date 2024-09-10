@@ -58,6 +58,7 @@
   * [Player-(and-other-NPC)-invincibility-frames](https://github.com/UQcsse3200/2024-studio-1/wiki/Player-(and-other-NPC)-invincibility-frames)
   * [Test Plan for Inventory System](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-Plan-for-Inventory-system)
   * [Test Plan for Player's Interaction with Items](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-Plan-for-Item-Usage-Functionality)
+  * [Test Plan for Player's Inventory Display](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-Plan-for-Player's-UI-%E2%80%90-Manual-testing)
   * [Test Plan for Saving Character State](https://github.com/UQcsse3200/2024-studio-1/wiki/Test-Plan-for-Saving-Character-State)
 </details>
 
