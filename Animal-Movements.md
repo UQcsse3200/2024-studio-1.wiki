@@ -78,6 +78,29 @@ The `AttackTask` class makes animals execute a quick movement towards player whe
 AITaskComponent aicomponent = new AITaskComponent().addTask(AttackTask);
 ```
 
+## Boss Ai (Sprint 2)
+BossAiTaskComponent implements the task allocation based not on priority but randomly from a list tasks. 
+```java
+  public BossAITaskComponent addTask(PriorityTask task) {
+    logger.debug("{} Adding task {}", this, task);
+    Tasks.add(task);
+    task.create(this);
+    return this;
+  }
+
+  private PriorityTask getRandomTask(){
+    //for when attacks can be stored in sequence
+    return getRandomMovement();
+  }
+
+  private PriorityTask getRandomMovement(){
+    Random random = new Random();
+    int randomIndex = random.nextInt((Tasks.size()-1)); 
+    return Tasks.get(randomIndex); 
+  }
+```
+
+
 ## UML Diagram
 ![UML_Movements](https://github.com/user-attachments/assets/d1170ae3-832d-4c6b-8429-3c7cea40c58b)
 
