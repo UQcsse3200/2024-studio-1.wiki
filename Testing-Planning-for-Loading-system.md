@@ -24,13 +24,17 @@ The character's state is loaded using the `player_save.json` file located in the
 In addition to default attributes such as name, health, and favourite colour, the `player_save.json` file contains a list of items the player has collected during the game, as well as the equipped melee and ranged weapons.
 
 ## Expected Outcome
+Picture taken from individual branch
+![Screenshot 2024-09-11 at 9 16 11 am](https://github.com/user-attachments/assets/4374cca8-b8a3-41f6-99d4-4e3fb6dc5574)
 When the game loads the player's saved state:
 - The UI should display a list of items, including **bandage** and **energydrink**, in the player's inventory.
 - The equipped weapons (melee: **knife**, ranged: **shotgun**) should be reflected in the player's inventory, with the correct quantities displayed in the UI.
 
+Picture taken from main branch
+![Screenshot 2024-09-11 at 1 25 50 am](https://github.com/user-attachments/assets/d43fb4cd-65bd-49d9-a92d-2585dd578158)
+
 # Current Issue
-Currently, the UI in the `components/player/PlayerStatsDisplay` class is not updating to reflect the saved state of the equipped weapons. This issue results in the UI failing to display the correct number of melee and ranged weapons, even though the data is correctly loaded from the JSON file.
-Additionally, `components/player/PlayerInventoryDisplay` class face the similar issue which need to be implemented. 
+The changes and updates from player-ui does not handle the case from loading items from the system even though data is loaded, need to be fixed to be adapted later. Though so the health was displayed correctly which state that the data is loaded successfully
 
 # What should be fixed in next sprint
 The Display UI for both items and weapons should be added new method for updating the correct number of items and weapons in order to enhance the user's experience
