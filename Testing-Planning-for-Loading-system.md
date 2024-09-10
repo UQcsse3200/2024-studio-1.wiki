@@ -31,7 +31,8 @@ When the game loads the player's saved state:
 - The equipped weapons (melee: **knife**, ranged: **shotgun**) should be reflected in the player's inventory, with the correct quantities displayed in the UI.
 
 Picture taken from main branch
-![Screenshot 2024-09-11 at 1 25 50 am](https://github.com/user-attachments/assets/d43fb4cd-65bd-49d9-a92d-2585dd578158)
+![Screenshot 2024-09-11 at 9 24 52 am](https://github.com/user-attachments/assets/84cce0eb-d6cd-41dd-b243-b374b7277eef)
+The screenshot shows that health is loaded successfully, which state that data is loaded, but due to labelling and some issue when merged into main the UI didn't update the corresponding information like the old UI did
 
 # Current Issue
 The changes and updates from player-ui does not handle the case from loading items from the system even though data is loaded, need to be fixed to be adapted later. Though so the health was displayed correctly which state that the data is loaded successfully
