@@ -17,6 +17,10 @@ ProjectileActions. This component is dependant on a phsyicsMovmentComponent, and
 
 ProjectileAttackComponent. This component depends on projectileActions, ColliderComponent, CombatStatsComponent and renderAnimaitonComponent. This component will force any qualifying entity into a projectile lifecycle. Entities with this component are expected to behave like a bullet. They are shot on creation, and a collision is waited on, when collided they attempt an attack, and are then disposed. 
 
+![Projectile - sequence diagram](https://github.com/user-attachments/assets/1babd935-7e38-4373-aa05-45c689e3a6ba)
+
+
+
 
 ### **How to Use**
 
