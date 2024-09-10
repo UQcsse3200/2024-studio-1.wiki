@@ -1,6 +1,6 @@
 
 ##  Objective
-The objective of this task is provide users a real time display of the items on GUI during gameplay. As the player picks up items during gameplay, their information will be displayed in the bottom left corner of the screen, updating and informing the player of the items they have collected and can use during the game. These items can include energy bars, health potion, or any other items designed by items team. The information displayed includes the image of the item followed by the amount of that item player has collected. 
+The objective of this task is to provide users with a real-time display of the usable items on the GUI during gameplay. As the game begins, all usable items are displayed in the bottom left corner of the screen. As the player picks up `Usable` items, such as Medkit or shield potion or bandage, their name and icon will be displayed in this corner, updating the player on their available inventory. The display includes an image of the item and the quantity the player has collected. When the player picks up an item or finishes using it, the item's count is reflected on the display. Additionally, when an item is used, its effects are visually displayed on the screen (e.g., a shield appearing over the player's health bar to indicate the activation of the shield).
 
 ## Implementation Details: 
 ### Event System
@@ -12,7 +12,7 @@ To ensure the inventory display updates in real-time, an event system has been i
 The inventory display is a simple UI componentt placed in the bottom left corner of the screen
 - **Heading**: A heading "Collected:" is displayed above the items to label the inventory section.
 - **Item's Placement**: Collected items are listed vertically, with each new item added on a new line.
-
+Item Count Update: When the player picks up an item, the count of that item is immediately reflected on the display. Similarly, when the player uses an item, the count decreases. If an item count reaches zero, it remains visible in the inventory with a count of zero.
 
 ### UI Structure
 - **Inventory Table**: The items are displayed within a Table, allowing for a flexible position and easy updates.
@@ -21,15 +21,18 @@ The inventory display is a simple UI componentt placed in the bottom left corner
 
 
 ## Example
-- An example of this on GUI as of sprint 1 is:  
-### When no item is collected: 
-<img width="1167" alt="image" src="https://github.com/user-attachments/assets/c2b5efef-665a-4ea5-ac5f-b9d00344a9f8">
 
+- An example of this on GUI as of sprint 2 is:  
+### When no item is collected: 
+![image](https://github.com/user-attachments/assets/446691a1-76a9-4bfa-ac83-7576fc3b80c0)
 
 
 ### After collecting some items: 
-<img width="1198" alt="image" src="https://github.com/user-attachments/assets/5d81d1e4-0f89-4cce-a315-8381876b70e9">
+![image](https://github.com/user-attachments/assets/1f8a95cc-d9ec-4e45-983b-1cd1e35b01dd)
 (NOTE: This design is initial design and is to be enhanced in later sprints after considering the maps and menus)
+
+### After the use of those items:
+![image](https://github.com/user-attachments/assets/4b8aef4e-26c9-4914-a4db-1aa4b23b889c)
 
 ## Usage
 Here's a basic example of how inventory display component can be used: 
