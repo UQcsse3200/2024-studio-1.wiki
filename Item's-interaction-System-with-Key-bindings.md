@@ -79,5 +79,10 @@ This class manages the player's inventory, including item pickup and dropping.
 2. Map it to an action:
 ```Java
 private Map<KeyMapping.KeyBinding, Action> getUpActions(){
-actionMap.put(PRESS_1,  (i) -> useItem(1);
+actionMap.put(PRESS_1,  (i) -> useItem(1));
 ```
+### Example 
+When `2` is pressed on keyboard, shield is activated and is displayed on UI: 
+![image](https://github.com/user-attachments/assets/8036010e-6955-4f5e-924c-0a7bde654430)
+
+
