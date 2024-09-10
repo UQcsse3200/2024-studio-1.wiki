@@ -31,7 +31,7 @@ String[] animalDescriptions = {
                 "images/how-to-play/animals/bear.png"
         };
 ```
-Components like texts and buttons of the menu are displayed in a table, which makes everything aligned and have the same structure with every other screens. A for loop is used to add every descriptions and pictures into the table:
+Components like texts and buttons of the menu are displayed in tables, which makes everything aligned and have the same structure with every other screens. A for loop is used to add every descriptions and pictures into the table:
 ```
 Table table = new Table();
 for (int i = 0; i < animalDescriptions.length; i++) {
