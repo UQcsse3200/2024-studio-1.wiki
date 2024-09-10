@@ -28,12 +28,9 @@ This example demonstrates how to create a `LevelMap`, load a map, and retrieve r
 
 ### UML Diagram
 
-Below is a UML diagram showcasing the relationship between the `LevelMap` class and other key classes within the game. This diagram highlights the interaction and dependencies that exist between the `LevelMap` and other components responsible for room creation, map generation, and game area management.
+Below is a UML diagram showcasing the relationship between the `LevelMap` class and other key classes within the game. This diagram highlights the interaction and dependencies that exist between the `LevelMap` and other components responsible for room creation, map generation. 
 
-```plantuml
-@startuml
-...
-@enduml
-```
+![LevelMap](https://github.com/user-attachments/assets/fccaccdb-39d6-4590-8547-b96950417c79)
 
-This documentation provides an overview of the `LevelMap` class, focusing on its primary functions and the role it plays in the overall game architecture. For more detailed information on specific methods and their implementations, please refer to the source code.
+
+This documentation provides an overview of the `LevelMap` class and its dependencies, focusing on its primary functions and the role it plays in the overall game architecture.
