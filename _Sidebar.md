@@ -23,7 +23,7 @@
   * [Animal Types](Animal-Attributes-and-Behaviors)
   * [Health and Death Handling](Animal-Statistics-and-NPC-Behavior)
   * [AI Behaviour](Animal-Movements)
-  * [Attack System](Animal-Attacks)
+  * [Attack System](Animal-Attack-System)
   * [Animation System](Animal-Animations)
   * [Tasks](Animal-Tasks)
   * [Test Plan](Animal-Testing)
