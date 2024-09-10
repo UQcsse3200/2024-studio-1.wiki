@@ -12,9 +12,10 @@ Animal attacks are managed through AttackComponent classes, which handle the log
 - **`RangeAttackComponent`**: Extends `AttackComponent`, handling ranged attacks. This component also triggers when the target is within a specified range. It takes an extra parameter for the type of ranged attack - single shot or spread shot.
 
 ## Effects
-Attack effects are additional actions triggered by attacks, such as knockback, poison, or stun. These effects can be applied to the target to enhance the complexity and strategy of combat.
+Attack effects are additional actions triggered by attacks, such as knockback, poison, or stun. These effects can be applied to the target to enhance the complexity and strategy of combat. The architecture includes:
 
-**`Effect Factory`**: Responsible for creating various effects based on configurations specified in the `NPCs.json` file. The factory supports different types of effects, with some currently implemented such as knockback, and others planned for future updates.
+- **`Effect` Interface**: Defines effect's key methods, `apply`, `update` and `remove`.
+- **`Effect Factory`**: Responsible for creating various effects based on configurations specified in the `NPCs.json` file. The factory supports different types of effects, with some currently implemented such as knockback, and others planned for future updates.
 
 # Configuration
 Animal attacks are configured in the `NPCs.json` file, where parameters for each animal's attack component can be changed. Example configuration for a dragon is shown below.
