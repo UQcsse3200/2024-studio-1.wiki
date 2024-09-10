@@ -40,6 +40,8 @@
 
   * [[Difficulty selection from main menu]]
   * [[How To Play Menu]]
+  * [[Animal details]]
+  * [[Weapon details]]
   * [[Saving/Loading Feature]]
 </details>
 
