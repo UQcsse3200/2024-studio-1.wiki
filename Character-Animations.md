@@ -3,7 +3,7 @@
 ## Objectives
 
 <p> The objective of this task is to display the character and provide visual feedback in the form of animations to create a realistic game environment.
-Upon receiving events that affect the character, the corresponding animation should start. The end goal is to have multiple animations for the main character that play during relevant events, such as walking, running, jumping, attacks and death. For sprint 1, the animation for the character walking in the four directions (Up, Down, Left and Right) has been implemented as well as the idle/stationary animation. </p>
+Upon receiving events that affect the character, the corresponding animation should start. The end goal is to have multiple animations for the main character that play during relevant events, such as walking, running, jumping, attacks and death. For sprint 1, the animation for the character walking in the four directions (Up, Down, Left and Right) has been implemented as well as the idle/stationary animation. For sprint 2, this has been updated to play the damage animation and the death animation. </p>
 
 ## Implementation Details
 
@@ -16,6 +16,25 @@ Primarily for the player animation, this class has been updated to include the n
 
 ### PlayerFactory class
 This is an existing class that creates the player entity. <br> In regard to the player animation, a <code>AnimationRenderComponent</code> object has been added, which is used to add all the player animations from the <code>player.atlas</code> file. This provides the player entity with all the animations, which the <code>PlayerAnimationController</code> class then controls.
+
+### PlayerActions class
+This is an existing class that handles Player actions.
+PlayerActions class has been updated to include the death event triggers for the PlayerAnimationController class to handle. The following logic was implemented to trigger the death and stop animation, in which a boolean value is set to ensure the death is only triggered once.
+
+```
+if (entity.getComponent(CombatStatsComponent.class).isDead()) {
+  entity.getEvents().trigger("stopAnimation");
+    if (!dead) {
+      entity.getEvents().trigger("death");
+      dead = true;
+    }
+}
+```
+
+The PlayerAnimationController class handles these triggers by starting the death animation, and upon completion of the death animation, removes the character from the screen to allow the corpse to be rendered.
+
+### CombatStatsComponent class
+CombatStatsComponent class has been updated to include the damage event triggers for the PlayerAnimationController class to handle. Upon receiving a hit within the hit function, the "playerHit" trigger is called.
 
 ## Example of this on GUI
 #### The following is the character's animation in the idle state: <br>
@@ -30,10 +49,31 @@ This is an existing class that creates the player entity. <br> In regard to the 
 <img width="315" alt="left" src="https://github.com/user-attachments/assets/30d43797-0791-4ebc-a651-4cf2e8c7dc05">
 <img width="316" alt="right" src="https://github.com/user-attachments/assets/bad920ed-9adf-48ad-823a-19968ff47823">
 
+#### The following is the character damage animations upon receiving the playerHit event trigger: <br>
+
+<img width="516" alt="damage-1" src="https://github.com/user-attachments/assets/8c029f3e-9786-4d7f-8377-fd841175aac0">
+<img width="516" alt="damage-2" src="https://github.com/user-attachments/assets/ddbaebc2-8494-4c1a-b3bf-afe991d3437f">
+
+#### The following is the character death animations upon receiving the death event trigger: <br>
+
+<img width="516" alt="death-1" src="https://github.com/user-attachments/assets/c1d210e0-700b-4d94-a439-644173ec313a">
+<img width="516" alt="death-2" src="https://github.com/user-attachments/assets/727612a4-b211-4460-829b-f8bcfba72b08">
+
+
 ## UML Diagram
+The UML diagram for the updated PlayerAnimationController 
+
+<img width="416" alt="PlayerAnimationController" src="https://github.com/user-attachments/assets/75ada001-6d43-41cf-bc4e-9a69793a521b">
+
 An overview of how the PlayerAnimationController interacts with the other classes is summarised in the UML diagram below.
 
-![image](https://github.com/user-attachments/assets/03d3bc13-40f4-4701-b747-c061bed740b4)
+<img width="590" alt="PlayerAnimationController" src="https://github.com/user-attachments/assets/03d3bc13-40f4-4701-b747-c061bed740b4">
+
+## Sequence Diagram
+The sequence diagram for the walkLeft() and the create() function in PlayerAnimationController are summarised below.
+
+<img width="316" alt="PlayerAnimationController_walkLeft" src="https://github.com/user-attachments/assets/df49c62f-9f1d-4591-96ea-e3f7cc92073a"> <br>
+<img width="516" alt="PlayerAnimationController_create" src="https://github.com/user-attachments/assets/a3dba4d5-33a4-4b8d-8014-536999e02983">
 
 ## Usage
 The player animation should be contained within a png file, and the associated atlas file needs to be generated.
@@ -57,6 +97,12 @@ entity.getEvents().addListener("walkLeft", this::walkLeft);
 void walkLeft() { animationController.startAnimation("walk-left"); }
 ```
 ## Sample Testing
-Linked below is the sample of the working of the player animations in-game. <br>
+Linked below is the sample testing of the working of the player walking in-game. <br>
 
 https://github.com/user-attachments/assets/e197c4a9-3c67-4000-96b3-c7be301103d2
+
+Linked below is the sample testing of the working of the player damage and death in-game. <br>
+
+https://github.com/user-attachments/assets/e98e9ad2-41ed-4d87-96da-e5d25b4b1a6c
+
+
