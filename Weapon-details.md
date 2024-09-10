@@ -24,7 +24,7 @@ Label introLabel = new Label("Below are the available weapons in the game:", ski
                 "images/Weapons/Centered/Sword1_center.png",
         };
 ```
-Components like texts and buttons of the menu are displayed tables, which makes everything aligned and have the same structure with every other screens. A for loop is used to add every descriptions and pictures into the table:
+Components like texts and buttons of the menu are displayed in tables, which makes everything aligned and have the same structure with every other screens. A for loop is used to add every descriptions and pictures into the table:
 ```
 Table table = new Table();
 for (int i = 0; i < animalDescriptions.length; i++) {
