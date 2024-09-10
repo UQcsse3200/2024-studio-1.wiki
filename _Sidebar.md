@@ -18,6 +18,7 @@
 ## Game Features
 <details>
   <summary>Utilities</summary>
+
   * [Loaded Factory](Loaded-Factory)
 </details>
 
