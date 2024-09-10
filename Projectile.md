@@ -34,6 +34,25 @@ ProjectileAttackComponent. This component depends on projectileActions, Collider
    - **Description**: Projectiles utilize the collision detection mechanisms provided by the `HitboxComponent`. When a projectile collides with an enemy, terrain, or other objects, the `ProjectileAttackComponent` oncollision() is activated. 
 
 
+### **Assets**
+Projectile default animation.  
+
+Images/Projectile/GreenShoot.png 
+
+Images/Projectile/GreenShoot.atlas 
+
+https://github.com/UQcsse3200/2024-studio-1/tree/154-merge-projectiles-maps/source/core/assets/images/Projectiles  
+
+Citation: (ho88it,2020) 
+
+Made By: https://ho88it.itch.io/  date: 2020 
+
+Sourced From: https://ho88it.itch.io/2-d-projectile-sprites-wild-west-character-pack  date: 2024 
+
+![bolt1_strip](https://github.com/user-attachments/assets/f2438046-1bcd-4e17-8343-77427b41f676)
+
+ho88it has agreed for the public use of the pixel art. 
+
 
 ### **Conclusion**
 
