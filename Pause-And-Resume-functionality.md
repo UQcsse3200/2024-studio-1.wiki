@@ -25,18 +25,15 @@ public void render(float delta) {
     }
 ```
 
-All entity coordinates will be added into the entities array as in the loop below. Then the coordinates in the array will be added to the `save.json` file located in the configs folder.
+All Created pauseGame and unpause function in MainGameExitDisplay.java. Assign the isPaused value based on the function being called.
 ```
-public void saveGame() {
-    Array<EntityCoordinates> entities = new Array<>();
-    for (Entity entity : ServiceLocator.getEntityService().getEntities()) {
-       Vector2 pos = entity.getPosition();
-       float x = pos.x;
-       float y = pos.y;
-       EntityCoordinates coordinates = new EntityCoordinates(x, y);
-       entities.add(coordinates);
-    }
-    String filePath = "configs/save.json";
-    FileLoader.writeClass(entities, filePath, FileLoader.Location.LOCAL);
-    logger.debug("Game saved to: " + filePath);
+public void pauseGame() {
+    MainGameScreen.isPaused = true;
+    stage.addActor(pauseTable);
+    table.remove();
+  }
+  public void unpause() {
+    MainGameScreen.isPaused = false;
+    pauseTable.remove();
+    stage.addActor(table);
   }
