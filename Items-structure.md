@@ -25,12 +25,14 @@ This class extends the 'BuffItem' class and gives the player a specific buff.
 ![UML_FINAL](https://github.com/user-attachments/assets/f4b34edc-8115-476b-9b67-e71bc3f5f1db)
 
 # Sequence diagram (Key methods - Health items)
-
 #Medkit (`apply()`)
+
 ![MedKit_apply](https://github.com/user-attachments/assets/a06bcc80-b57d-427b-af67-32b045daf266)
 
 #Bandage (`apply()`)
+
 ![Bandage_apply](https://github.com/user-attachments/assets/6beed4c4-ac50-45ed-b987-397255dec7f9)
 
 #Syringe (`effect()`)
+
 ![Syringe_effect](https://github.com/user-attachments/assets/4173edb2-28a1-4253-8b74-e0ef62108aa6)
