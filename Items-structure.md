@@ -23,3 +23,9 @@ This class extends the 'BuffItem' class and gives the player a specific buff.
 
 # UML diagram
 ![UML_FINAL](https://github.com/user-attachments/assets/f4b34edc-8115-476b-9b67-e71bc3f5f1db)
+
+# Sequence diagram (Key methods - Health items)
+
+#Medkit (`apply()`)
+
+
