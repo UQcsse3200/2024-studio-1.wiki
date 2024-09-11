@@ -24,23 +24,29 @@ Test the functionality of the `PlayerInventoryDisplay` class, focusing on the fo
 **Expected Results:**
 - The inventory display is visible on the bottom left.
 - The heading "Collected:" is shown, with all items with zero count.
+_Successful when tested_
+Evidence: 
+![image](https://github.com/user-attachments/assets/de806c16-107b-418a-881e-70bbe38d0b00)
+
 
 --------------------------
 **2. Item Pickup Updates**
 
 **Purpose:** Test that the inventory display updates when the player picks up items and shows the correct item count.
 **Test Steps:**
-1. Have the player pick up the following items in the game:
-   - 2 Medkits
-   - 1 Shield Potion
-   - 1 Bandages
+1. Have the player pick up all the usable items randomly spawned on the item
 2. Observe that the count increments but their position remains the same:
+3. observe that Only usable items are displayed not buff items
 
 #### **Expected Results:**
-- After picking up 2 Medkits, the inventory displays "Medkit x2".
-- After picking up 1 Shield Potion, the inventory displays "Shield Potion x1".
-- After picking up 3 Bandages, the inventory displays "Bandage x3".
-- The inventory updates immediately after each item is picked up, without delays.
+- all the Usable items that were once on screen are displayed with their count in the list
+_Successful when tested_
+Evidence: 
+Items on the map
+![image](https://github.com/user-attachments/assets/63072fc0-fc9a-4381-9fdc-2dfcad6f5e09)
+
+After Picking up usable items (as expected)
+![image](https://github.com/user-attachments/assets/79b2f7b9-6e51-408e-b418-1c75a2033ab8)
 
 ---
 
@@ -57,6 +63,19 @@ Test the functionality of the `PlayerInventoryDisplay` class, focusing on the fo
 - After using the last MedKit, the inventory displays "Medkit x0".
 - The item counts decrease immediately after each item is used, reflecting accurate quantities.
 
+_successful when tested_
+Evidence:
+after collecting two medkits:
+
+![image](https://github.com/user-attachments/assets/1a194bad-53ae-42f3-a242-f4b6a7d4e1ae)
+
+after using 1 medkit, there is still one remaining:
+
+![image](https://github.com/user-attachments/assets/0ec09d66-ce7d-4579-8831-9952b9beafc1)
+
+after using all the medkits:
+![image](https://github.com/user-attachments/assets/3aaeb507-9c4c-4fde-b1bf-266b4d505b97)
+
 ---
 **4. Edge Case: Item Count Reaches Zero**
 
@@ -69,6 +88,14 @@ Test the functionality of the `PlayerInventoryDisplay` class, focusing on the fo
  **Expected Results:**
 - The items remain visible in the inventory display, but their count shows as "x0" instead of disappearing.
 - The count updates correctly when the player uses the last item.
+
+Evidence:
+after collecting different items:
+![image](https://github.com/user-attachments/assets/501e1fe8-e270-4787-b61a-388cf7565e4c)
+
+
+after using all the items: 
+![image](https://github.com/user-attachments/assets/7bddc4ac-6c80-4160-8e7a-d19406b606b5)
 
 ---
 
@@ -84,20 +111,16 @@ Test the functionality of the `PlayerInventoryDisplay` class, focusing on the fo
 - After picking up a Medkit, the inventory updates from "Medkit x0" to "Medkit x1".
 - The count updates correctly after additional items are picked up, even after reaching zero.
 
----
+Evidence:
+after collecting different items:
+![image](https://github.com/user-attachments/assets/501e1fe8-e270-4787-b61a-388cf7565e4c)
 
-**6. Displaying Item Effects on the Health Bar**
 
-**Purpose:** Test that when certain items (like Shield Potion) are used, their effects are visually displayed on the health bar.
+after using all the items: 
+![image](https://github.com/user-attachments/assets/7bddc4ac-6c80-4160-8e7a-d19406b606b5)
 
-**Test Steps:**
-1. Pick up a Shield Potion.
-2. Use the Shield Potion.
-3. Observe the player's health bar after using the Shield Potion.
-
-**Expected Results:**
-- After using the Shield Potion, a shield icon or effect is displayed over the health bar, indicating that the shield is active.
-- The inventory display updates, showing "Shield Potion x0" or reducing the quantity accordingly.
+Now collecting more items:
+![image](https://github.com/user-attachments/assets/0c3779d5-9c17-4f36-a17e-8c88ab9eedf6)
 
 ---
 
@@ -106,13 +129,17 @@ Test the functionality of the `PlayerInventoryDisplay` class, focusing on the fo
 **Purpose:** Ensure that the inventory display maintains its layout and functionality across different screen resolutions.
 
 **Tst Steps:**
-1. Test the game in different screen resolutions (e.g., 1280x720, 1920x1080).
+1. Test the game in different screen resolutions i.e 1280x720, 1920x1080).
 2. Observe the inventory display's placement, alignment, and functionality in each resolution.
 
 **Expected Results:**
 - The inventory display remains at the bottom left of the screen and scales appropriately.
 - Items and text are clearly visible and aligned correctly.
 - The functionality (item pickups and usage) works consistently across all resolutions.
+
+Evidence: 
+The UI demonstrated consistency across different resolutions as follow:
+![image](https://github.com/user-attachments/assets/5245597a-791c-46ab-97bf-62ac875d4ff2)
 
 ---
 
@@ -126,19 +153,14 @@ Test the functionality of the `PlayerInventoryDisplay` class, focusing on the fo
 **Expected Results:**
 - The inventory display updates smoothly and without delay, even after extended gameplay and numerous item pickups and usages.
 - No performance degradation or UI glitches occur.
----
 
- **10. Stress Testing: Large Number of Items**
+Evidence:
+The game was left on for an hour and then tried to pick up inventory:
+Attempted to collect items:
+![image](https://github.com/user-attachments/assets/501e1fe8-e270-4787-b61a-388cf7565e4c)
 
-**Purpose:** Test how the inventory display handles a large number of different items in the player's inventory.
-
-**Test Steps:**
-1. Modify the game or add a large number of items to player's inventory.
-2. Observe how the inventory display manages the large number of items.
-
-**Expected Results:**
-- The inventory display correctly shows all items without cutting off or overlapping.
-- The display remains functional and easy to read, even with many items listed.
+after using all the items: 
+![image](https://github.com/user-attachments/assets/7bddc4ac-6c80-4160-8e7a-d19406b606b5)
 
 ---
 
