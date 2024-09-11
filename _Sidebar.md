@@ -108,6 +108,11 @@
 
 </details>
 
+<details>
+  <summary>Music/sound</summary>
+  * [[Sound effects]]
+</details>
+
 ## User Guide
 [[Starting the game]]
 
