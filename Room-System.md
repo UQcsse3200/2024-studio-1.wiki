@@ -77,6 +77,9 @@ To utilize the Room System in your game, follow these steps:
 The diagram below depicts how each class is related to the other in the room system.
 ![Room](https://github.com/user-attachments/assets/8d94173c-deb6-4f37-8032-e2e92349a4ef)
 
+## Sequence Diagram
+The following sequence diagram depicts the sequence of how each method and classes are being called:
+![IMG_5942](https://github.com/user-attachments/assets/a8656b15-a767-489a-88a1-18fa09dab757)
 
 
 This structured approach allows for consistent and flexible room creation and management, essential for dynamic level design and gameplay experiences.
