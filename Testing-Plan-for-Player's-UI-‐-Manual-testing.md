@@ -21,6 +21,7 @@ Test the functionality of the `PlayerInventoryDisplay` class, focusing on the fo
 2. Start a new game session.
 3. Verify that the inventory display appears on the bottom left corner of the screen with the heading "Collected:" and then underneath images and name of the item with zero count.
 
+_Successful upon testing_
 **Expected Results:**
 - The inventory display is visible on the bottom left.
 - The heading "Collected:" is shown, with all items with zero count.
@@ -38,6 +39,7 @@ Evidence:
 2. Observe that the count increments but their position remains the same:
 3. observe that Only usable items are displayed not buff items
 
+_Successful upon testing_
 #### **Expected Results:**
 - all the Usable items that were once on screen are displayed with their count in the list
 _Successful when tested_
@@ -92,6 +94,7 @@ after using all the medkits:
 - The items remain visible in the inventory display, but their count shows as "x0" instead of disappearing.
 - The count updates correctly when the player uses the last item.
 
+_Successful upon testing_
 Evidence:
 after collecting different items:
 
@@ -115,6 +118,7 @@ after using all the items:
 - After picking up a Medkit, the inventory updates from "Medkit x0" to "Medkit x1".
 - The count updates correctly after additional items are picked up, even after reaching zero.
 
+_Successful upon testing_
 Evidence:
 after collecting different items:
 
@@ -144,6 +148,7 @@ Now collecting more items:
 - Items and text are clearly visible and aligned correctly.
 - The functionality (item pickups and usage) works consistently across all resolutions.
 
+_Successful upon testing_
 Evidence: 
 The UI demonstrated consistency across different resolutions as follow:
 
@@ -162,6 +167,7 @@ The UI demonstrated consistency across different resolutions as follow:
 - The inventory display updates smoothly and without delay, even after extended gameplay and numerous item pickups and usages.
 - No performance degradation or UI glitches occur.
 
+_Successful upon testing_
 Evidence:
 The game was left on for an hour and then tried to pick up inventory:
 Attempted to collect items:
