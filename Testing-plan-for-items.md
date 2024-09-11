@@ -88,10 +88,10 @@ The purpose of this plan is to test the basic functionality of all four items, t
 * **Test methods**: `effectTest()`in EnergyDrinkTest
 * **Expected outcome**: Before applying the `effect()` method of the energy drink on the entity (representing the player), the player's initial speed should be the base speed and the initial speed percentage should be 0. After applying the effect, the player's speed and speed percentage should be updated to the expected amount. 
 
-### 6. Energy drink effects when speed limit i
-* **Purpose:** To verify that the energy drink correctly updates the player's speed, as well as speed percentage (which is used for the speed stats UI)
-* **Test methods**: `effectTest()`in EnergyDrinkTest
-* **Expected outcome**: Before applying the `effect()` method of the energy drink on the entity (representing the player), the player's initial speed should be the base speed and the initial speed percentage should be 0. After applying the effect, the player's speed and speed percentage should be updated to the expected amount. 
+### 6. Energy drink effects when speed is at its maximum limit
+* **Purpose:** To verify that the energy drink will not affect the player's speed or speed percentage (used for the UI) if their speed is already at a maximum
+* **Test methods**: `effectTestMax()`in EnergyDrinkTest
+* **Expected outcome**: The player's speed is initially set to the maximum using `setSpeedPercentage(speedLimit)` of the PlayerActions class. When the energy drink is applied using the `effect()` method, it is expected that the player's speed and speed percentage should remain at the maximum - the effect did not get applied. 
 
 
 
