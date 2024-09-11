@@ -9,6 +9,9 @@
 
 * Uses `setHealth()` in `CombatStatsComponent.java` to update health.
 
+***
+
+
 ### Bandage:
 * Increases the player's health by a small health boost of 20 and caps it at 100 when required.
 
@@ -17,6 +20,7 @@
 * Uses `setHealth()` in `CombatStatsComponent.java` to update health.
 
 ![Screenshot 2024-09-11 111152](https://github.com/user-attachments/assets/5f8a756c-2fbf-40f0-96cc-653ae9bd3137)
+***
 
 ### Syringe
 
@@ -26,6 +30,7 @@
 ![Screenshot 2024-09-11 111500](https://github.com/user-attachments/assets/b524b0ef-788b-42dc-9d7a-91428dba3503)
 
 * It uses `addHealth()` in `CombatStatsComponent.java` to increase health
+***
 
 ### EnergyDrink:
 * `effect()`: Applies the effect to the player by adding the 'speed' vector associated with this specific energy drink type. This methods also handles updates to the UI.
@@ -37,12 +42,12 @@
 * `setIcon()`: This method is called when an EnergyDrink class is first initialized. It sets the icon of this energy drink based on the 'speedType' parameter that was obtained previously from the specification. As such, a "Low" powered energy drink is blue, "Medium" is purple and "High" is red.
 <img width="677" alt="image" src="https://github.com/user-attachments/assets/80a6916c-f901-4170-93b7-417b64a9eabb">
 
-
+***
 ### ShieldPotion:
 * Provides temporary immunity by negating the next two hits.
 
 <img width="542" alt="Screenshot 2024-08-27 at 11 48 03 pm" src="https://github.com/user-attachments/assets/0fef9ecc-bea8-4a74-9309-ef7c14f26749">
-
+***
 
 ## Methods to Create Item Entities
 
@@ -52,7 +57,7 @@
 <img width="650" alt="image" src="https://github.com/user-attachments/assets/2ab5eb8e-fc19-4876-8306-7933c2722111">
 <img width="638" alt="image" src="https://github.com/user-attachments/assets/f064e46f-7e98-4d89-9bf3-ece2130d37b0">
 <img width="581" alt="image" src="https://github.com/user-attachments/assets/4a222e12-ce40-4fbd-8e0a-1fe1a4718069">
-
+***
 
 ### Creating Entities from Collectibles:
 
@@ -60,7 +65,7 @@
 
 <img width="551" alt="image" src="https://github.com/user-attachments/assets/1962e7eb-bee6-41fa-9211-37a49a3de11f">
 
-
+***
 
 ## Methods for Player Interaction upon collision with the item 
 
@@ -68,7 +73,7 @@
 
 <img width="624" alt="Screenshot 2024-08-28 at 12 04 37 am" src="https://github.com/user-attachments/assets/af00d05f-29ed-41cb-b06e-5e41df655f3f">
 
-
+***
 ## Removing the Item upon Player Contact:  
 
 * In ItemPickupComponent.java, markEntityForRemoval()
