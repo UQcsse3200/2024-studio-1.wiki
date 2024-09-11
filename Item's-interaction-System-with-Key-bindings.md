@@ -83,6 +83,9 @@ actionMap.put(PRESS_1,  (i) -> useItem(1));
 When `2` is pressed on keyboard, shield is activated and is displayed on UI: 
 ![image](https://github.com/user-attachments/assets/8036010e-6955-4f5e-924c-0a7bde654430)
 
+# UML Diagram:
+![PlayerActions](https://github.com/user-attachments/assets/81e55ea4-c347-4e1e-a1d7-afa8c9818631)
+
 # Sequence Diagram:
 <img width="437" alt="image" src="https://github.com/user-attachments/assets/72335ad1-e195-4f79-86fd-094aa05b94e4">
 
