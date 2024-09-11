@@ -75,7 +75,8 @@ To utilize the Room System in your game, follow these steps:
 ## UML Diagram 
 
 The diagram below depicts how each class is related to the other in the room system.
-![Room](https://github.com/user-attachments/assets/ef3e5366-b593-48b1-8b3a-f351249eb816)
+![Room](https://github.com/user-attachments/assets/8d94173c-deb6-4f37-8032-e2e92349a4ef)
+
 
 
 This structured approach allows for consistent and flexible room creation and management, essential for dynamic level design and gameplay experiences.
