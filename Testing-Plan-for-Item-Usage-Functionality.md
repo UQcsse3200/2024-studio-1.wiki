@@ -5,13 +5,17 @@ This manual testing plan details the process for verifying the functionality of 
 ## Testing Environment
 - GUI 
 
-### Testing Goals
+## Testing Goals
 1. **Verify Key Bindings**: Ensure that the correct key bindings trigger the usage of items.
 2. **Verify Inventory Management**: Confirm that items are used and removed from the inventory correctly.
 3. **Verify UI Updates**: Ensure that the UI reflects the correct state of the inventory and player actions.
 4. **Test Edge Cases**: Handle scenarios where items are not available, inventory is null, or invalid inputs are provided.
 
-### Test Scenarios
+## Set Up
+Before the start of every test, this is UI is initialised and displayed:
+![image](https://github.com/user-attachments/assets/aefdeb81-a3eb-429e-9be5-1fdda33deff0)
+
+## Test Scenarios
 
 1. **Functional Tests**
 
@@ -46,9 +50,11 @@ After Key Press:
        5. Observe the UI to confirm the Shield Potion is removed from the inventory.
        6. Verify that any effects of using this item are applied to the player.
      - **Expected Result**: The Shield Potion is removed from the inventory, and the player's health is updated.
+
 _Successful upon testing_
 Evidence: 
 When shield is picked up: 
+
 ![image](https://github.com/user-attachments/assets/5a6bca0e-1fc1-44a1-998f-2a1c8ebd15f9)
 
 When `2` is pressed, the shield is applied to the player:
@@ -67,6 +73,20 @@ When `2` is pressed, the shield is applied to the player:
 
      - **Expected Result**: The Bandage is removed from the inventory, and the player's health is updated.
 _Successful upon testing_
+Evidence:
+(note: this test was added later after merging with other other teams, so the UI is different in this class)
+SetUp: 
+when the game begins:
+
+When a bandage is picked up:
+As expected, the bandage count is incremented, implying that it has been added but not used 
+![image](https://github.com/user-attachments/assets/1f9d31f6-89cb-49e0-8280-d9c5d30debdc)
+
+When a bandage is used:
+After pressing `3` on keyboard the player's health is increased, demonstrating expected functionality of keybinding and apply method of bandage
+![image](https://github.com/user-attachments/assets/0f00204f-318d-48c8-9703-224a8800f36d)
+
+
 ---
    - **Scenario 4: Multiple Items**
      - **Objective**: Ensure that using one item does not affect other items in the inventory.
@@ -84,8 +104,12 @@ A Medkit and a Shield Potion is picked up
 ![image](https://github.com/user-attachments/assets/9aeeb406-3e4a-4c23-ba25-e2461ff77cfa)
 
 Medkit is used by pressing `1`, causing player's health to increase to 100, but shield potion is still in player's inventory
+![image](https://github.com/user-attachments/assets/0b1e83ef-2941-499d-b79c-7e8ecec3ebc6)
 
-Press `2` to verify that shield potion is still usable
+
+Press `2` to verify that shield potion is still usable.
+![image](https://github.com/user-attachments/assets/5316e18c-6cdf-46d1-9c70-51c4dd5cd058)
+---
 
 
    - **Scenario 5: Non-Existent Item Usage**
@@ -101,7 +125,7 @@ Evidence:
 After pressing `1`, `2`, `3`, no effects on player's state were observed as the inventory.
 ![image](https://github.com/user-attachments/assets/c3c2b8c3-24c7-4a06-a7ca-45f2b7c8a101)
 
-
+---
 2. **Edge Case Tests**
 
    - **Scenario 6: Invalid Key Binding**
