@@ -75,6 +75,10 @@
   * [StairFactory](https://github.com/UQcsse3200/2024-studio-1/wiki/STAIR-FACTORY)
   * [RandomService](https://github.com/UQcsse3200/2024-studio-1/wiki/RandomService)
   * [GameAreaService](https://github.com/UQcsse3200/2024-studio-1/wiki/GameAreaService)
+  * [Level connections](https://github.com/UQcsse3200/2024-studio-1/wiki/Level--Connections)
+  * [Terrain Factory](https://github.com/UQcsse3200/2024-studio-1/wiki/TERRAIN-FACTORY)
+  * [Level Factory](https://github.com/UQcsse3200/2024-studio-1/wiki/MaingameLevel-Factory)
+
 </details>
 
 
