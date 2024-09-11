@@ -11,6 +11,10 @@ The "resume" button and the resume functionality can be found in the pause menu.
 # This is Resumed screen
 ![Resumed image](https://github.com/UQcsse3200/2024-studio-1/blob/main/assets/wiki/Screenshot%20(754).png)
 
+## UML
+
+![WhatsApp Image 2024-09-11 at 10 08 38](https://github.com/user-attachments/assets/c932fdeb-7974-4ba0-a7d0-7d2d8b039f77)
+
 ## **Technical Information**
 The updated render function inside MainGameScreen.java is used to call renderer.render() method based on value of the isPaused variable
 ```
@@ -60,9 +64,6 @@ pauseBtn.addListener(
           }
       });
 
-## UML
-
-![WhatsApp Image 2024-09-11 at 10 08 38](https://github.com/user-attachments/assets/c932fdeb-7974-4ba0-a7d0-7d2d8b039f77)
 
 
 
