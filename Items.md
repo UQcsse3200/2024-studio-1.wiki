@@ -5,6 +5,10 @@ Items objects spawn on the level, and can be 'picked up' by the player. 'Picking
 # Description of the item effects
 ### Medkit and Bandage
 Medkits and bandages are items that increase the player's health by a Large Boost of 100 and a Small Boost of 20 respectively. A cap is made on the health so that these health boost items can only increase the player's health to a maximum of 100. 
+
+### Syringe
+Syringe is an item that when picked up by the player, immediately increases the health of player by 50 and work as an instant health booster. The item is not capped by any maximum health. It extends the Buff Item.
+
 ### Shield potion
 The shield potion is an item that grants the player temporary immunity against damage. The shield protects the player from taking two hits, after which, the shield is 'broken' and the player loses immunity. 
 
