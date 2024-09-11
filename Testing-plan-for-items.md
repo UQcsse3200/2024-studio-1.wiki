@@ -35,15 +35,31 @@ The purpose of this plan is to test the basic functionality of all four items, t
 * **Test methods**: `getSpeedTest()` in EnergyDrinkTest
 * **Expected outcome**: The vector retrieved using the `getSpeed()` method should correctly return the speed vector associated with this Energy Drink type
 
-### 2. Retrieving the buff effect of the Damage Buff item
+### 2. Retrieving the maximum speed limit of the player
+* **Purpose:** To verify that the correct maximum speed is returned
+* **Test methods**: `maxSpeedTest()` in EnergyDrinkTest
+* **Expected outcome**: The value retrieved using the `getMaxSpeed()` method of the PlayerActions class should correctly return the maximum speed (5)
+
+
+### 3. Retrieving the buff effect of the Damage Buff item
 * **Purpose:** To verify that the correct buff value was returned
 * **Test methods**: `testGetBuff()` in DamageBuffTest
 * **Expected outcome**: The value retrieved using the `getBuuf()` method should correctly return the buff effect value (5)
 
-### 3. Retrieving the base Damage Buff value applied to the player (before any buff items are applied)
+### 4. Retrieving the base Damage Buff value applied to the player (before any buff items are applied)
 * **Purpose:** To verify that the initial, starting Damage Buff value applied to the player is correctly returned
 * **Test methods**: `testBaseDamageBuff()` in DamageBuffTest
 * **Expected outcome**: The value retrieved using the `getDamageBuff()` method should correctly return the initial Damage Buff value (0)
+
+### 5. Retrieving the effect that the armor would have on the player
+* **Purpose:** To verify that the correct armor value was returned
+* **Test methods**: `testArmorItem()` in ArmorTest
+* **Expected outcome**: The value retrieved using the `getArmor()` method should correctly return the armor effect value (10)
+
+### 6. Retrieving the base armor value applied to the player (before any armor items are applied)
+* **Purpose:** To verify that the initial, starting armor value applied to the player is correctly returned
+* **Test methods**: `testBaseEntityArmor()` in ArmorTest
+* **Expected outcome**: The value retrieved using the `getArmor()` method should correctly return the initial armor value (0)
 
 
 # Test Cases - Testing methods that 'apply to' or 'affect' the player 
