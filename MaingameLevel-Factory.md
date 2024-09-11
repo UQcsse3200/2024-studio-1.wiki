@@ -31,6 +31,11 @@ Returns the current level number
 
 ![image](https://github.com/user-attachments/assets/4cfd9a28-1a36-4f5f-9115-17ace1cef537)
 
+## UML 
+
+![image](https://github.com/user-attachments/assets/b8eee219-c4e7-4391-b2f4-47400bb77486)
+
+
 ## Sequence Diagram 
 
 ![image](https://github.com/user-attachments/assets/e429f2a0-9595-47cc-b770-e88153ef55fe)
