@@ -63,25 +63,40 @@ The purpose of this plan is to test the basic functionality of all four items, t
 
 
 # Test Cases - Testing methods that 'apply to' or 'affect' the player 
+
+### Bandage
+
 ### 1. Bandage effects
 * **Purpose:** To verify that the the `apply()` method of the Bandage increases the player's health by the expected amount and caps it at 100 when required.
 * **Test methods**: `testApplyIncreasesHealth()` and `testApplyIncreasesHealthFromZero()`in BandageTest
 * **Expected outcome**: The `setHealth` method from the combatStatsComponent should be called with the expected Health for both the functions `testApplyIncreasesHealth()` and `testApplyIncreasesHealthFromZero()`.
+
+***
+### MedKit
 
 ### 2. Medkit effects
 * **Purpose:** To verify that the the `apply()` method of the Medkit increases the player's health by the expected amount and caps it at 100 when required.
 * **Test methods**: `testApplyIncreasesHealth()` and `testApplyIncreasesHealthFromZero()` in MedkitTest
 * **Expected outcome**: The `setHealth()` method from the combatStatsComponent should be called with the expected Health for both the functions `testApplyIncreasesHealth()` and `testApplyIncreasesHealthFromZero()`.
 
+***
+### Shield potion
+
 ### 3. Shield potion effects
 * **Purpose:** To verify that the the `apply()` method of the shield potion works as expected 
 * **Test methods**: `testApply()`, `testNegateHit()`, `testNegateHitWhenInactive()` in ShieldPotionTest
 * **Expected outcome**: In the first test, the number of charges should be 0 before application, and 2 after applying the potion. In the second test, upon triggering the "hit" event after applying the potion, the number of charges should decrease. In the third test, upon triggering the "hit" event when the potion has not been applied, the number of charges should still remain 0.
 
+***
+### Syringe
+
 ### 4. Syringe effects
 * **Purpose:** To verify that the `effect()` method of the Syringe increases the player's health by the expected amount.
 * **Test methods**: `testSyringeIncreaseHealth()` in SyringeTest
 * **Expected outcome**: The `addHealth()` method from the combatStatsComponent should be called with the correct boost value and final health should be equal to expected health after Syringe is applied.
+
+***
+### Energy drink
 
 ### 5. Basic energy drink effects
 * **Purpose:** To verify that the energy drink correctly updates the player's speed, as well as speed percentage (which is used for the speed stats UI)
@@ -93,11 +108,16 @@ The purpose of this plan is to test the basic functionality of all four items, t
 * **Test methods**: `effectTestMax()`in EnergyDrinkTest
 * **Expected outcome**: The player's speed is initially set to the maximum using `setSpeedPercentage(speedLimit)` of the PlayerActions class. When the energy drink is applied using the `effect()` method, it is expected that the player's speed and speed percentage should remain at the maximum - the effect did not get applied. 
 
+***
+### Damage buff item
+
 ### 7. Application of the Damage Buff item to the player
 * **Purpose:** To verify that the effect method of the damage buff item correctly updates the damage buff of the player 
 * **Test methods**: `testDamageBuff()`in DamageBuffTest
 * **Expected outcome**: After applying the damage buff item using the `effect()` method, the damage buff of the player should be updated to the correct amount (5). The damage buff of the player can be obtained using the `getDamageBuff()` method of the CombatStatsComponent class
 
+***
+### Armor item
 
 ### 8. Application of the armor to the player 
 * **Purpose:** To verify that the effect method of the armor item correctly updates the armor value of the player
