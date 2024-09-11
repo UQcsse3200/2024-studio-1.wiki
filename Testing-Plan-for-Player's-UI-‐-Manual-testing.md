@@ -43,9 +43,11 @@ Evidence:
 _Successful when tested_
 Evidence: 
 Items on the map
+
 ![image](https://github.com/user-attachments/assets/63072fc0-fc9a-4381-9fdc-2dfcad6f5e09)
 
 After Picking up usable items (as expected)
+
 ![image](https://github.com/user-attachments/assets/79b2f7b9-6e51-408e-b418-1c75a2033ab8)
 
 ---
@@ -74,6 +76,7 @@ after using 1 medkit, there is still one remaining:
 ![image](https://github.com/user-attachments/assets/0ec09d66-ce7d-4579-8831-9952b9beafc1)
 
 after using all the medkits:
+
 ![image](https://github.com/user-attachments/assets/3aaeb507-9c4c-4fde-b1bf-266b4d505b97)
 
 ---
@@ -91,10 +94,11 @@ after using all the medkits:
 
 Evidence:
 after collecting different items:
+
 ![image](https://github.com/user-attachments/assets/501e1fe8-e270-4787-b61a-388cf7565e4c)
 
-
 after using all the items: 
+
 ![image](https://github.com/user-attachments/assets/7bddc4ac-6c80-4160-8e7a-d19406b606b5)
 
 ---
@@ -113,13 +117,16 @@ after using all the items:
 
 Evidence:
 after collecting different items:
+
 ![image](https://github.com/user-attachments/assets/501e1fe8-e270-4787-b61a-388cf7565e4c)
 
 
 after using all the items: 
+
 ![image](https://github.com/user-attachments/assets/7bddc4ac-6c80-4160-8e7a-d19406b606b5)
 
 Now collecting more items:
+
 ![image](https://github.com/user-attachments/assets/0c3779d5-9c17-4f36-a17e-8c88ab9eedf6)
 
 ---
@@ -139,6 +146,7 @@ Now collecting more items:
 
 Evidence: 
 The UI demonstrated consistency across different resolutions as follow:
+
 ![image](https://github.com/user-attachments/assets/5245597a-791c-46ab-97bf-62ac875d4ff2)
 
 ---
@@ -157,9 +165,11 @@ The UI demonstrated consistency across different resolutions as follow:
 Evidence:
 The game was left on for an hour and then tried to pick up inventory:
 Attempted to collect items:
+
 ![image](https://github.com/user-attachments/assets/501e1fe8-e270-4787-b61a-388cf7565e4c)
 
 after using all the items: 
+
 ![image](https://github.com/user-attachments/assets/7bddc4ac-6c80-4160-8e7a-d19406b606b5)
 
 ---
