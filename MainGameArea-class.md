@@ -19,7 +19,7 @@ The `MainGameArea` class is the interface the for the user, it deals with creati
 * `changeLevel()`: change the level (and set the room to be the first of the new level)
 
 
-##Usage 
+## Usage 
 
 
 ## UML Diagram
