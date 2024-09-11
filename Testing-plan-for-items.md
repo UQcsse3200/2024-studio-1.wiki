@@ -20,7 +20,7 @@ The purpose of this plan is to test the basic functionality of all four items, t
 ### 3. Retrieving the full specification of the item
 * **Purpose:** To verify that the full specification of the item is correctly returned
 * **Test methods**: `testGetSpecification()` and `getSpecificationTest()`
-* **Expected outcome**: The string retrieved using the `getSpecification()` method should correctly return the full specification associated with item (eg. "item:bandage")
+* **Expected outcome**: The string retrieved using the `getSpecification()` method should correctly return the full specification associated with item (eg. "item:bandage" or buff:armor)
 
 
 ### 4. Retrieving the type of the buff item
@@ -28,16 +28,34 @@ The purpose of this plan is to test the basic functionality of all four items, t
 * **Test methods**: `getTypeTest()` in EnergyDrinkTest
 * **Expected outcome**: The Type returned by this method should be the Type.BUFF_ITEM
 
+
+# Test Cases - Testing unique 'get()' methods of certain classes 
+### 1. Retrieving the Energy Drink speed vector
+* **Purpose:** To verify that the correct speed vector is returned
+* **Test methods**: `getSpeedTest()` in EnergyDrinkTest
+* **Expected outcome**: The vector retrieved using the `getSpeed()` method should correctly return the speed vector associated with this Energy Drink type
+
+### 2. Retrieving the buff effect of the Damage Buff item
+* **Purpose:** To verify that the correct buff value was returned
+* **Test methods**: `testGetBuff()` in DamageBuffTest
+* **Expected outcome**: The value retrieved using the `getBuuf()` method should correctly return the buff effect value (5)
+
+### 3. Retrieving the base Damage Buff value applied to the player (before any buff items are applied)
+* **Purpose:** To verify that the initial, starting Damage Buff value applied to the player is correctly returned
+* **Test methods**: `testBaseDamageBuff()` in DamageBuffTest
+* **Expected outcome**: The value retrieved using the `getDamageBuff()` method should correctly return the initial Damage Buff value (0)
+
+
 # Test Cases - Testing methods that 'apply to' or 'affect' the player 
 ### 1. Bandage effects
 * **Purpose:** To verify that the the `apply()` method of the Bandage increases the player's health by the expected amount
 * **Test methods**: `testApplyIncreasesHealth()` in BandageTest
-* **Expected outcome**: The name `addHealth` method should be called with the correct amount (20)
+* **Expected outcome**: The `addHealth` method from the combatStatsComponent should be called with the correct amount (20)
 
 ### 2. Medkit effects
 * **Purpose:** To verify that the the `apply()` method of the Medkit increases the player's health by the expected amount
 * **Test methods**: `testApplyIncreasesHealth()` in MedkitTest
-* **Expected outcome**: The name `addHealth` method should be called with the correct amount (100)
+* **Expected outcome**: When the player's initial health is 0, after applying the Medkit, the health should be set to 100 using the `setHealth()` method of the combatStatsComponent class
 
 ### 3. Shield potion effects
 * **Purpose:** To verify that the the `apply()` method of the shield potion works as expected 
