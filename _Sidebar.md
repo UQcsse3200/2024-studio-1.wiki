@@ -70,6 +70,7 @@
   * [Entity Spawner](https://github.com/UQcsse3200/2024-studio-1/wiki/Entity-Spawner)
   * [MAP System](https://github.com/UQcsse3200/2024-studio-1/wiki/MAP-system)
   * [Room System](https://github.com/UQcsse3200/2024-studio-1/wiki/Room-System)
+  * [MainGameArea] (https://github.com/UQcsse3200/2024-studio-1/wiki/MainGameArea-class)
 </details>
 
 <details>
