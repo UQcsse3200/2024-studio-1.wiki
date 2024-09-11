@@ -45,6 +45,9 @@
 
 * Uses create() method in ItemFactory.java.
 
+<img width="656" alt="image" src="https://github.com/user-attachments/assets/32f78bbf-b014-407e-be26-f07081ef691c">
+
+
 <img width="550" alt="Screenshot 2024-08-27 at 11 51 25 pm" src="https://github.com/user-attachments/assets/58d26737-fdaf-4036-9b73-1320a29bf37b">
 
 ### Creating Entities from Collectibles:
