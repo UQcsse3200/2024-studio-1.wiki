@@ -56,16 +56,6 @@
 <img width="551" alt="image" src="https://github.com/user-attachments/assets/1962e7eb-bee6-41fa-9211-37a49a3de11f">
 
 
-## Methods to Display Items in ForestGameArea 
-
-* Create() method used to spawn entities
-
-<img width="315" alt="Screenshot 2024-08-27 at 11 57 00 pm" src="https://github.com/user-attachments/assets/6742af9e-da29-49e4-8ecd-4d2fb29d17ea">
-
-* spawnBandage() , spawnMedkit() , spawnShieldPotion() , spawnCollectibleTest() added to the ForestGameArea.java to display the entities.
-
-<img width="626" alt="Screenshot 2024-08-27 at 11 59 06 pm" src="https://github.com/user-attachments/assets/96a78544-722c-4eaa-86ec-2cf98abe0e5e">
-
 
 ## Methods for Player Interaction upon collision with the item 
 
