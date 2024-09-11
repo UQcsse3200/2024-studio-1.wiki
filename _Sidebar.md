@@ -36,7 +36,7 @@
 </details>
 
 <details>
-  <summary>Menu</summary>
+  <summary>Menus/screens</summary>
 
   * [[Difficulty selection from main menu]]
   * [[How To Play Menu]]
@@ -44,6 +44,7 @@
   * [[Weapon details]]
   * [[Saving/Loading Feature]]
   * [Pause and Resume Feature](https://github.com/UQcsse3200/2024-studio-1/wiki/Pause-And-Resume-functionality)
+  * [[StaticScreen]]
 </details>
 
 <details>
