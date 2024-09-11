@@ -53,3 +53,10 @@ entity.addComponent(new DeathPlayerAnimation());
 Linked below is the sample of the corpse animation working. <br>
 
 https://github.com/user-attachments/assets/798b34ec-2aef-49c6-a4a7-ee7303e3ba8f
+
+## References
+Below is the citation for the use of the corpse asset.
+
+Premium vector: Pixel art of corpse bag murder (no date) Freepik.
+Available at: https://www.freepik.com/premium-vector/pixel-art-corpse-bag-murder_62566011.htm
+(Accessed: 11 August 2024).
