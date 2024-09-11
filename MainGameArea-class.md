@@ -30,7 +30,7 @@ The `MainGameArea` class is the interface the for the user, it deals with creati
 `
 The above piece of code is when MainGameArea got initialize in MainGameScreen, which is called in the constructor of MainGameScreen, which was given the game level factory and player
 # UML Diagram
-<img width="469" alt="image" src="https://github.com/user-attachments/assets/04c74a79-dbbe-4dd7-9ed0-da8233c39fc6">
-![image](https://github.com/user-attachments/assets/4f5e069b-c890-498a-a899-004b68c24e66)
+![image](https://github.com/user-attachments/assets/8c43526c-1078-41de-888b-79cf02a4c2f4)
+
 
 
