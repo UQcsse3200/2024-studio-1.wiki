@@ -62,8 +62,6 @@
   * [Test Plan for Saving Character State](https://github.com/UQcsse3200/2024-studio-1/wiki/Test-Plan-for-Saving-Character-State)
 </details>
 
-
-
 <details>
   <summary>Map</summary>
   
@@ -84,7 +82,6 @@
   * [Testing Plan for Weapon Component](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-Plan-for-Weapon-Component)
   * [Testing Plan for Range Detection Component](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-Plan-for-Range-Detection-Component)
 </details>
-
 
 <details>
   <summary>Projectile</summary>
@@ -110,6 +107,7 @@
 
 <details>
   <summary>Music/sound</summary>
+
   * [[Sound effects]]
 </details>
 
