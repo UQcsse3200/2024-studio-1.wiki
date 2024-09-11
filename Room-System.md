@@ -14,13 +14,16 @@ The Room System is a crucial component of our game's level design, responsible f
 - `NPCFactory`: Creates NPCs for rooms.
 - `CollectibleFactory`: Produces collectible items.
 - `TerrainFactory`: Provides terrain components.
+- `MainGameLevelFactory`: initialises a room factory to create main room instances and add it to a map of rooms and their keys
+   and also creates a boss room instance. 
+- `MainGameArea` : uses methods in the 'RoomFactory' to spawn rooms and implement features in the room systems.  
 
 ## MainRoom
 
 **Purpose**: The `MainRoom` class represents a standard room in the game. It is configured with various specifications for animals and items that populate the room, and handles room initialization and item spawning.
 
 **Key Responsibilities**:
-- **Initialize Specifications**: Sets up the lists of animals and items based on predefined configurations. These specifications are used to populate the room with appropriate entities.
+- **Initialize Specifications**: Sets up the lists of animals and items based on predefined configurations. These specifications are used to populate the room with appropriate entities. each room will have different items and animals being spawned based on the room id.
 - **Create Room Entities**: Utilizes the provided factories to create NPCs, items, and terrain elements within the room.
 
 **Dependencies**:
