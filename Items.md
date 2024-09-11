@@ -2,6 +2,18 @@
 
 Items objects spawn on the level, and can be 'picked up' by the player. 'Picking up' occurs when the player comes into collision with an item, after which, the item disappears. There are four different items, each of which have a differing effect on the player when used. Depending on what type of item has been picked up, the item is either used immediately, or held in the player's [[Inventory]] to be used later.
 
+# Creating an item entity
+Call upon the `createCollectibleEntity(String specification)` method of the CollectibleFactory. Pass in the unique specification of the desired item. Examples of specifications that can be passed in are:
+`
+buff:energydrink:Low
+buff:energydrink:Medium
+buff:energydrink:High
+item:shieldpotion
+item:bandage
+item:medkit
+`
+
+
 # Description of the item effects
 ### Medkit and Bandage
 Medkits and bandages are items that increase the player's health by a Large Boost of 100 and a Small Boost of 20 respectively. A cap is made on the health so that these health boost items can only increase the player's health to a maximum of 100. 
