@@ -17,9 +17,10 @@
 <img width="585" alt="Screenshot 2024-08-27 at 11 45 43 pm" src="https://github.com/user-attachments/assets/60b7e5ad-a9c9-4b5e-b0c3-160d9a211d22">
 
 ### EnergyDrink:
-* Applies a speed boost to the player.
+* `effect()`: Applies the effect to the player by adding the 'speed' vector associated with this specific energy drink type. This methods also handles updates to the UI.
+* `setScalar()`: This method is called when an EnergyDrink class is first initialized. It sets the specific speed effect based on the 'speedType' parameter that was obtained previously from the specification. The 'speedType' may either be "Low", "Medium" or "High". The 'speedPercentage' (used for the UI) is a simple percentage. Whereas, the 'speed' is calculated by finding a vector which is a specific percentage of the original base speed. 
+* `setIcon()`: This method is called when an EnergyDrink class is first initialized. It sets the icon of this energy drink based on the 'speedType' parameter that was obtained previously from the specification. As such, a "Low" powered energy drink is blue, "Medium" is purple and "High" is red.
 
-<img width="589" alt="Screenshot 2024-08-27 at 11 46 54 pm" src="https://github.com/user-attachments/assets/e667a402-4914-4068-85e8-ebea8325b461">
 
 ### ShieldPotion:
 * Provides temporary immunity by negating the next two hits.
