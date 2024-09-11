@@ -44,7 +44,7 @@ InventoryComponent inventoryComponent = new InventoryComponent();
 entity.addComponent(new PlayerInventoryDisplay(new inventoryComponent);
 ```
 ## UML DIAGRAM
-<img width="617" alt="image" src="https://github.com/user-attachments/assets/dc32dda0-99d7-4789-816d-140b356b38f5">
+![image](https://github.com/user-attachments/assets/33e15ce0-81b8-491f-abd7-a440cccc095d)
 
 ## SEQUENCE DIAGRAM
 Player Inventory Display
