@@ -93,9 +93,22 @@ The purpose of this plan is to test the basic functionality of all four items, t
 * **Test methods**: `effectTestMax()`in EnergyDrinkTest
 * **Expected outcome**: The player's speed is initially set to the maximum using `setSpeedPercentage(speedLimit)` of the PlayerActions class. When the energy drink is applied using the `effect()` method, it is expected that the player's speed and speed percentage should remain at the maximum - the effect did not get applied. 
 
+### 7. Application of the Damage Buff item to the player
+* **Purpose:** To verify that the effect method of the damage buff item correctly updates the damage buff of the player 
+* **Test methods**: `testDamageBuff()`in DamageBuffTest
+* **Expected outcome**: After applying the damage buff item using the `effect()` method, the damage buff of the player should be updated to the correct amount (5). The damage buff of the player can be obtained using the `getDamageBuff()` method of the CombatStatsComponent class
 
 
+### 8. Application of the armor to the player 
+* **Purpose:** To verify that the effect method of the armor item correctly updates the armor value of the player
+* **Test methods**: `testIncreaseEntityArmor()`in ArmorTest
+* **Expected outcome**: After applying the armor item using the `effect()` method, the armor value of the player should be updated to the correct amount (10). The damage buff of the player can be obtained using the `getArmor()` method of the CombatStatsComponent class
 
+
+### 9. Application of the armor to the player when damage from entities attackers
+* **Purpose:** To verify that after application, the armor correctly reduces damage from attackers 
+* **Test methods**: `testDamageNoArmor()`and `testDamageReduction()` in ArmorTest
+* **Expected outcome**: The first test verifies that without armor, the health of the player should decrease (from 100 to 85) after a "hit" is induced by an attacker. The second test verifies that the with armor, the player's health should decrease by a smaller amount (from 100 to 87) after a "hit".
 
 
 `
