@@ -43,13 +43,11 @@
 
 ### Creating Instances of Items:
 
-* Uses create() method in ItemFactory.java.
+* Uses create() method in ItemFactory.java. This method checks that the item type specification is correct, then calls the creation methods based on the specification. The creation methods are also shown below:
 <img width="650" alt="image" src="https://github.com/user-attachments/assets/2ab5eb8e-fc19-4876-8306-7933c2722111">
-Checking that the item type specification is correct
 <img width="638" alt="image" src="https://github.com/user-attachments/assets/f064e46f-7e98-4d89-9bf3-ece2130d37b0">
-Calling creation methods based on specification
 <img width="581" alt="image" src="https://github.com/user-attachments/assets/4a222e12-ce40-4fbd-8e0a-1fe1a4718069">
-Creation methods
+
 
 ### Creating Entities from Collectibles:
 
