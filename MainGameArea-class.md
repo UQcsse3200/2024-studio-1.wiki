@@ -19,9 +19,16 @@ The `MainGameArea` class is the interface the for the user, it deals with creati
 * `changeLevel()`: change the level (and set the room to be the first of the new level)
 
 
-## Usage 
-
-
-## UML Diagram
+# Usage 
+`
+        LevelFactory levelFactory = new MainGameLevelFactory();
+        if (gameOptions.difficulty == TEST) {
+            new TestGameArea(levelFactory, player);
+        } else {
+            new MainGameArea(levelFactory, player);
+        }
+`
+The above piece of code is when MainGameArea got initialize in MainGameScreen, which is called in the constructor of MainGameScreen, which was given the game level factory and player
+# UML Diagram
 
 
