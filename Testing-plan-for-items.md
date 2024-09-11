@@ -116,6 +116,10 @@ The purpose of this plan is to test the basic functionality of all four items, t
 * **Test methods**: `testDamageBuff()`in DamageBuffTest
 * **Expected outcome**: After applying the damage buff item using the `effect()` method, the damage buff of the player should be updated to the correct amount (5). The damage buff of the player can be obtained using the `getDamageBuff()` method of the CombatStatsComponent class
 
+### 2. Applying the Additional Damage Buff to the enemy
+* **Purpose:** To determine if the damage buff increases damage of the player when attacking enemies
+* **Test methods**: `testAdditionalDamage()` in DamageBuffTest
+* **Expected outcome**: After applying the buff to the player the victim should have health reduced to 90 instead of 95.
 ***
 ### Armor item
 
