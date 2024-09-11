@@ -4,14 +4,13 @@ Items objects spawn on the level, and can be 'picked up' by the player. 'Picking
 
 # Creating an item entity
 Call upon the `createCollectibleEntity(String specification)` method of the CollectibleFactory. Pass in the unique specification of the desired item. Examples of specifications that can be passed in are:
-`
-buff:energydrink:Low
-buff:energydrink:Medium
-buff:energydrink:High
-item:shieldpotion
-item:bandage
-item:medkit
-`
+`buff:energydrink:Low`
+`buff:energydrink:Medium`
+`buff:energydrink:High`
+`item:shieldpotion`
+`item:bandage`
+`item:medkit`
+
 
 
 # Description of the item effects
