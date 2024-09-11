@@ -23,7 +23,7 @@ Test the functionality of the `PlayerInventoryDisplay` class, focusing on the fo
 
 **Expected Results:**
 - The inventory display is visible on the bottom left.
-- The heading "Collected:" is shown, with no items listed below (since no items have been collected yet).
+- The heading "Collected:" is shown, with all items with zero count.
 
 --------------------------
 **2. Item Pickup Updates**
@@ -34,7 +34,7 @@ Test the functionality of the `PlayerInventoryDisplay` class, focusing on the fo
    - 2 Medkits
    - 1 Shield Potion
    - 1 Bandages
-2. Observe the inventory display after each item is picked up.
+2. Observe that the count increments but their position remains the same:
 
 #### **Expected Results:**
 - After picking up 2 Medkits, the inventory displays "Medkit x2".
