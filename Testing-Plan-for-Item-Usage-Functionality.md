@@ -60,6 +60,9 @@ When shield is picked up:
 When `2` is pressed, the shield is applied to the player:
 ![image](https://github.com/user-attachments/assets/5b108c8b-680b-44dd-af3f-1594ca2c5424)
 
+after the shield is depicted, it is removed from player:
+![image](https://github.com/user-attachments/assets/d5a5c71b-f436-4fbe-a141-b8d8a2da8257)
+
 ---
 - **Scenario 3: Basic Item Usage**
      - **Objective**: Verify that pressing the correct key triggers the usage of Bandage.
