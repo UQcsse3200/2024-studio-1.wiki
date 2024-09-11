@@ -49,6 +49,10 @@
 <img width="542" alt="Screenshot 2024-08-27 at 11 48 03 pm" src="https://github.com/user-attachments/assets/0fef9ecc-bea8-4a74-9309-ef7c14f26749">
 
 ***
+### DamageBuff:
+* Applies the effect to the player that increases total damage
+![DamageBuff](https://github.com/user-attachments/assets/f23e4c7b-ed69-431d-8d08-10aa8a81ef53)
+
 
 ## Methods to Create Item Entities
 ### Creating a collectible entity (returns Entity)
