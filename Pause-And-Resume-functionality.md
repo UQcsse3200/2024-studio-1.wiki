@@ -62,4 +62,5 @@ pauseBtn.addListener(
 
 ## UML
 
-![image](https://github.com/user-attachments/assets/7ccccff3-0d24-4e5f-9c30-02e93b0f1313) 
+![image](https://github.com/user-attachments/assets/cc0b251c-d744-44be-8f62-6d422ba8c0e5)
+
