@@ -36,3 +36,7 @@ Bandage (`apply()`method)
 Syringe (`effect()`method)
 
 ![Syringe_effect](https://github.com/user-attachments/assets/4173edb2-28a1-4253-8b74-e0ef62108aa6)
+
+Damage Buff (`effect()` method)
+![Sequence diagram](https://github.com/user-attachments/assets/f9f4873d-025f-4fdd-9238-69592cb848f8)
+
