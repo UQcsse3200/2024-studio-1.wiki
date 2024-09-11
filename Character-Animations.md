@@ -105,4 +105,7 @@ Linked below is the sample testing of the working of the player damage and death
 
 https://github.com/user-attachments/assets/e98e9ad2-41ed-4d87-96da-e5d25b4b1a6c
 
-
+## References
+Below is the citation for the use of the assets.
+Bagong Games: Hana Caraka - base character by Bagong Games, itch.io. (5 March 2024)
+Available at: https://bagong-games.itch.io/hana-caraka-base-character (Accessed: 20 August 2024).
