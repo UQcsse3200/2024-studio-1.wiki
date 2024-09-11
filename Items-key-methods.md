@@ -47,6 +47,7 @@
 * Provides temporary immunity by negating the next two hits.
 
 <img width="542" alt="Screenshot 2024-08-27 at 11 48 03 pm" src="https://github.com/user-attachments/assets/0fef9ecc-bea8-4a74-9309-ef7c14f26749">
+
 ***
 
 ## Methods to Create Item Entities
