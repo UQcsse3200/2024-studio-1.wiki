@@ -11,5 +11,4 @@ Using the Energy Drink as an example...
 6. As explained above, the `updateSpeedPercentageUI` method of the PlayerStatsDisplay class is called, which sets the value of the progress bar to the new updated speed percentage
 This process is similar with the damage buff UI, however, the event "updateDamageBuff" is triggered.
 
-# Examples
 
