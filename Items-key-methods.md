@@ -52,7 +52,7 @@
 
 ## Methods to Create Item Entities
 ### Creating a collectible entity (returns Entity)
-* Use createCollectibleEntity(String specification) method in CollectibleFactory.java. This method then creates a Collectible instance of an item based on the specification using the `create()` method of this class. If the string specifies an "item" or "buff", the `create()` method of the ItemFactory is called (see below for 'Creating a collectible item')
+* Use `createCollectibleEntity(String specification)` method in CollectibleFactory.java. This method then creates a Collectible instance of an item based on the specification using the `create()` method of this class. If the string specifies an "item" or "buff", the `create()` method of the ItemFactory is called (see below for 'Creating a collectible item')
 <img width="394" alt="image" src="https://github.com/user-attachments/assets/8b0b5cdb-51da-4444-bc89-25d275177d02">
 
 * After the Collectible instance is obtained, the second `createCollectibleEntity(String specification, Collectible collectible)` method is called, which returns the Entity of this collectible item. This method also checks for "mystery" in the specification. If this is the case, then the TextureRenderComponent has the mystery box icon associated with that collectible and is otherwise the collectible icon. 
@@ -61,9 +61,11 @@
 
 ### Creating a collectible item (returns Collectible)
 
-* Uses create() method in ItemFactory.java. This method checks that the item type specification is correct, then calls the creation methods based on the specification. The creation methods are also shown below:
+* Uses create() method in ItemFactory.java. This method checks that the item type specification is correct, then calls the creation methods based on the specification. 
 <img width="650" alt="image" src="https://github.com/user-attachments/assets/2ab5eb8e-fc19-4876-8306-7933c2722111">
 <img width="638" alt="image" src="https://github.com/user-attachments/assets/f064e46f-7e98-4d89-9bf3-ece2130d37b0">
+
+* Shown below are the creation methods
 <img width="581" alt="image" src="https://github.com/user-attachments/assets/4a222e12-ce40-4fbd-8e0a-1fe1a4718069">
 
 
