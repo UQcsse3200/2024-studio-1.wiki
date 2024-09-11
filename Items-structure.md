@@ -22,7 +22,7 @@ All of these classes extend the 'UsableItem' class and each of these classes app
 This class extends the 'BuffItem' class and gives the player a specific buff.
 
 # UML diagram
-![UML_FINAL](https://github.com/user-attachments/assets/f4b34edc-8115-476b-9b67-e71bc3f5f1db)
+![UML](https://github.com/user-attachments/assets/bee995a8-8b02-4bd5-b78f-c0fe15abdd68)
 
 # Sequence diagram (Key methods - Health items)
 Medkit (`apply()`method)
