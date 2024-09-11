@@ -72,7 +72,7 @@
   * [MAP System](https://github.com/UQcsse3200/2024-studio-1/wiki/MAP-system)
   * [Room System](https://github.com/UQcsse3200/2024-studio-1/wiki/Room-System)
   * [MainGameArea](https://github.com/UQcsse3200/2024-studio-1/wiki/MainGameArea-class)
-  * [StairFactory] (https://github.com/UQcsse3200/2024-studio-1/wiki/STAIR-FACTORY)
+  * [StairFactory](https://github.com/UQcsse3200/2024-studio-1/wiki/STAIR-FACTORY)
 </details>
 
 
