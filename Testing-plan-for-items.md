@@ -78,16 +78,20 @@ The purpose of this plan is to test the basic functionality of all four items, t
 * **Test methods**: `testApply()`, `testNegateHit()`, `testNegateHitWhenInactive()` in ShieldPotionTest
 * **Expected outcome**: In the first test, the number of charges should be 0 before application, and 2 after applying the potion. In the second test, upon triggering the "hit" event after applying the potion, the number of charges should decrease. In the third test, upon triggering the "hit" event when the potion has not been applied, the number of charges should still remain 0.
 
-### 4. Energy drink effects
-* **Purpose:** Although there are difficulties in testing the actual effect on the player, this test verifies that the correct speed value is retrieved, which essential in the `effect()`method. 
-* **Test methods**: `getSpeedTest()`in EnergyDrinkTest
-* **Expected outcome**: The `new Vector2(6f, 6f)` should match the vector retrieved by the `getSpeed()` method.
-
-### 5. Syringe effects
+### 4. Syringe effects
 * **Purpose:** To verify that the `effect()` method of the Syringe increases the player's health by the expected amount.
 * **Test methods**: `testSyringeIncreaseHealth()` in SyringeTest
 * **Expected outcome**: The `addHealth()` method from the combatStatsComponent should be called with the correct boost value and final health should be equal to expected health after Syringe is applied.
 
+### 5. Basic energy drink effects
+* **Purpose:** To verify that the energy drink correctly updates the player's speed, as well as speed percentage (which is used for the speed stats UI)
+* **Test methods**: `effectTest()`in EnergyDrinkTest
+* **Expected outcome**: Before applying the `effect()` method of the energy drink on the entity (representing the player), the player's initial speed should be the base speed and the initial speed percentage should be 0. After applying the effect, the player's speed and speed percentage should be updated to the expected amount. 
+
+### 6. Energy drink effects when speed limit i
+* **Purpose:** To verify that the energy drink correctly updates the player's speed, as well as speed percentage (which is used for the speed stats UI)
+* **Test methods**: `effectTest()`in EnergyDrinkTest
+* **Expected outcome**: Before applying the `effect()` method of the energy drink on the entity (representing the player), the player's initial speed should be the base speed and the initial speed percentage should be 0. After applying the effect, the player's speed and speed percentage should be updated to the expected amount. 
 
 
 
