@@ -33,6 +33,50 @@
 ### Creating Instances of Items:
 
 * Uses create() method in ItemFactory.java.
+` public Collectible create(String specification) {
+        String type = null;
+        if (specification.contains(":")) {
+            //This code if mainly for the speed boost item, however, could be used for other items that have a
+            //"Low", "Medium" or "High" type
+            String[] split = specification.split(":", 2);
+            specification = split[0];
+            if (specification.equals("energydrink")) {
+                // If split contains mystery disregard it and get correct item type
+                if (split[1].contains(":")) {
+                    String[] secondSplit = split[1].split(":", 2);
+                    type = secondSplit[0];
+                } else {
+                    type = split[1];
+                }
+                //Check for valid item type
+                switch (type) {
+                    case "Low":
+                        break;
+                    case "Medium":
+                        break;
+                    case "High":
+                        break;
+                    default:
+                        throw new IllegalArgumentException("Invalid item type specification: " + type);
+                }
+            }
+        }
+        if (specification.contains("energydrink") && type == null) {
+            //Throw an error if energy drink item does not have an associated type
+            throw new IllegalArgumentException("Energy drink must have a type. Choose: Low, Medium, High");
+        }
+
+        return switch (specification){
+            case "medkit" -> createMedKit();
+            case "bandage" -> createBandage();
+            case "energydrink" -> createEnergyDrink(type);
+            case "shieldpotion" -> createShieldPotion();
+            case "syringe" -> createSyringe();
+            case "armor" -> createArmor();
+            case "damagebuff" -> createDamageBuff();
+            default -> throw new IllegalArgumentException("Invalid item specification: " + specification);
+        };
+    }`
 
 <img width="550" alt="Screenshot 2024-08-27 at 11 51 25 pm" src="https://github.com/user-attachments/assets/58d26737-fdaf-4036-9b73-1320a29bf37b">
 
