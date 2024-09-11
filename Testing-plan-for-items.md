@@ -48,14 +48,14 @@ The purpose of this plan is to test the basic functionality of all four items, t
 
 # Test Cases - Testing methods that 'apply to' or 'affect' the player 
 ### 1. Bandage effects
-* **Purpose:** To verify that the the `apply()` method of the Bandage increases the player's health by the expected amount
-* **Test methods**: `testApplyIncreasesHealth()` in BandageTest
-* **Expected outcome**: The `addHealth` method from the combatStatsComponent should be called with the correct amount (20)
+* **Purpose:** To verify that the the `apply()` method of the Bandage increases the player's health by the expected amount and caps it at 100 when required.
+* **Test methods**: `testApplyIncreasesHealth()` and `testApplyIncreasesHealthFromZero()`in BandageTest
+* **Expected outcome**: The `setHealth` method from the combatStatsComponent should be called with the expected Health for both the functions `testApplyIncreasesHealth()` and `testApplyIncreasesHealthFromZero()`.
 
 ### 2. Medkit effects
-* **Purpose:** To verify that the the `apply()` method of the Medkit increases the player's health by the expected amount
-* **Test methods**: `testApplyIncreasesHealth()` in MedkitTest
-* **Expected outcome**: When the player's initial health is 0, after applying the Medkit, the health should be set to 100 using the `setHealth()` method of the combatStatsComponent class
+* **Purpose:** To verify that the the `apply()` method of the Medkit increases the player's health by the expected amount and caps it at 100 when required.
+* **Test methods**: `testApplyIncreasesHealth()` and `testApplyIncreasesHealthFromZero()` in MedkitTest
+* **Expected outcome**: The `setHealth()` method from the combatStatsComponent should be called with the expected Health for both the functions `testApplyIncreasesHealth()` and `testApplyIncreasesHealthFromZero()`.
 
 ### 3. Shield potion effects
 * **Purpose:** To verify that the the `apply()` method of the shield potion works as expected 
@@ -65,7 +65,12 @@ The purpose of this plan is to test the basic functionality of all four items, t
 ### 4. Energy drink effects
 * **Purpose:** Although there are difficulties in testing the actual effect on the player, this test verifies that the correct speed value is retrieved, which essential in the `effect()`method. 
 * **Test methods**: `getSpeedTest()`in EnergyDrinkTest
-* **Expected outcome**: The `new Vector2(6f, 6f)` should match the vector retrieved by the `getSpeed()` method
+* **Expected outcome**: The `new Vector2(6f, 6f)` should match the vector retrieved by the `getSpeed()` method.
+
+### 5. Syringe effects
+* **Purpose:** To verify that the `effect()` method of the Syringe increases the player's health by the expected amount.
+* **Test methods**: `testSyringeIncreaseHealth()` in SyringeTest
+* **Expected outcome**: The `addHealth()` method from the combatStatsComponent should be called with the correct boost value and final health should be equal to expected health after Syringe is applied.
 
 
 
