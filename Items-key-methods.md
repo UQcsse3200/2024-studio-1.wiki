@@ -57,7 +57,6 @@
 <img width="650" alt="image" src="https://github.com/user-attachments/assets/2ab5eb8e-fc19-4876-8306-7933c2722111">
 <img width="638" alt="image" src="https://github.com/user-attachments/assets/f064e46f-7e98-4d89-9bf3-ece2130d37b0">
 <img width="581" alt="image" src="https://github.com/user-attachments/assets/4a222e12-ce40-4fbd-8e0a-1fe1a4718069">
-***
 
 ### Creating Entities from Collectibles:
 
@@ -65,7 +64,7 @@
 
 <img width="551" alt="image" src="https://github.com/user-attachments/assets/1962e7eb-bee6-41fa-9211-37a49a3de11f">
 
-***
+
 
 ## Methods for Player Interaction upon collision with the item 
 
@@ -73,7 +72,7 @@
 
 <img width="624" alt="Screenshot 2024-08-28 at 12 04 37 am" src="https://github.com/user-attachments/assets/af00d05f-29ed-41cb-b06e-5e41df655f3f">
 
-***
+
 ## Removing the Item upon Player Contact:  
 
 * In ItemPickupComponent.java, markEntityForRemoval()
