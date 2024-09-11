@@ -12,7 +12,6 @@ Call upon the `createCollectibleEntity(String specification)` method of the Coll
 `item:medkit`
 
 
-
 # Description of the item effects
 ### Medkit and Bandage
 Medkits and bandages are items that increase the player's health by a Large Boost of 100 and a Small Boost of 20 respectively. A cap is made on the health so that these health boost items can only increase the player's health to a maximum of 100. 
