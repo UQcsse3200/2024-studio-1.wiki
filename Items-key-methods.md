@@ -3,18 +3,29 @@
 ## Describing Item Effects on the Player
 
 ### Medkit
-* Increases the player's health by 100.
+* Increases the player's health by a large boost of 100 and caps it at 100 when required.
 
-<img width="432" alt="Screenshot 2024-08-27 at 11 37 15 pm" src="https://github.com/user-attachments/assets/d10be56b-84b8-4ee8-9448-5db835216c24">
+![Screenshot 2024-09-11 110345](https://github.com/user-attachments/assets/ba6b2ac2-2a81-4939-9b1d-b2bbbb6e81b0)
+
+* Uses `setHealth()` in `CombatStatsComponent.java` to update health.
 
 ### Bandage:
-* Increases the player's health by 20.
+* Increases the player's health by a small health boost of 20 and caps it at 100 when required.
 
-<img width="420" alt="Screenshot 2024-08-27 at 11 38 38 pm" src="https://github.com/user-attachments/assets/a3d4a906-5b9f-4973-a0d8-8139bf50a422">
+![Screenshot 2024-09-11 110942](https://github.com/user-attachments/assets/15434fb3-1165-476a-a24e-75987ec066b6)
 
-* Uses addHealth() in CombatStatsComponent.java to update health
+* Uses `setHealth()` in `CombatStatsComponent.java` to update health.
 
-<img width="585" alt="Screenshot 2024-08-27 at 11 45 43 pm" src="https://github.com/user-attachments/assets/60b7e5ad-a9c9-4b5e-b0c3-160d9a211d22">
+![Screenshot 2024-09-11 111152](https://github.com/user-attachments/assets/5f8a756c-2fbf-40f0-96cc-653ae9bd3137)
+
+### Syringe
+
+* Gives an instant boost of 50 to player and it does not care about the capping.
+
+ 
+![Screenshot 2024-09-11 111500](https://github.com/user-attachments/assets/b524b0ef-788b-42dc-9d7a-91428dba3503)
+
+* It uses `addHealth()` in `CombatStatsComponent.java` to increase health
 
 ### EnergyDrink:
 * `effect()`: Applies the effect to the player by adding the 'speed' vector associated with this specific energy drink type. This methods also handles updates to the UI.
@@ -33,50 +44,6 @@
 ### Creating Instances of Items:
 
 * Uses create() method in ItemFactory.java.
-` public Collectible create(String specification) {
-        String type = null;
-        if (specification.contains(":")) {
-            //This code if mainly for the speed boost item, however, could be used for other items that have a
-            //"Low", "Medium" or "High" type
-            String[] split = specification.split(":", 2);
-            specification = split[0];
-            if (specification.equals("energydrink")) {
-                // If split contains mystery disregard it and get correct item type
-                if (split[1].contains(":")) {
-                    String[] secondSplit = split[1].split(":", 2);
-                    type = secondSplit[0];
-                } else {
-                    type = split[1];
-                }
-                //Check for valid item type
-                switch (type) {
-                    case "Low":
-                        break;
-                    case "Medium":
-                        break;
-                    case "High":
-                        break;
-                    default:
-                        throw new IllegalArgumentException("Invalid item type specification: " + type);
-                }
-            }
-        }
-        if (specification.contains("energydrink") && type == null) {
-            //Throw an error if energy drink item does not have an associated type
-            throw new IllegalArgumentException("Energy drink must have a type. Choose: Low, Medium, High");
-        }
-
-        return switch (specification){
-            case "medkit" -> createMedKit();
-            case "bandage" -> createBandage();
-            case "energydrink" -> createEnergyDrink(type);
-            case "shieldpotion" -> createShieldPotion();
-            case "syringe" -> createSyringe();
-            case "armor" -> createArmor();
-            case "damagebuff" -> createDamageBuff();
-            default -> throw new IllegalArgumentException("Invalid item specification: " + specification);
-        };
-    }`
 
 <img width="550" alt="Screenshot 2024-08-27 at 11 51 25 pm" src="https://github.com/user-attachments/assets/58d26737-fdaf-4036-9b73-1320a29bf37b">
 
