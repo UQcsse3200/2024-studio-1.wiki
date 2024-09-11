@@ -51,9 +51,9 @@
 
 ### Creating Entities from Collectibles:
 
-* Uses createCollectibleEntity() method in CollectibleFactory.java.
+* Uses createCollectibleEntity() method in CollectibleFactory.java. This method also checks for "mystery" in the specification. If this is the case, then the TextureRenderComponent has the mystery box icon associated with that collectible and is otherwise the collectible icon. 
 
-<img width="617" alt="Screenshot 2024-08-27 at 11 52 14 pm" src="https://github.com/user-attachments/assets/a32c49ce-7775-4a51-bbc1-f40b967c9d90">
+<img width="551" alt="image" src="https://github.com/user-attachments/assets/1962e7eb-bee6-41fa-9211-37a49a3de11f">
 
 
 ## Methods to Display Items in ForestGameArea 
