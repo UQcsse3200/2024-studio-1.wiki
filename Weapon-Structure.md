@@ -33,4 +33,9 @@ Both `RangedWeapon` and `MeleeWeapon` implement the `Collectible` interface and 
 
 ## UML Diagram
 
-![UML Diagram](https://github.com/user-attachments/assets/981b6b05-0659-43a9-8705-64b6e16bd283)
+![weapnComponents](https://github.com/UQcsse3200/2024-studio-1/blob/main/assets/wiki/weapnComponent.drawio.png)
+> WeaponComponent and RangeDetectionComponent attached to player entity.
+
+
+![weaponObjects](https://github.com/UQcsse3200/2024-studio-1/blob/main/assets/wiki/weaponObject.drawio.png)
+> Weapon objects (collectible items)
