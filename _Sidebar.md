@@ -20,6 +20,7 @@
   <summary>Utilities</summary>
 
   * [Loaded Factory](Loaded-Factory)
+  * [NameComponent](NameComponent)
 </details>
 
 <details>
