@@ -75,7 +75,8 @@ the coins appear on the top of the screen like:
 ![image](https://github.com/user-attachments/assets/cd242465-e556-4674-b524-d7312f2365f6)
 
 ## Testing
-Please refer to the following link to view the test plans for Scoring System
+Please refer to the following link to view the test plans for Scoring System:
+TBA
 
 ## Conclusion
 
