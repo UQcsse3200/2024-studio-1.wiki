@@ -14,7 +14,7 @@ The saving system is composed of three primary  components that work together to
 These components are designed with modularity and scalability in mind, allowing for easy extension and maintenance as the game's features evolve.
 
 # Components Breakdown
-### PlayerConfig class
+### 1. PlayerConfig class
 **Purpose**:
 This class serves as a data model that encapsulates all necessary information about the player's state that needs to be saved. It includes attributes such as health, base attack, collected items and equipped weapons.
 
@@ -117,10 +117,11 @@ _(NOTE: as items and weapons are not fully implemented, this is based on initial
 This JSON structure is easy to read and parse, facilitating straightforward loading and debugging processes.
 
 ---
-## UML Diagram
+# UML Diagram
 <img width="538" alt="image" src="https://github.com/user-attachments/assets/58bbe778-a86e-4bae-ab57-4082b9d61310">
 
-## Behind the Scenes
+---
+# Behind the Scenes
 
 ### Design Considerations
 
@@ -165,7 +166,7 @@ For more information and deeper understanding, consider exploring the following 
   - [Singleton Pattern](https://refactoring.guru/design-patterns/singleton)
 ---
 
-## Conclusion
+# Conclusion
 
 The implemented saving system provides a reliable and efficient way to preserve and restore the player's state in the game. Its modular design and use of standard serialization practices ensure that it can be easily integrated and extended as the game develops further. Proper testing and documentation facilitate maintenance and future enhancements, contributing to a robust gaming experience for users.
 
