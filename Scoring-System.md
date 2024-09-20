@@ -17,6 +17,68 @@ The implementation of the `CoinsComponent` follows a component-based architectur
   
 - **NPCDeathHandler**: This component triggers coin collection events when an NPC dies based on the NPC's strength, which directly affects how many coins are awarded to the player.
 
+- **NPCConfigs**: This file was modified to store the strength of different NPCs. This is important as NPCs with different strength will award different scores. 
+
 - **InventoryComponent**: The `CoinsComponent` relies on the `InventoryComponent` to access the player's events and trigger updates related to coin management.
 
 
+## Usage Instructions
+
+### Adding CoinsComponent to an Entity
+
+To use the `CoinsComponent` in your game, you must add it to the player entity during its creation. Here's an example:
+
+```java
+import com.csse3200.game.components.player.inventory.CoinsComponent;
+import com.csse3200.game.components.player.InventoryComponent;
+
+// Inside your player creation method
+public Entity createPlayer(PlayerConfig config) {
+    Entity player = new Entity();
+    InventoryComponent inventoryComponent = new InventoryComponent();
+    player.addComponent(inventoryComponent);
+    
+    CoinsComponent coinsComponent = new CoinsComponent(inventoryComponent.getInventory());
+    player.addComponent(coinsComponent); // adding scoring system
+    player.addComponent(new PlayerCoinDisplay(coinsComponent)); // displaying the coins on UI
+    // Other player setup...
+
+    return player;
+}
+```
+
+### Accessing Coin Data
+
+To access or modify the player's coin count, you can use the following methods provided by the `CoinsComponent`:
+
+- **Get Coins**: Retrieve the current coin count.
+    ```java
+    int currentCoins = coinsComponent.getCoins();
+    ```
+
+- **Add Coins**: Add a specified amount of coins.
+    ```java
+    coinsComponent.addCoins(5); // Adds 5 coins
+    ```
+
+- **Spend Coins**: Spend a specified amount of coins, ensuring the player has enough.
+    ```java
+    coinsComponent.spend(3); // Attempts to spend 3 coins
+    ```
+
+- **Set Coins**: Directly set the coin count, ensuring it does not go below zero.
+    ```java
+    coinsComponent.setCoins(10); // Sets coins to 10
+    ```
+## On Display
+the coins appear on the top of the screen like: 
+![image](https://github.com/user-attachments/assets/cd242465-e556-4674-b524-d7312f2365f6)
+
+## Testing
+Please refer to the following link to view the test plans for Scoring System
+
+## Conclusion
+
+The `CoinsComponent` is a crucial part of the game's economy system, enabling players to collect, spend, and manage their currency effectively. By leveraging event-driven programming and a component-based architecture, it provides a flexible and maintainable approach to coin management in your game.
+
+--- 
