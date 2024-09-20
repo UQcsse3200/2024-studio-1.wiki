@@ -9,6 +9,7 @@ The following components play a crucial role in this feature:
 - **`PlayerLocLoadConfig`**: Responsible for saving the player's current location and restoring it during map loading using the readClass method.
 - **`MainGameLevelFactory`**: Creates and manages rooms during gameplay and exports the map layout as using the rooms HashMap which       contains the complete map structure as well as information regarding whether a room has been completed.  
 - **`MainGameArea`**: Implments exportation of LevelNumber and room number of the player's current location in the game using `FileLoader` writeClass function
+- **`MainGameLevelFactory`**:
 
 ---
 # Usage
