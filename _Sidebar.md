@@ -65,6 +65,7 @@
   * [Test Plan for Player's Inventory Display](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-Plan-for-Player's-UI-%E2%80%90-Manual-testing)
   * [Test Plan for Saving Character State](https://github.com/UQcsse3200/2024-studio-1/wiki/Test-Plan-for-Saving-Character-State)
 </details>
+  * [Test Plan for Scoring System](https://github.com/UQcsse3200/2024-studio-1/wiki/Test-Plan-for-Scoring-System)
 
 <details>
   <summary>Map</summary>
