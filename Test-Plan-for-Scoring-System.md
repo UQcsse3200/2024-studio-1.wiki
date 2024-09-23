@@ -108,3 +108,27 @@ The `setUp()` method initializes key components before each test case, ensuring 
   - Call `spend(10)` to attempt spending more than available.
   - Call `getCoins()` to get the current coin count.
 - **Expected Outcome**: Coin count should remain 5 as the player cannot spend more than they have.
+
+## Manual UI Testing Plan
+
+### **Objective**: Verify the behavior of the `CoinsComponent` in a real gameplay scenario.
+
+#### 1. **Scenario: Initial Coin Count**
+- **Task**: Start a new game and check the initial coin count displayed on the screen.
+- **Expected Outcome**: The initial coin count should be displayed as 0.
+
+#### 2. **Scenario: Collecting Coins**
+- **Task**: Pick up different coin items (3, 6, 9, 10 coins) scattered in the game world.
+- **Expected Outcome**: The coin count should increase accordingly as each coin item is picked up.
+
+#### 3. **Scenario: Spending Coins**
+- **Task**: Try to spend coins by purchasing an in-game item.
+- **Expected Outcome**: The coin count should decrease based on the item's cost.
+
+#### 4. **Scenario: Spending More Than Available**
+- **Task**: Try to purchase an item costing more than the current coin count.
+- **Expected Outcome**: The purchase should be blocked, and a message indicating insufficient funds should be displayed.
+
+#### 7. **Scenario: Display Accuracy**
+- **Task**: Continuously add and spend coins in different amounts and verify that the coin count displayed is always accurate.
+- **Expected Outcome**: The coin count should always reflect the accurate amount of coins owned by the player.
