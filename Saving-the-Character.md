@@ -14,17 +14,19 @@ The saving system is composed of three primary  components that work together to
 These components are designed with modularity and scalability in mind, allowing for easy extension and maintenance as the game's features evolve.
 
 # Components Breakdown
-### 1. PlayerConfig class
+### 1. player.json defined by PlayerConfig
 **Purpose**:
-This class serves as a data model that encapsulates all necessary information about the player's state that needs to be saved. It includes attributes such as health, base attack, collected items and equipped weapons.
+This serves as a data model that encapsulates all necessary information about the player's state that needs to be saved. It includes attributes such as health, base attack, collected items and equipped weapons.
 
 **Key Attributes**:
-- `health` (int): Represents the player's current health points.
-- `baseAttack` (int): Indicates the player's base attack strength.
-- `items` (String[]): An array containing specification of all items collected by the player.
-- `melee` (String): Specification of the currently equipped melee weapon.
-- `ranged` (String): Specification of the currently equipped ranged weapon.
-- `equipped` (string): Indicates the currently active weapon type (e.g. 'melee' or 'ranged')
+- `health`: Represents the player's current health points.
+- `baseAttack`: Indicates the player's base attack strength.
+- `items`: An array containing specification of all items collected by the player.
+- `coins`: The amount of coins player has earned
+- `speed`: x and y coordinates for speed vector of player
+- `melee`: Specification of the currently equipped melee weapon.
+- `ranged`: Specification of the currently equipped ranged weapon.
+- `equipped`: Indicates the currently active weapon type (e.g. 'melee' or 'ranged')
 
 **Implementation Highlights**:
 
@@ -100,16 +102,19 @@ While loading functionality is not covered in this task, a complementary service
 
 Upon saving, the `player_save.json` file will contain structured data representing the player's state. An example content of the JSON file might look like:
 
-```json
+```java
 {
-    "equipped": "melee",
-    "gold": 50,
-    "baseAttack": 15,
-    "favouriteColour": "blue",
-    "items": ["Health Potion", "Energy Drink", "Shield Potion"],
-    "health": 85,
-    "melee": "Knife",
-    "ranged": "Shotgun"
+  "name": "default",
+  "health": 100,
+  "coins": 0,
+   speed: {
+    x: 3
+    y: 3 
+   }
+  "textureFilename": "images/player/player.png",
+  "textureAtlasFilename": "images/player/player.atlas",
+  "melee": "pickaxe",
+  "ranged": "shotgun"
 }
 ```
 _(NOTE: as items and weapons are not fully implemented, this is based on initial assumptions formed from Collectible Interface)_
