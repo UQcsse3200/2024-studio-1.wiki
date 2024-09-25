@@ -7,9 +7,8 @@ The following components play a crucial role in this feature:
 ## **Core Components**:
 - **`MapLoadConfig`**: Used to facilitate loading of Map structure data that would've been previously saved by player using `FileLoader`         readClass method.
 - **`PlayerLocLoadConfig`**: Responsible for saving the player's current location and restoring it during map loading using the readClass method.
-- **`MainGameLevelFactory`**: Creates and manages rooms during gameplay and exports the map layout as using the rooms HashMap which       contains the complete map structure as well as information regarding whether a room has been completed.  
+- **`MainGameLevelFactory`**: Creates and manages rooms during gameplay and exports the rooms that have been completed by the player as a list of strings as well as the seed number of the map to be saved in a JSON.
 - **`MainGameArea`**: Implements exportation of LevelNumber and room number of the player's current location in the game using `FileLoader` writeClass function
-- **`MainGameLevelFactory`**:
 
 ---
 # Usage
@@ -24,11 +23,11 @@ area.exportPosition();
 
 2. To save the whole map layout
 ```java
-MainGameLevelFactory levelFactory = new MainGameLevelFactory();
-//exports the rooms and map data into the filePath below after Save button is pressed
+MainGameLevelFactory levelFactory = new MainGameLevelFactory(load);
+//exports the rooms and map data into the filePath below after Save button is pressed, Uses the load boolean to check if a game must be //loaded using the saved JSON or make a new fresh instance of the game.
 levelFactory.exportToJson("./MapSave.json");
 ```
-- Makes use of the export to JSON function present in `MainGameLevelFactory` to produce a json of the Hashmap of all rooms and room connections along with room metadata like animals and whether the room has been completed by killing all animals 
+- Makes use of the export to JSON function present in `MainGameLevelFactory` to produce a json of the list of rooms that have been completed (animals killed) and the seed of the map to be loaded later.
 ---
 # Behind the Scenes
 
