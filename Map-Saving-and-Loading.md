@@ -8,7 +8,15 @@ The following components play a crucial role in this feature:
 - **`MapLoadConfig`**: Used to facilitate loading of Map structure data that would've been previously saved by player using `FileLoader`         readClass method.
 - **`PlayerLocLoadConfig`**: Responsible for saving the player's current location and restoring it during map loading using the readClass method.
 - **`MainGameLevelFactory`**: Creates and manages rooms during gameplay and exports the rooms that have been completed by the player as a list of strings as well as the seed number of the map to be saved in a JSON.
-- **`MainGameArea`**: Implements exportation of LevelNumber and room number of the player's current location in the game using `FileLoader` writeClass function
+- **`MainGameArea`**: Implements exportation of LevelNumber and room number of the player's current location in the game using `FileLoader` writeClass function. Also uses the trigger listeners to call the functions which save the player location as well as the map data in `MainGameLevelFactory`.
+---
+# Implementation Highlights:
+ 
+## `MapLoadConfig` Class:
+- ** public List<String> savedMap : Contains a list of strings the first of which is the seed of the map that was saved and the rest are a  list of completed room keys as a list.
+
+## `PlayerLocLoadConfig` Class:
+- **  Map<String, String> savedLoc : Contains a Map containing the current room number and the current level number of the player.
 
 ---
 # Usage
