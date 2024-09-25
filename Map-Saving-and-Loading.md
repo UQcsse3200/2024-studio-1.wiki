@@ -13,10 +13,10 @@ The following components play a crucial role in this feature:
 # Implementation Highlights:
  
 ## `MapLoadConfig` Class:
-- ** public List<String> savedMap : Contains a list of strings the first of which is the seed of the map that was saved and the rest are a  list of completed room keys as a list.
+-  public List<String> savedMap : Contains a list of strings the first of which is the seed of the map that was saved and the rest are a  list of completed room keys as a list.
 
 ## `PlayerLocLoadConfig` Class:
-- **  Map<String, String> savedLoc : Contains a Map containing the current room number and the current level number of the player.
+- public Map<String, String> savedLoc: Contains a Map containing the current room number and the current level number of the player.
 
 ---
 # Usage
@@ -33,6 +33,48 @@ The map data and player data are saved in 2 different JSON files using the below
 ## Loading:
 
 ---
+
+# Example Output 
+
+After pressing the save button after going through 7 rooms and killing the animals in the rooms the MapSave.json file will look like this:
+
+```json
+[
+{
+	class: java.lang.String
+	value: seed
+}
+{
+	class: java.lang.String
+	value: -2_0
+}
+{
+	class: java.lang.String
+	value: 0_-2
+}
+{
+	class: java.lang.String
+	value: 0_-1
+}
+{
+	class: java.lang.String
+	value: -1_0
+}
+{
+	class: java.lang.String
+	value: -3_0
+}
+{
+	class: java.lang.String
+	value: -1_1
+}
+{
+	class: java.lang.String
+	value: 0_0
+}
+]
+```
+
 # Behind the Scenes
 
 ### Design Considerations
