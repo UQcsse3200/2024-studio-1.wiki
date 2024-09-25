@@ -4,7 +4,7 @@ The `LevelMap` class plays a crucial role in managing the game world’s map dat
 
 ### Core Responsibilities
 
-1. **Map Loading & Exporting**: The `LevelMap` class allows for the loading of map data from a JSON file or the creation of a new map using the `MapGenerator` class. Additionally, it supports exporting the map to a JSON file, which is useful for saving the game's state.
+1. **Map Loading & Exporting**: The `LevelMap` allows creation of a new map using the `MapGenerator` class.
 
 2. **Room Connection Management**: This class manages the connections between rooms, enabling the retrieval of all connected rooms or specific connections based on various criteria.
 
