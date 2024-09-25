@@ -14,18 +14,34 @@ The following components play a crucial role in this feature:
 # Usage
 
 ## Saving the Player's location:
-1.  To save the player's current location use 
+1.  To save the player's current location use the following present in Main Game Area
 ```java
-MainGameArea area = new MainGameArea(levelFactory, player);
-area.exportPosition();
+   /**
+     * Exports the current Level number and Room number of the player
+     * as well as the complete map details of the current map generated into a JSON file
+     * which can then be loaded and set as the starting position of the player when player
+     * loads the game.
+     */
+    public void saveMapLocation() {
+        String levelNum = "" + currentLevelNumber;
+        currentPosition.put("LevelNum", levelNum);
+        currentPosition.put("RoomNum", currentRoomName);
+        //exports the current player location (room and level details into a json).
+        FileLoader.writeClass(currentPosition, PLAYER_SAVE_PATH, FileLoader.Location.EXTERNAL);
+    }
 ```
 - This makes use of the exportPosition method found in `MainGameArea` to export the room number and level number details into a json file
 
 2. To save the whole map layout
 ```java
-MainGameLevelFactory levelFactory = new MainGameLevelFactory(load);
-//exports the rooms and map data into the filePath below after Save button is pressed, Uses the load boolean to check if a game must be //loaded using the saved JSON or make a new fresh instance of the game.
-levelFactory.exportToJson("./MapSave.json");
+  /**
+     * Uses MainGameLevelFactory to save all the completed room numbers and the seed of the map as JSON file
+     * which can be loaded when load button is pressed.
+     */
+    public void saveMapData() {
+        //exports the rooms and map data into the filePath below after Save button is pressed
+        levelFactory.exportToJson(MAP_SAVE_PATH);
+    }
 ```
 - Makes use of the export to JSON function present in `MainGameLevelFactory` to produce a json of the list of rooms that have been completed (animals killed) and the seed of the map to be loaded later.
 ---
