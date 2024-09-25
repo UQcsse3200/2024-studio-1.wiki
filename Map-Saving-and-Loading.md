@@ -13,7 +13,7 @@ The following components play a crucial role in this feature:
 ---
 # Usage
 
-## Saving the Player's location:
+## Saving:
 1.  To save the player's current location use the following present in Main Game Area
 ```java
    /**
@@ -51,6 +51,9 @@ Furthermore these are called in mainGameExit display using triggers mapped to th
     player.getEvents().trigger("savePlayerPos");
     player.getEvents().trigger("saveMapData");
 ```
+
+## Loading:
+
 ---
 # Behind the Scenes
 
