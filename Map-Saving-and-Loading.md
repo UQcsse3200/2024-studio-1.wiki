@@ -30,7 +30,6 @@ The following components play a crucial role in this feature:
         FileLoader.writeClass(currentPosition, PLAYER_SAVE_PATH, FileLoader.Location.EXTERNAL);
     }
 ```
-- This makes use of the exportPosition method found in `MainGameArea` to export the room number and level number details into a json file
 
 2. To save the whole map layout
 ```java
@@ -44,6 +43,14 @@ The following components play a crucial role in this feature:
     }
 ```
 - Makes use of the export to JSON function present in `MainGameLevelFactory` to produce a json of the list of rooms that have been completed (animals killed) and the seed of the map to be loaded later.
+
+Furthermore these are called in mainGameExit display using triggers mapped to the saveGame method which adds functionality for the save button in the game. The saveGame method was done by the menus team:
+
+```java
+    //exports the rooms and map data into the filePath below after Save button is pressed
+    player.getEvents().trigger("savePlayerPos");
+    player.getEvents().trigger("saveMapData");
+```
 ---
 # Behind the Scenes
 
