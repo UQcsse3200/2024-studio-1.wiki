@@ -1,6 +1,7 @@
 There are three buttons on the main menu screen to set a difficulty: **Easy**, **Medium** and **Hard**. **Test** is also given if you want to mess around in a `TestGameArea` instead of a `MainGameArea`.
 
 <img src="https://github.com/UQcsse3200/2024-studio-1/blob/team-1-screens/assets/wiki/mainmenu/main_menu_buttons.png" alt="Main menu buttons">
+
 *Main menu buttons*
 
 The buttons that start the game (called `"action"` buttons in the skin file) are coloured differently to the remaining buttons to make it clear that these buttons have a different function.
