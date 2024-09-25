@@ -74,7 +74,22 @@ After pressing the save button after going through 7 rooms and killing the anima
 }
 ]
 ```
+And the PlayerLocationSave.JSON would look like this: 
 
+```json
+{
+RoomNum: {
+	class: java.lang.String
+	value: 0_-2
+}
+LevelNum: {
+	class: java.lang.String
+	value: 0
+}
+}
+```
+
+---
 # Behind the Scenes
 
 ### Design Considerations
