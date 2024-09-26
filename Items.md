@@ -1,6 +1,6 @@
 # Items
 
-Items objects spawn on the level, and can be 'picked up' by the player. 'Picking up' occurs when the player comes into collision with an item, after which, the item disappears. There are four different items, each of which have a differing effect on the player when used. Depending on what type of item has been picked up, the item is either used immediately, or held in the player's [[Inventory]] to be used later.
+Items appear throughout the level and can be picked up by the player. To pick up an item, the player must come into contact with the specific item and press 'E'. A variety of items are available, each with unique effects on the player. Some items are used immediately upon pickup, while others are stored in the player's [[Inventory]] for future use, depending on the item type.
 
 # Creating an item entity
 Call upon the `createCollectibleEntity(String specification)` method of the CollectibleFactory. Pass in the unique specification of the desired item. Examples of specifications that can be passed in are:
