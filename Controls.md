@@ -14,5 +14,8 @@ Firing the player's currently equipped [Ranged Weapon](Weapons#ranged-weapon) us
 ### Melee
 Making a [Melee attack](Weapons#melee-weapon) uses the spacebar. The direction of the attack is whichever direction they player is moving in
 
+![Melee Attack](https://github.com/user-attachments/assets/4e37e17a-2abf-4a17-ad2d-ccd8efcf4954)
+
+
 ### Items
 Using any of the [Items](https://github.com/UQcsse3200/2024-studio-1/wiki/Items) is by default assigned to the first 3 numbers on the keyboard, each of which instantly uses it's respective item provided the player has any
