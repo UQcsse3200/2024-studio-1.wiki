@@ -11,8 +11,7 @@ Whenever the 'hit' method is called, the player state is set to invincible and a
 The variable 'opacity' was added hold the alpha component of the sprite's colour so that it could be remotely changed through the 'setOpacity' method. The change in colour was achieved through editing the 'draw' method, where the colour of the 'spriteBatch' is changed before drawing 
 
 ## Example
-![Player IFrams](https://github.com/user-attachments/assets/2dd00f44-5c79-4cd7-b728-213550faca70)
-
+![Player IFrames 2](https://github.com/user-attachments/assets/73a3e24a-b827-400d-a634-3cdff015f44d)
 ## UML Diagram
 Note only methods and attributes relevant to this feature are shown
 ![image](https://github.com/user-attachments/assets/e9e53174-0f8d-438b-945f-08d26a502107)
