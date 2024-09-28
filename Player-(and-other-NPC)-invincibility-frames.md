@@ -11,11 +11,7 @@ Whenever the 'hit' method is called, the player state is set to invincible and a
 The variable 'opacity' was added hold the alpha component of the sprite's colour so that it could be remotely changed through the 'setOpacity' method. The change in colour was achieved through editing the 'draw' method, where the colour of the 'spriteBatch' is changed before drawing 
 
 ## Example
-Immediately after being hit (as indicated by the player being in the 'hit' animation)
-![image](https://github.com/user-attachments/assets/02872d29-a9a4-429d-9b2e-726c54db8938)
-
-0.25 seconds after being hit (you can see the player's health bar but they are currently invisible)
-![image](https://github.com/user-attachments/assets/66556055-5858-45e2-9c8d-778a563c2185)
+![Player IFrams](https://github.com/user-attachments/assets/2dd00f44-5c79-4cd7-b728-213550faca70)
 
 ## UML Diagram
 Note only methods and attributes relevant to this feature are shown
