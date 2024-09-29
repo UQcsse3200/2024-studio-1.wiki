@@ -18,6 +18,7 @@ You can use the navigation bar on the right to find the page you're looking for.
 * Input Handling
   * [Input Handling Overview](Input-Handling-Overview)
   * [Using the Input System](Using-the-Input-System)
+  * [Held Inputs](https://github.com/UQcsse3200/2024-studio-1/wiki/Held-Inputs)
 * [UI](UI): Rendering UI elements on the game screen.
 * [Animations](Animations): Adding animations to entities.
 * [Audio](Audio-System): Playing audio.
