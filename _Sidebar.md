@@ -158,6 +158,7 @@
 
   * [Input Handling Overview](Input-Handling-Overview)
   * [Using the Input System](Using-the-Input-System)
+  * [Held Inputs](https://github.com/UQcsse3200/2024-studio-1/wiki/Held-Inputs)
 </details>
 
 [UI](UI)
