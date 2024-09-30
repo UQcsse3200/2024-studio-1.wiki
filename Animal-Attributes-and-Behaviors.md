@@ -32,3 +32,7 @@ Dragons wander around the map and shoot fire projectiles whenever the player get
 The final boss of the game, minotaur is a terrifying hybrid creature that combines the traits of multiple animal types.
 It will possess a variety of powerful attacks and abilities, such as ranged projectiles, area-of-effect attacks, or call the other animals to assist it. 
 Defeating the boss animal will require the player to use all the skills and strategies they've learned throughout the game, making it a climactic and challenging encounter.
+
+* ### Ranged Boss (Kitsune):
+The mini-boss of the game, kitsune is a mystical creature that can shoot projectiles in different patterns.
+It will possess a normal range attack type that constantly annoy the player, forcing them to dodge those fast fire waves or choose to face'em head-on. It also has a charged range attack that deal heavy damage to player, so better avoid it. Defeating the boss require the player to be calculative with their movement.
