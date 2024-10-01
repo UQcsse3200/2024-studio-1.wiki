@@ -46,4 +46,5 @@ Energy Drink (`effect()` method)
 ![Energy sequence](https://github.com/user-attachments/assets/d55e3734-889c-412b-aa3a-7254cd492a5b)
 
 Shield Potion('apply()' method)
+
 ![image](https://github.com/user-attachments/assets/d5551e27-e265-45a2-978d-e49d649d0334)
