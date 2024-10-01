@@ -22,12 +22,26 @@ Listens for particular events that have occurred throughout the game and calls a
 
 # Relevant Classes 
 - **PlayerAchievementComponent.java**: Responsible for handling the main functionality of this feature
+- **Achievement.Json**: stores all the achievements gained.
+
 
 # Usage Instructions
 ## Adding a new achievement
 - A new achievement can be added using the `addAchievement()` method. 
 - This automatically checks to see if the achievement has already been won, and if not, adds to the "achievements" list
 - This method also handles updates to the external location, as well as the UI display
+
+
+## Class usage 
+```java
+Entity player = new Entity();
+player.addComponent(new AchievementComponent);
+```
+
+## UML
+
+## Sequence Diagram
+<img width="949" alt="image" src="https://github.com/user-attachments/assets/852d5ea1-d09f-4c08-aea4-7bb4ef392078">
 
 # Testing
 This feature can be tested manually by observing the display shown when one of the listed achievements is won. To reset the list of achievements won (so that the same achievement can be tested more than once), use the `resetAchievements()` method.
