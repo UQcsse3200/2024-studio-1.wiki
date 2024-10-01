@@ -70,6 +70,7 @@ The purpose of this plan is to test the basic functionality of all four items, t
 * **Purpose:** To verify that the the `apply()` method of the Bandage increases the player's health by the expected amount and caps it at 100 when required.
 * **Test methods**: `testApplyIncreasesHealth()` and `testApplyIncreasesHealthFromZero()`in BandageTest
 * **Expected outcome**: The `setHealth` method from the combatStatsComponent should be called with the expected Health for both the functions `testApplyIncreasesHealth()` and `testApplyIncreasesHealthFromZero()`.
+***
 
 ### Bear Trap
 
@@ -77,7 +78,27 @@ The purpose of this plan is to test the basic functionality of all four items, t
 * **Purpose:** To verify that the `apply()` method of the Bear Trap correctly spawns a Bear Trap entity at the player's current position.
 * **Test methods**: `testApplySpawnsBearTrap()` (commented out in the provided test code but will test this in sprint 4).
 * **Expected outcome**: The `spawnEntityAt` method from `GameAreaService` should be called with the Bear Trap entity and the player's current position as the spawn location.
+***
 
+### Divine Potion
+
+### 1. Divine potion Health Boost
+* **Purpose:** Verify that the `Boost()` method correctly increases the player's health by the specified amount, but does not exceed the player's maximum health.
+* **Test methods**: `testDivinePotionBoostHealth()`
+* **Expected outcome**: The player's health is increased by `potionBoost`, but does not exceed the maximum health. The `setHealth()` method of `CombatStatsComponent` should be called with the expected new health value.
+***
+
+### 2. Speed Boost with Max Speed Limit
+* **Purpose:** Test that the `speed()` method boosts the player's speed, but caps it at the maximum allowed speed if the new speed exceeds the limit.
+* **Test methods**: `testSpeedBoostWithMaxSpeedLimit()`
+* **Expected outcome**: The player's speed should be capped at 6f in both directions (x and y). The speed percentage should also be capped at 1.0f, and an event should be triggered to update the UI with this capped speed.
+***
+
+### 3. Speed Boost Below Max Speed
+* **Purpose:** Verify that the `speed()` method increases the player's speed by a fixed boost amount when the current speed is below the maximum speed limit.
+* **Test methods**: `testSpeedBoostBelowMaxSpeed()`
+* **Expected outcome**: The player's speed should increase by .25f in both x and y directions, and the new speed percentage should be updated accordingly (from 0.5f to 0.75f). An event should be triggered to update the UI with the new speed percentage.
+***
 
 ### Heart
 
