@@ -1,63 +1,92 @@
+# Weapon Types
+## Introduction
+This documentation provides an overview of the different weapon types used in the game. Weapons are configured using the `WeaponConfig` class, which loads weapon data and provides details about each weapon type, including its damage, range, fire rate, ammo, and other properties.
+
 ## Weapon Categories
-There are many weapons that are used in the game, that has their own categories and specific implementations. These weapons are categorized into Melee and Ranged types, with various specific weapons derived from these categories.
-- `WeaponComponent`: The base class for all weapon components in the game. It provides common functionality for managing weapons.
-  - `MeleeWeapon`: It inherits from `WeaponComponent` and represents melee weapons that are used in close combat.
-  - `RangedWeapon`: It inherits from `WeaponComponent` and represents ranged weapons that are used to attack from a distance.
+Weapons are divided into two main categories: 
+1. **Ranged Weapons**: Weapons that have ammunition and can be fired from a distance.
+2. **Melee Weapons**: Weapons that do not use ammunition and are designed for close-range combat.
 
-## Weapon Types
+### Ranged Weapons
 
-### 1) Knife
-**Category**: MeleeWeapon
+#### 1. Shotgun
+- **Name**: Shotgun
+- **Damage**: 10
+- **Range**: 10
+- **Fire Rate**: 5
+- **Ammo**: 20
+- **Max Ammo**: 20
+- **Reload Time**: 3 seconds
+- **Icon Path**: `images/Weapons/Centered/Shotgun.png`
 
-**Description**: The Knife is a melee weapon designed for quick and precise attacks. It is effective in close combat and provides a fast attack rate with high damage output.
+#### 2. PlasmaBlaster
+- **Name**: PlasmaBlaster
+- **Damage**: 10
+- **Range**: 10
+- **Fire Rate**: 5
+- **Ammo**: 20
+- **Max Ammo**: 20
+- **Reload Time**: 3 seconds
+- **Icon Path**: `images/Weapons/Centered/PlasmaBlaster.png`
 
-**Constructor(Attributes)**:
+#### 3. SuperSoaker
+- **Name**: SuperSoaker
+- **Damage**: 10
+- **Range**: 10
+- **Fire Rate**: 5
+- **Ammo**: 20
+- **Max Ammo**: 20
+- **Reload Time**: 3 seconds
+- **Icon Path**: `images/Weapons/Centered/SuperSoaker.png`
 
-   ```java
-     public Knife(){
-        this.setDamage(100);
-        this.setRange(0);
-        this.setFireRate(10);
-     }
-   ```
+#### 4. FnScar
+- **Name**: FnScar
+- **Damage**: 10
+- **Range**: 10
+- **Fire Rate**: 5
+- **Ammo**: 20
+- **Max Ammo**: 20
+- **Reload Time**: 3 seconds
+- **Icon Path**: `images/Weapons/Centered/FnScar.png`
 
-**Key Methods:**
-- `pickup(Inventory inventory)`: Adds the knife to the inventory and equips it as the current weapon.
-- `pickup(Inventory inventory, Entity itemEntity)`: Adds the knife to the inventory and updates the WeaponComponent of the specified entity with the - equipped weapon.
-- `getMeleeSpecification()`: Returns "knife" as the melee weapon's specification.
-- `drop(Inventory inventory)`: Removes the knife from the inventory and switches back to the default weapon.
-- `getName()`: Returns "knife" as the name of the weapon.
-- `getIcon()`: Loads and returns the texture for the knife from the specified file path ("images/Weapons/knife.png").
+### Melee Weapons
 
-### 2) Shotgun
-**Category**: RangedWeapon
+#### 1. Knife
+- **Name**: Knife
+- **Damage**: 30
+- **Range**: 4
+- **Fire Rate**: 0 (instant use)
+- **Icon Path**: `images/Weapons/Centered/Knife.png`
 
-**Description**: The Shotgun is a powerful ranged weapon known for its high damage output and spread pattern. It is effective at close to medium range and is ideal for dealing with multiple enemies at once.
+#### 2. Axe
+- **Name**: Axe
+- **Damage**: 50
+- **Range**: 10
+- **Fire Rate**: 1 (slow swing)
+- **Icon Path**: `images/Weapons/Centered/Axe.png`
 
-**Constructor(Attributes)**:
+## Weapon Data Structure
 
-   ```java
-     public Shotgun() {
-        int damage = 30;
-        int range = 5;
-        int fireRate = 5;
-        int ammo = 20;
-        int maxAmmo = 20;
-        int reloadTime = 3;
-        setDamage(damage);
-        setRange(range);
-        setFireRate(fireRate);
-        setAmmo(ammo);
-        setMaxAmmo(maxAmmo);
-        setReloadTime(reloadTime);
-    }
-   ```
+Each weapon is represented by the `WeaponData` class, which contains the following attributes:
 
-**Key Methods:**
-- `shoot(Vector2 direction)`: Fires the shotgun in the specified direction and decreases the ammo count; displays a message if out of ammo.
-- `getName()`: Returns "shotgun" as the name of the weapon.
-- `getIcon()`: Loads and returns the texture for the shotgun from "images/Weapons/Shotgun.png".
-- `pickup(Inventory inventory)`: Adds the shotgun to the inventory and equips it as the current weapon.
-- `pickup(Inventory inventory, Entity itemEntity)`: Adds the shotgun to the inventory and updates the WeaponComponent of the specified entity.
-- `drop(Inventory inventory)`: Removes the shotgun from the inventory and reverts to the default weapon.
-- `getRangedSpecification()`: Returns "shotgun" as the specification for this ranged weapon.
+- **name**: The name of the weapon.
+- **damage**: The amount of damage the weapon deals.
+- **range**: The range at which the weapon can be effective.
+- **fireRate**: The speed at which the weapon can be fired (or used, for melee weapons).
+- **ammo**: The amount of ammunition the weapon holds (for ranged weapons).
+- **maxAmmo**: The maximum amount of ammunition the weapon can hold (for ranged weapons).
+- **reloadTime**: The time it takes to reload the weapon (for ranged weapons).
+- **iconPath**: The path to the image icon representing the weapon.
+
+## Usage
+
+To fetch the data for a specific weapon, the `getWeaponData()` method can be used by passing the weapon's specification (name) as an argument. For example:
+
+```java
+WeaponData shotgun = WeaponConfig.getWeaponData("shotgun");
+```
+
+This will return the weapon data for the "shotgun" and allow you to access its properties such as damage, range, fire rate, etc.
+
+## Conclusion
+This documentation outlines the different weapon types available in the game, detailing their attributes and providing a clear structure for accessing weapon data. The WeaponConfig class centralizes all the configuration, making it easy to manage and expand the weapon arsenal in the game.
