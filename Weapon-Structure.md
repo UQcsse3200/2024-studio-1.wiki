@@ -103,3 +103,8 @@ This includes the WeaponFactory, which creates melee and ranged weapons based on
 - FiringController for controlling different attack types and dealing damage, associated with weapon entities to perform actions.
 
 **Note**: Range weapon also use [projectileFactory](https://github.com/UQcsse3200/2024-studio-1/wiki/Projectile)
+
+## Melee Attack Mechanic:
+![Sequence Diagram for Melee Attack](https://github.com/user-attachments/assets/c585f4f6-fff4-40c6-b708-8acfeaa2149e)
+
+## Range Attack Mechanic:
