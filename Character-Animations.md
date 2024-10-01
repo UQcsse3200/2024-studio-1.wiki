@@ -3,23 +3,22 @@
 ## Objectives
 
 <p> The objective of this task is to display the character and provide visual feedback in the form of animations to create a realistic game environment.
-Upon receiving events that affect the character, the corresponding animation should start. The end goal is to have multiple animations for the main character that play during relevant events, such as walking, running, jumping, attacks and death. For sprint 1, the animation for the character walking in the four directions (Up, Down, Left and Right) has been implemented as well as the idle/stationary animation. For sprint 2, this has been updated to play the damage animation and the death animation. </p>
+Upon receiving events that affect the character, the corresponding animation should start. The end goal is to have multiple animations for the main character that play during relevant events, such as walking, running, jumping, attacks and death. For sprint 1, the animation for the character walking in the four directions (Up, Down, Left and Right) has been implemented as well as the idle/stationary animation. For sprint 2, this has been updated to play the damage animation and the death animation. For sprint 3, this has been updated to accommodate new characters and their animations. </p>
 
 ## Implementation Details
 
 ### PlayerAnimationController class
-The <code>PlayerAnimationController</code> class has been implemented for handling all the player animations. This helps organise and manage every animation relevant to the player. The class is used to listen and respond to the triggered events, by starting or stopping the relevant animations.<br>
+The <code>PlayerAnimationController</code> class has been implemented for handling every player and their animations. This helps organise and manage every animation relevant to the player. The class is used to listen and respond to the triggered events, by starting or stopping the relevant animations. <br>
 
 ### KeyboardPlayerInput class
 This class is an existing input handler for keyboard and touch input. <br>
 Primarily for the player animation, this class has been updated to include the necessary event triggers for the <code>PlayerAnimationController</code> class to handle. The function <code>getDirection(Vector2 vector)</code> was implemented to convert the <code>Vector2</code> direction to a simplified <code>String</code> for easy referral. This is then used in the <code>triggerWalkEvent()</code> function, which has been updated to trigger "walkLeft", "walkUp", "walkRight" and "walkDown" events upon receiving the walkDirection.
 
-### PlayerFactory class
-This is an existing class that creates the player entity. <br> In regard to the player animation, a <code>AnimationRenderComponent</code> object has been added, which is used to add all the player animations from the <code>player.atlas</code> file. This provides the player entity with all the animations, which the <code>PlayerAnimationController</code> class then controls.
+### LoadPlayer class
+This is an existing class that loads the player entity. <br> Regarding the player animation, a <code>AnimationRenderComponent</code> object has been added, which is used to add all the player animations from the relevant player atlas file. This provides the player entity with all the animations, which the <code>PlayerAnimationController</code> class then controls.
 
 ### PlayerActions class
-This is an existing class that handles Player actions.
-PlayerActions class has been updated to include the death event triggers for the PlayerAnimationController class to handle. The following logic was implemented to trigger the death and stop animation, in which a boolean value is set to ensure the death is only triggered once.
+This is an existing class that handles Player actions. PlayerActions class has been updated to include the death event triggers for the PlayerAnimationController class to handle. The following logic was implemented to trigger the death and stop animation, in which a boolean value is set to ensure the death is only triggered once.
 
 ```
 if (entity.getComponent(CombatStatsComponent.class).isDead()) {
@@ -106,6 +105,10 @@ Linked below is the sample testing of the working of the player damage and death
 https://github.com/user-attachments/assets/e98e9ad2-41ed-4d87-96da-e5d25b4b1a6c
 
 ## References
-Below is the citation for the use of the assets.
-Bagong Games: Hana Caraka - base character by Bagong Games, itch.io. (5 March 2024)
+Below is the citation for the use of the assets. <br>
+
+Bagong Games: Hana Caraka - base character by Bagong Games, itch.io. (5 March 2024) <br>
 Available at: https://bagong-games.itch.io/hana-caraka-base-character (Accessed: 20 August 2024).
+
+Free Homeless Pixel Sprite Sheets, itch.io. <br>
+Available at: https://free-game-assets.itch.io/free-homeless-character-sprite-sheets-pixel-art (Accessed: 20 September 2024).
