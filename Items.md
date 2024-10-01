@@ -10,7 +10,7 @@ Call upon the `createCollectibleEntity(String specification)` method of the Coll
 `item:shieldpotion`
 `item:bandage`
 `item:medkit`
-
+`item:reroll`
 
 # Description of the item effects
 ### Medkit and Bandage
@@ -23,17 +23,20 @@ Syringe is an item that when picked up by the player, immediately increases the 
 The shield potion is an item that grants the player temporary immunity against damage. The shield protects the player from taking two hits, after which, the shield is 'broken' and the player loses immunity. 
 
 ### Energy drink
-The Energy drink is an item that when picked up by the player, immediately increases the speed of the player by a set value. The effect of this item lasts the duration of the whole level. Currently, there are three types of energy drink speed boosts: "Low", "Medium" and "High". Currently, the "Low" boost will add 30% of the original speed on top of the current speed. This percentage value can be easily edited. Depending on the energy drink type, the icon will have a different color. Currently, the player has a max boost of x5.0, such that when the current speed is at this level, picking up additional energy drink items will have no effect. 
+The Energy drink is an item that when picked up by the player, immediately increases the speed of the player by a set value. The effect of this item lasts the duration of the whole level. Currently, there are three types of energy drink speed boosts: "Low", "Medium" and "High". Currently, the "Low" boost will add 3% of the original speed on top of the current speed, "Medium" with 5% and "High" with 10%. This percentage value can be easily edited. Depending on the energy drink type, the icon will have a different color. Currently, the player has a max boost of x1.5, such that when the current speed is at this level, picking up additional energy drink items will have no effect. 
+
+### Reroll item
+The Reroll item is a usable item that gets added to the player's inventory upon pickup. It is applied to other items to give the player the chance to obtain or "reroll" a different item. The player presses "R" to use the reroll item, and it can only be used when in collision with another item. 
 
 ### Damage Buff
 The Damage buff is an item that when used will increase your total/ player damage by increments of 5 with a cap of 200 additional damage. This allows the player to increase damage dealt per attack. It extends Buff Item
 
 
 # Overview of UI element
-Below the health stats, there are two progress bars. The upper-most bar shows the speed statistics, and below is the damage buff. The speed statistics show the total amount of extra speed that the player has accumulated so far. Upon picking up an energy drink, this progress bar will update by the percentage that the boost is worth (eg. +30% speed will update from x1.0 to x1.3). 
+Below the health stats, there are two progress bars. The upper-most bar shows the speed statistics, and below is the damage buff. The speed statistics show the total amount of extra speed that the player has accumulated so far. Upon picking up an energy drink, this progress bar will update by the percentage that the boost is worth (eg. +3% speed will update from x0.0 to x0.03). 
 
 # Usable items vs Buff items
-A usable item is an item that can be stored in the player's inventory upon pickup. The player can then later use these items by pressing the use item button (`Q` by default). Usable items include: medkits, bandages and the shield potion. 
+A usable item is an item that can be stored in the player's inventory upon pickup. The player can then later use these items by pressing the use item button (`Q` by default). Usable items include: medkits, bandages, reroll and the shield potion. 
 A buff item is an item that is used immediately upon pickup. As such, the unique effect is applied to the player. A buff item cannot be stored in the player's inventory. Buff items include: energy drink.
 
 
