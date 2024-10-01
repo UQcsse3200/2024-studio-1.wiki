@@ -32,10 +32,12 @@ Both `RangedWeapon` and `MeleeWeapon` implement the `Collectible` interface and 
 - `Collectible create(Collectible.Type type, String specification)`: create weapon with of type `type` using `specification`.
 
 ## UML Diagram
+![Full Diagram for Weapon](https://github.com/user-attachments/assets/dd14cc0b-2673-4131-8e38-afceaff4a7ad)
 
-![weapnComponents](https://github.com/UQcsse3200/2024-studio-1/blob/main/assets/wiki/weapnComponent.drawio.png)
-> WeaponComponent and RangeDetectionComponent attached to player entity.
+This including Weapon Factory which create melee and range weapons based on the name specified in the config file and the pre-set weapon data.
 
+Each Weapon entity include 3 main components: 
+- WeaponAnimationController for controlling animation.
+- PositionTracker for tracking the position of the player (entity) and move along with it.
+- FiringController for controlling different attack type and deal damage.
 
-![weaponObjects](https://github.com/UQcsse3200/2024-studio-1/blob/main/assets/wiki/weaponObject.drawio.png)
-> Weapon objects (collectible items)
