@@ -50,6 +50,8 @@ The tombstone item is a class-specific item for the necromancer that will spawn 
 ### Ring Of Fire
 The Ring of Fire is an item that spawns a protective ring around the player that will deal damage to enemies that get within melee distance. The ring of fire traverses rooms but has a set health bar that can be depleted.
 
+### Bleed Buff
+The Bleed Buff is a Boss Drop item, unlocked after defeating the werewolf boss. It grants additional bleed damage, applied when using specific weapons. Enemies hit by a bleed weapon lose 5% of their health per second for 5 seconds.
 
 # Overview of UI element
 Below the health stats, there are two progress bars. The upper-most bar shows the speed statistics, and below is the damage buff. The speed statistics show the total amount of extra speed that the player has accumulated so far. Upon picking up an energy drink, this progress bar will update by the percentage that the boost is worth (eg. +3% speed will update from x0.0 to x0.03). 
