@@ -11,7 +11,7 @@
   - **`updateWeapon(MeleeWeapon meleeWeapon)`**: Updates the component with the attributes of the specified melee weapon and recalculates the swing interval based on its swing rate.
   
 
-- **`attack()`**: Executes a melee attack in the direction of character walking based on the swing interval. Also , it updates the last swing time and plays an attack sound.
+- **`meleeAttack()`**: Executes a melee attack in the direction of character walking based on the swing interval. Also , it updates the last swing time and plays an attack sound.
   
 
 - **`shoot(Vector2 direction)`**: Fires a ranged weapon in the specified direction, handles ammo and reloading, plays shooting and reloading sounds.
