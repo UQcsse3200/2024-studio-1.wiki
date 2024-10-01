@@ -12,7 +12,12 @@ Call upon the `createCollectibleEntity(String specification)` method of the Coll
 `item:medkit`
 `item:reroll`
 
-# Description of the item effects
+
+# Usable items vs Buff items
+A usable item is an item that can be stored in the player's inventory upon pickup. The player can then later use these items by pressing the use item button (`Q` by default). Usable items include: medkits, bandages, reroll and the shield potion. 
+A buff item is an item that is used immediately upon pickup. As such, the unique effect is applied to the player. A buff item cannot be stored in the player's inventory. Buff items include: energy drink.
+
+# Description of the Usable item effects
 ### Medkit and Bandage
 Medkits and bandages are items that increase the player's health by a Large Boost of 100 and a Small Boost of 20 respectively. A cap is made on the health so that these health boost items can only increase the player's health to a maximum of 100. 
 
@@ -22,22 +27,33 @@ Syringe is an item that when picked up by the player, immediately increases the 
 ### Shield potion
 The shield potion is an item that grants the player temporary immunity against damage. The shield protects the player from taking two hits, after which, the shield is 'broken' and the player loses immunity. 
 
-### Energy drink
-The Energy drink is an item that when picked up by the player, immediately increases the speed of the player by a set value. The effect of this item lasts the duration of the whole level. Currently, there are three types of energy drink speed boosts: "Low", "Medium" and "High". Currently, the "Low" boost will add 3% of the original speed on top of the current speed, "Medium" with 5% and "High" with 10%. This percentage value can be easily edited. Depending on the energy drink type, the icon will have a different color. Currently, the player has a max boost of x1.5, such that when the current speed is at this level, picking up additional energy drink items will have no effect. 
-
 ### Reroll item
 The Reroll item is a usable item that gets added to the player's inventory upon pickup. It is applied to other items to give the player the chance to obtain or "reroll" a different item. The player presses "R" to use the reroll item, and it can only be used when in collision with another item. 
 
+### Big Red Button
+The Big Red Button is a usable item that allows the player to kill all enemies in the current room immediately.
+
+### Teleporter
+The teleporter item is a purple button that when used transports the player directly to the boss room bypassing all previous battles.
+
+# Description of the Usable item effects
+
 ### Damage Buff
-The Damage buff is an item that when used will increase your total/ player damage by increments of 5 with a cap of 200 additional damage. This allows the player to increase damage dealt per attack. It extends Buff Item
+The Damage buff is an item that when used will increase your total/ player damage by increments of 5 with a cap of 200 additional damage. This allows the player to increase damage dealt per attack. It extends Buff Item.
+
+### Energy drink
+The Energy drink is an item that when picked up by the player, immediately increases the speed of the player by a set value. The effect of this item lasts the duration of the whole level. Currently, there are three types of energy drink speed boosts: "Low", "Medium" and "High". Currently, the "Low" boost will add 3% of the original speed on top of the current speed, "Medium" with 5% and "High" with 10%. This percentage value can be easily edited. Depending on the energy drink type, the icon will have a different colour. Currently, the player has a max boost of x1.5, such that when the current speed is at this level, picking up additional energy drink items will have no effect. 
+
+### Tombstone
+The tombstone item is a class-specific item for the necromancer that will spawn a pet to fight alongside the necromancer as they progress through the levels. The Tombstone can spawn; bats, rats, bears, dogs, snakes and minotaurs through the use of a random number generator.
+
+### Ring Of Fire
+The Ring of Fire is an item that spawns a protective ring around the player that will deal damage to enemies that get within melee distance. The ring of fire traverses rooms but has a set health bar that can be depleted.
 
 
 # Overview of UI element
 Below the health stats, there are two progress bars. The upper-most bar shows the speed statistics, and below is the damage buff. The speed statistics show the total amount of extra speed that the player has accumulated so far. Upon picking up an energy drink, this progress bar will update by the percentage that the boost is worth (eg. +3% speed will update from x0.0 to x0.03). 
 
-# Usable items vs Buff items
-A usable item is an item that can be stored in the player's inventory upon pickup. The player can then later use these items by pressing the use item button (`Q` by default). Usable items include: medkits, bandages, reroll and the shield potion. 
-A buff item is an item that is used immediately upon pickup. As such, the unique effect is applied to the player. A buff item cannot be stored in the player's inventory. Buff items include: energy drink.
 
 
 
