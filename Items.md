@@ -11,7 +11,7 @@ Call upon the `createCollectibleEntity(String specification)` method of the Coll
 `item:bandage`
 `item:medkit`
 `item:reroll`
-
+`item:beartrap`
 
 # Usable items vs Buff items
 A usable item is an item that can be stored in the player's inventory upon pickup. The player can then later use these items by pressing the use item button (`Q` by default). Usable items include: medkits, bandages, reroll and the shield potion. 
