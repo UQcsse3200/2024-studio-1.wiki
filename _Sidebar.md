@@ -116,6 +116,7 @@
   <summary>Items</summary>
 
   * [Items overview](https://github.com/UQcsse3200/2024-studio-1/wiki/Items)
+  * [Buyable items](https://github.com/UQcsse3200/2024-studio-1/wiki/Buyable-items)
   * [Items structure](https://github.com/UQcsse3200/2024-studio-1/wiki/Items-structure)
   * [Player interaction with item](https://github.com/UQcsse3200/2024-studio-1/wiki/Player-interaction-with-item)
   * [Testing plan for items](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-plan-for-items)
