@@ -24,6 +24,10 @@ Medkits and bandages are items that increase the player's health by a Large Boos
 ### Syringe
 Syringe is an item that when picked up by the player, immediately increases the health of player by 50 and work as an instant health booster. The item is not capped by any maximum health. It extends the Buff Item.
 
+
+### Bear Trap
+Bear trap is an item which gives defensive strategy and does health damage to the enemy entity upon collision with it. 
+
 ### Shield potion
 The shield potion is an item that grants the player temporary immunity against damage. The shield protects the player from taking two hits, after which, the shield is 'broken' and the player loses immunity. 
 
