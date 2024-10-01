@@ -106,5 +106,14 @@ This includes the WeaponFactory, which creates melee and ranged weapons based on
 
 ## Melee Attack Mechanic:
 ![Sequence Diagram for Melee Attack](https://github.com/user-attachments/assets/c585f4f6-fff4-40c6-b708-8acfeaa2149e)
+### Melee Weapon Attack Sequence:
+- The player activates the melee weapon, triggering the activate(null) method.
+- The FiringController calls attackMelee() for checking valid conditions and getting all entities from GameArea by calling getListOfEntities().
+- Then call applyFilteredDamage() to apply damage to each nearby opponents if they standing in front of the player.
 
 ## Range Attack Mechanic:
+![Sequence Diagram for Range Attack](https://github.com/user-attachments/assets/376dfe62-4fb2-4762-bd70-9d43de71c4d7)
+### Ranged Weapon Shoot Sequence:
+- The player activates the ranged weapon by specifying a direction.
+- The FiringController processes this with the shoot(direction) method.
+- A projectile is created using the ProjectileFactory and span the projectile Entity to the GameArea with flying direction.
