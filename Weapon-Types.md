@@ -19,6 +19,8 @@ Weapons are divided into two main categories:
 - **Reload Time**: 3 seconds
 - **Icon Path**: `images/Weapons/Centered/Shotgun.png`
 
+![AK47](https://github.com/user-attachments/assets/567ea297-671b-4335-9553-7a1757e21c82)
+
 #### 2. PlasmaBlaster
 - **Name**: PlasmaBlaster
 - **Damage**: 10
@@ -28,6 +30,8 @@ Weapons are divided into two main categories:
 - **Max Ammo**: 20
 - **Reload Time**: 3 seconds
 - **Icon Path**: `images/Weapons/Centered/PlasmaBlaster.png`
+
+![PlasmaBlaster](https://github.com/user-attachments/assets/d63ebbff-a292-4060-b479-9f7b49b482dc)
 
 #### 3. SuperSoaker
 - **Name**: SuperSoaker
@@ -39,6 +43,8 @@ Weapons are divided into two main categories:
 - **Reload Time**: 3 seconds
 - **Icon Path**: `images/Weapons/Centered/SuperSoaker.png`
 
+![supersoaker](https://github.com/user-attachments/assets/716287b4-6a87-42fd-9a42-d1689f9cf267)
+
 #### 4. FnScar
 - **Name**: FnScar
 - **Damage**: 10
@@ -48,6 +54,8 @@ Weapons are divided into two main categories:
 - **Max Ammo**: 20
 - **Reload Time**: 3 seconds
 - **Icon Path**: `images/Weapons/Centered/FnScar.png`
+
+![FNScar](https://github.com/user-attachments/assets/622d556b-5fba-455b-a1e1-a1aa4ce17938)
 
 ### Melee Weapons
 
