@@ -20,16 +20,16 @@ The achievements feature allows players to earn certain "badges" when they meet 
 * Obtaining a collectible item for the first time
 * Using an item for the first time
 
-## Relevant Classes 
+# Relevant Classes 
 - **PlayerAchievementComponent.java**: Responsible for handling the main functionality of this feature
 
-## Usage Instructions
-### Adding a new achievement
+# Usage Instructions
+## Adding a new achievement
 - A new achievement can be added using the `addAchievement()` method. 
 - This automatically checks to see if the achievement has already been won, and if not, adds to the "achievements" list
 - This method also handles updates to the external location, as well as the UI display
 
-## Testing
+# Testing
 This feature can be tested manually by observing the display shown when one of the listed achievements is won. To reset the list of achievements won (so that the same achievement can be tested more than once), use the `resetAchievements()` method.
 
 
