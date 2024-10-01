@@ -32,7 +32,6 @@
 * It uses `addHealth()` in `CombatStatsComponent.java` to increase health
 ***
 
-
 ***
 ### ShieldPotion:
 * Provides temporary immunity by negating the next two hits.
@@ -40,7 +39,17 @@
 <img width="542" alt="Screenshot 2024-08-27 at 11 48 03 pm" src="https://github.com/user-attachments/assets/0fef9ecc-bea8-4a74-9309-ef7c14f26749">
 
 ***
+### Big Red Button
+* This item's `effect()` instantly kills all enemies in the current room.
+<img width="928" alt="Screen Shot 2024-10-02 at 1 32 48 am" src="https://github.com/user-attachments/assets/106d8e5d-7cba-41e3-af0d-a8280766c5bf">
 
+***
+### Teleporter
+* This item's `effect()` allows the player to instantly teleport to the boss room bypassing all other rooms
+
+<img width="814" alt="Screen Shot 2024-10-02 at 1 33 11 am" src="https://github.com/user-attachments/assets/687c571a-1309-4520-894e-c76c799f472a">
+
+***
 
 
 ## Methods to Create Item Entities
