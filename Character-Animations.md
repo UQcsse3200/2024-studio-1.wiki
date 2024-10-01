@@ -3,7 +3,7 @@
 ## Objectives
 
 <p> The objective of this task is to display the character and provide visual feedback in the form of animations to create a realistic game environment.
-Upon receiving events that affect the character, the corresponding animation should start. The end goal is to have multiple animations for the main character that play during relevant events, such as walking, running, jumping, attacks and death. For sprint 1, the animation for the character walking in the four directions (Up, Down, Left and Right) has been implemented as well as the idle/stationary animation. For sprint 2, this has been updated to play the damage animation and the death animation. For sprint 3, this has been updated to accommodate new characters and their animations. </p>
+Upon receiving events that affect the character, the corresponding animation should start. The end goal is to have multiple animations for the main character that play during relevant events, such as walking, running, jumping, attacks and death. For sprint 1, the animation for the character walking in the four directions (Up, Down, Left and Right) has been implemented as well as the idle/stationary animation. For sprint 2, this has been updated to play the damage animation and the death animation. For sprint 3, this has been updated to accommodate new characters and their animations, also adding sounds to alert players when they take damage. </p>
 
 ## Implementation Details
 
@@ -15,7 +15,7 @@ This class is an existing input handler for keyboard and touch input. <br>
 Primarily for the player animation, this class has been updated to include the necessary event triggers for the <code>PlayerAnimationController</code> class to handle. The function <code>getDirection(Vector2 vector)</code> was implemented to convert the <code>Vector2</code> direction to a simplified <code>String</code> for easy referral. This is then used in the <code>triggerWalkEvent()</code> function, which has been updated to trigger "walkLeft", "walkUp", "walkRight" and "walkDown" events upon receiving the walkDirection.
 
 ### LoadPlayer class
-This is an existing class that loads the player entity. <br> Regarding the player animation, a <code>AnimationRenderComponent</code> object has been added, which is used to add all the player animations from the relevant player atlas file. This provides the player entity with all the animations, which the <code>PlayerAnimationController</code> class then controls.
+This is an existing class that loads the player entity. <br> Regarding the player animation, a <code>AnimationRenderComponent</code> object has been added, which is used to add all the player animations from the relevant player atlas file. This provides the player entity with all the animations, which the <code>PlayerAnimationController</code> class then controls. In Sprint 3, this class added a method to load the sounds that required for alerting when players attacked.
 
 ### PlayerActions class
 This is an existing class that handles Player actions. PlayerActions class has been updated to include the death event triggers for the PlayerAnimationController class to handle. The following logic was implemented to trigger the death and stop animation, in which a boolean value is set to ensure the death is only triggered once.
