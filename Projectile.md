@@ -51,7 +51,14 @@ Made By: https://ho88it.itch.io/  date: 2020
 
 Sourced From: https://ho88it.itch.io/2-d-projectile-sprites-wild-west-character-pack  date: 2024 
 
+
+this is the size they will approximately come up in the game.  
 ![bolt1_strip](https://github.com/user-attachments/assets/f2438046-1bcd-4e17-8343-77427b41f676)
+
+
+A closer look. 
+![big projectile ](https://github.com/user-attachments/assets/4f9f26ed-f253-4f6e-9211-80af524a752d)
+
 
 ho88it has agreed for the public use of the pixel art. 
 
