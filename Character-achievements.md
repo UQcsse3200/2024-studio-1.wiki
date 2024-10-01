@@ -4,7 +4,7 @@ The achievements feature allows players to earn certain "badges" when they meet 
 
 # Key Features of the PlayerAchievementComponent
 ## Saving achievements
--In the initial initialization method, "achievements" is defined to be an array consisting of a HashMap<String, String>, which maps the name of the achievement to the icon associated with the badge. This HashMap is read in from the "config/achievements.json" which is stored in an external location, or if it does not exist externally, is read in from the local location. Any new achievements won are added to this new "achievements" array, which is then written to the external location to keep it up to date. 
+In the initial initialization method, "achievements" is defined to be an array consisting of a HashMap<String, String>, which maps the name of the achievement to the icon associated with the badge. This HashMap is read in from the "config/achievements.json" which is stored in an external location, or if it does not exist externally, is read in from the local location. Any new achievements won are added to this new "achievements" array, which is then written to the external location to keep it up to date. 
 ## Event Handling
 -Listens for particular events that have occurred throughout the game and calls a method to determine if requirements for an achievement have been met. --Some events that a listener has been added to include: 
 * "updateSpeedPercentage" (triggered whenever a new energy drink has been picked up)
