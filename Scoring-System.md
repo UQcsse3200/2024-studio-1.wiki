@@ -76,6 +76,10 @@ the coins appear on the top of the screen like:
 
 Reference for the coins image: https://pearlyarts.com/product/coin-clipart-a/
 
+
+## Sequence Diagram
+<img width="953" alt="image" src="https://github.com/user-attachments/assets/861441d0-6ee9-412a-8d5c-20dae7488df5">
+
 ## Testing
 Please refer to the following link to view the test plans for Scoring System:
 TBA
