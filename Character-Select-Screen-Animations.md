@@ -19,8 +19,7 @@ To be able to render the animation in the <code>PlayerSelectAnimation</code>, th
 ## Example of this on GUI
 #### The following is all the player animation's on the Select Screen: <br>
 
-<img width="615" alt="idle" src="https://github.com/user-attachments/assets/2b39b1de-6c76-4ff1-bbf8-8ddcaa806c40">
-<br>
+<img src="https://github.com/user-attachments/assets/a3e076f9-a588-46f9-8946-69577e19ac09">
 
 ## UML Diagram
 The UML diagram for the PlayerSelectAnimation class
@@ -72,7 +71,10 @@ public void startAnimation() {
 ```
 
 ## Sample Testing
-Linked below is the sample testing of the working of the player walking in-game. <br>
+Linked below is the sample testing of the working of the player select animations. <br>
+(As of 25 Sep. 2024)
+
+https://github.com/user-attachments/assets/af077269-88f2-4752-b0b3-6cdf4128f7de
 
 ## References
 Below is the citation for the use of the assets. <br>
