@@ -94,8 +94,11 @@
   * [Weapon Types](https://github.com/UQcsse3200/2024-studio-1/wiki/Weapon-Types)
   * [Weapon Structure](https://github.com/UQcsse3200/2024-studio-1/wiki/Weapon-Structure)
   * [Testing Plan for Weapon Factory](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-Planning-for-Weapon-Factory)
-  * [Testing Plan for Weapon Component](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-Plan-for-Weapon-Component)
-  * [Testing Plan for Range Detection Component](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-Plan-for-Range-Detection-Component)
+  * [Testing Plan for Firing Controller Component](https://github.com/UQcsse3200/2024-studio-1/wiki/Test-Plan-for-FiringController)
+  * [Testing Plan for Position Tracker Component](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-Plan-for-Position-Tracker)
+  * [Testing Plan for Weapon Animation Controller component](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-Plan-for-WeaponAnimationController-component)
+  * [Testing Plan for Concrete Melee Weapon class](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-Plan-for-ConcreteMeleeWeapon-component)
+  * [Testing Plan for Concrete Ranged Weapon class](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-Plan-for-ConcreteRangedWeapon)
 </details>
 
 <details>
