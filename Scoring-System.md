@@ -82,7 +82,7 @@ Reference for the coins image: https://pearlyarts.com/product/coin-clipart-a/
 
 ## Testing
 Please refer to the following link to view the test plans for Scoring System:
-TBA
+[Test Plans for Scoring System](https://github.com/UQcsse3200/2024-studio-1/wiki/Test-Plan-for-Scoring-System)
 
 
 ## Conclusion
