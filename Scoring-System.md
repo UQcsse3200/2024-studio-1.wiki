@@ -74,9 +74,12 @@ To access or modify the player's coin count, you can use the following methods p
 the coins appear on the top of the screen like: 
 ![image](https://github.com/user-attachments/assets/cd242465-e556-4674-b524-d7312f2365f6)
 
+Reference for the coins image: https://pearlyarts.com/product/coin-clipart-a/
+
 ## Testing
 Please refer to the following link to view the test plans for Scoring System:
 TBA
+
 
 ## Conclusion
 
