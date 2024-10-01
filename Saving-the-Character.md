@@ -125,6 +125,9 @@ This JSON structure is easy to read and parse, facilitating straightforward load
 # UML Diagram
 <img width="538" alt="image" src="https://github.com/user-attachments/assets/58bbe778-a86e-4bae-ab57-4082b9d61310">
 
+# Sequence Diagram
+<img width="1157" alt="image" src="https://github.com/user-attachments/assets/6215dec3-448f-4263-b57a-276b8725ea7f">
+
 ---
 # Behind the Scenes
 
