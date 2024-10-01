@@ -1,5 +1,3 @@
-Certainly! Here's an improved version of the wiki documentation for the Boss Room and Dialogue System:
-
 # Boss Room and Dialogue System
 
 ## Overview
@@ -121,7 +119,7 @@ MainGameScreen.isPaused = false;
 
 ## Class Diagram
 
-TBD
+![Boss-UML](https://github.com/user-attachments/assets/b408675f-0477-40ed-b3a9-a5782c2240bf)
 
 ## Sequence Diagram
 
