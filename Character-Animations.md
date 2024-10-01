@@ -36,28 +36,30 @@ The PlayerAnimationController class handles these triggers by starting the death
 CombatStatsComponent class has been updated to include the damage event triggers for the PlayerAnimationController class to handle. Upon receiving a hit within the hit function, the "playerHit" trigger is called.
 
 ## Example of this on GUI
-#### The following is the character's animation in the idle state: <br>
 
-<img width="315" alt="idle" src="https://github.com/user-attachments/assets/fdf9733e-06e2-4c3e-afa1-75e5c0ad3ba9">
-<br>
+### **Sprint 1**
+#### Base character idle state and walk animations: <br>
+<img width="215" alt="idle" src="https://github.com/user-attachments/assets/fdf9733e-06e2-4c3e-afa1-75e5c0ad3ba9">
+<img width="216" alt="up" src="https://github.com/user-attachments/assets/a6cc42ae-7398-440a-b3eb-937bf0e03dfb">
+<img width="220" alt="down" src="https://github.com/user-attachments/assets/0d42b687-b707-4a43-8493-b6aa5acd59f5"> <br>
+<img width="215" alt="left" src="https://github.com/user-attachments/assets/30d43797-0791-4ebc-a651-4cf2e8c7dc05">
+<img width="216" alt="right" src="https://github.com/user-attachments/assets/bad920ed-9adf-48ad-823a-19968ff47823">
 
-#### The following is the character walk animations upon receiving the different walkDirection event triggers: <br>
+### **Sprint 2**
 
-<img width="316" alt="up" src="https://github.com/user-attachments/assets/a6cc42ae-7398-440a-b3eb-937bf0e03dfb">
-<img width="320" alt="down" src="https://github.com/user-attachments/assets/0d42b687-b707-4a43-8493-b6aa5acd59f5"> <br>
-<img width="315" alt="left" src="https://github.com/user-attachments/assets/30d43797-0791-4ebc-a651-4cf2e8c7dc05">
-<img width="316" alt="right" src="https://github.com/user-attachments/assets/bad920ed-9adf-48ad-823a-19968ff47823">
+#### Base character damage and death animations: <br>
 
-#### The following is the character damage animations upon receiving the playerHit event trigger: <br>
+<img width="416" alt="damage-1" src="https://github.com/user-attachments/assets/8c029f3e-9786-4d7f-8377-fd841175aac0">
+<img width="416" alt="damage-2" src="https://github.com/user-attachments/assets/ddbaebc2-8494-4c1a-b3bf-afe991d3437f">
+<img width="416" alt="death-1" src="https://github.com/user-attachments/assets/c1d210e0-700b-4d94-a439-644173ec313a">
+<img width="416" alt="death-2" src="https://github.com/user-attachments/assets/727612a4-b211-4460-829b-f8bcfba72b08">
 
-<img width="516" alt="damage-1" src="https://github.com/user-attachments/assets/8c029f3e-9786-4d7f-8377-fd841175aac0">
-<img width="516" alt="damage-2" src="https://github.com/user-attachments/assets/ddbaebc2-8494-4c1a-b3bf-afe991d3437f">
+### **Sprint 3**
 
-#### The following is the character death animations upon receiving the death event trigger: <br>
-
-<img width="516" alt="death-1" src="https://github.com/user-attachments/assets/c1d210e0-700b-4d94-a439-644173ec313a">
-<img width="516" alt="death-2" src="https://github.com/user-attachments/assets/727612a4-b211-4460-829b-f8bcfba72b08">
-
+<img src="https://github.com/user-attachments/assets/0534ad68-ae3a-4562-acfc-e66aeb395029" width="450"/>
+<img src="https://github.com/user-attachments/assets/5a0f7a79-71c0-4d4d-ade9-e545249b2299" width="450"/> <br>
+<img src="https://github.com/user-attachments/assets/cd9fe4e2-8789-47fd-9320-746ba62dd495" width="450"/>
+<img src="https://github.com/user-attachments/assets/b5f351b0-9a71-4db3-b56c-5fa5bf14b9f6" width="450"/>
 
 ## UML Diagram
 The UML diagram for the updated PlayerAnimationController 
@@ -96,6 +98,7 @@ entity.getEvents().addListener("walkLeft", this::walkLeft);
 void walkLeft() { animationController.startAnimation("walk-left"); }
 ```
 ## Sample Testing
+### **Sprint 1 and 2**
 Linked below is the sample testing of the working of the player walking in-game. <br>
 
 https://github.com/user-attachments/assets/e197c4a9-3c67-4000-96b3-c7be301103d2
@@ -103,6 +106,11 @@ https://github.com/user-attachments/assets/e197c4a9-3c67-4000-96b3-c7be301103d2
 Linked below is the sample testing of the working of the player damage and death in-game. <br>
 
 https://github.com/user-attachments/assets/e98e9ad2-41ed-4d87-96da-e5d25b4b1a6c
+
+### **Sprint 3**
+Linked below is the sample testing of the working of the player and new player animations in-game. <br>
+
+https://github.com/user-attachments/assets/3ef1bed3-b954-4473-b2aa-8060625789e7
 
 ## References
 Below is the citation for the use of the assets. <br>
