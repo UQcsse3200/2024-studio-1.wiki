@@ -48,6 +48,7 @@
   * [Pause and Resume Feature](https://github.com/UQcsse3200/2024-studio-1/wiki/Pause-And-Resume-functionality)
   * [[StaticScreen]]
   * [[New screens]]
+  * [[Death screens for last attack animal]]
 </details>
 
 <details>
