@@ -32,7 +32,7 @@ Both `RangedWeapon` and `MeleeWeapon` implement the `Collectible` interface and 
 - `Collectible create(Collectible.Type type, String specification)`: create weapon with of type `type` using `specification`.
 
 ## UML Diagram
-![Full Diagram for Weapon](https://github.com/user-attachments/assets/dd14cc0b-2673-4131-8e38-afceaff4a7ad)
+![Full Diagram for Weapon](https://github.com/user-attachments/assets/df8449bc-367c-4488-8b38-4a930f87f608)
 
 This including Weapon Factory which create melee and range weapons based on the name specified in the config file and the pre-set weapon data.
 
