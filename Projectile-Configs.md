@@ -42,4 +42,24 @@
 ### Usage in `ProjectileFactory`
 The `ProjectileConfigs` class is loaded by the `ProjectileFactory`'s `loadConfigs` method to create customized projectile entities in the game. The factory uses this configuration to set various properties (like speed, scale, animations, etc.) when creating different projectile types such as the **dragon projectile** and **kitsune projectile**. This ensures that all projectiles share a common base configuration, while still allowing for unique behaviors and appearances based on the specific projectile type.
 
+The loaded JSON file should look like this:
+```
+"dragonProjectile": {
+    "health": 0,
+    "baseAttack": 5,
+    "isDirectional": true,
+    "speed": {
+      "x": 10,
+      "y": 10
+    },
+    "Layer": 2,
+    "scaleX": 0.5,
+    "scaleY": 0.5,
+    "animations": [
+      {"name": "fire_attack_left", "frameDuration": 0.1, "playMode": "LOOP"},
+      {"name": "fire_attack_right", "frameDuration": 0.1, "playMode": "LOOP"}
+    ]
+  }
+```
+
 This structure also allows for easy expansion, as additional projectile types or configurations can be added by defining more `BaseProjectileConfig` instances in the future.
