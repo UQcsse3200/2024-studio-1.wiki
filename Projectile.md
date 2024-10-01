@@ -2,6 +2,8 @@
 
 Main Classes: `ProjectileConfig`, `ProjectileFactory`, `ProjectileAttackComponent`, and `ProjectileActions`. 
 
+Updated Classes: `ProjectileFactory`, `ProjectileAnimationController`, and `ProjectileConfigs`
+
 A Projectile is made up of two types of variable: 
 - Re-usable (eg; animation asset, damage, speed, size, ect) - You'd read these variables on the side of the Ammunition box. 
 - Instance specific (eg; position, direction) - These variables are new when the bullet is shot. 
