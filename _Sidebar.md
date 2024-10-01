@@ -112,6 +112,7 @@
   * [Projectile Actions](https://github.com/UQcsse3200/2024-studio-1/wiki/ProjectileActions)
   * [Projectile Animations](https://github.com/UQcsse3200/2024-studio-1/wiki/Projectile-Animations)
   * [Projectile Attack](https://github.com/UQcsse3200/2024-studio-1/wiki/Projectile-Attack)
+  * [Projectile Configs](https://github.com/UQcsse3200/2024-studio-1/wiki/Projectile-Configs)
   * [Projectile Testing](https://github.com/UQcsse3200/2024-studio-1/wiki/Projectile-Test)
 </details>
 
