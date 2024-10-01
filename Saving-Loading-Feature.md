@@ -30,7 +30,7 @@ public void saveGame() {
 
   }
 ```
-# The Load button in the MainMenuDisplay component provides the player with the option to load a previously saved game state. This button is displayed as a checkbox labeled "Load from save file" and allows the player to decide whether they want to continue from where they left off (using a saved game state) or start a new game session.
+The Load button in the MainMenuDisplay component provides the player with the option to load a previously saved game state. This button is displayed as a checkbox labeled "Load from save file" and allows the player to decide whether they want to continue from where they left off (using a saved game state) or start a new game session.
 
 - Load Button Functionality
 Load Button (CheckBox shouldLoadBtn)
