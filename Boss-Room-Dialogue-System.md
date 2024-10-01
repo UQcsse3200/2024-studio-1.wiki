@@ -123,7 +123,8 @@ MainGameScreen.isPaused = false;
 
 ## Sequence Diagram
 
-TBD
+![image](https://github.com/user-attachments/assets/74c4ef53-83ca-4896-ae3a-286133c6ef1f)
+
 
 ## Future Improvements
 
