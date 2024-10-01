@@ -15,3 +15,8 @@
 ### DamageBuff:
 * Applies the effect to the player that increases total damage
 ![DamageBuff](https://github.com/user-attachments/assets/f23e4c7b-ed69-431d-8d08-10aa8a81ef53)
+
+### Tombstone
+* `effect()`: This method is called when the tombstone item is initialised. This method selects a random number then accesses the `randomPetGenerator()` to declare the pet. This specification creates the entity of the pet in the `PetFactory.java` which is then spawned by the `effect()` method. This can be seen below:
+<img width="745" alt="Screen Shot 2024-10-02 at 1 34 11 am" src="https://github.com/user-attachments/assets/cbd73cb0-b2b3-4514-af7b-c732ce6ffeb8">
+
