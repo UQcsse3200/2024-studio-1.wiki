@@ -1,4 +1,4 @@
-# Test Plan for `PositionTrackerTest` Class
+# Test Plan for `PositionTracker` component
 
 ## Objective
 The purpose of this test plan is to validate the functionality of the `PositionTracker` class. This class is responsible for tracking the position of a player entity and updating the position of any connected weapon entity. The tests ensure that the `PositionTracker` correctly handles the creation of the tracker, connects and disconnects the player, and updates entity positions accordingly.
