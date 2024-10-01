@@ -71,7 +71,22 @@ The purpose of this plan is to test the basic functionality of all four items, t
 * **Test methods**: `testApplyIncreasesHealth()` and `testApplyIncreasesHealthFromZero()`in BandageTest
 * **Expected outcome**: The `setHealth` method from the combatStatsComponent should be called with the expected Health for both the functions `testApplyIncreasesHealth()` and `testApplyIncreasesHealthFromZero()`.
 
+### Bear Trap
+
+### 1. Bear Trap effects
+* **Purpose:** To verify that the `apply()` method of the Bear Trap correctly spawns a Bear Trap entity at the player's current position.
+* **Test methods**: `testApplySpawnsBearTrap()` (commented out in the provided test code but will test this in sprint 4).
+* **Expected outcome**: The `spawnEntityAt` method from `GameAreaService` should be called with the Bear Trap entity and the player's current position as the spawn location.
+
+
+### Heart
+
+### 1. Heart item effects
+* **Purpose:** To verify that the `effect()` method of the Heart item increases the player's maximum health by the expected amount.
+* **Test methods**:`testHeartIncreasesMaxHealth()`
+* **Expected outcome**: The `setMaxHealth()` method from `CombatStatsComponent` should be called with the new maximum health value, which is the sum of the player's current maximum health and the health increase. The value should not exceed the defined maximum limit (150).
 ***
+
 ### MedKit
 
 ### 1. Medkit effects
