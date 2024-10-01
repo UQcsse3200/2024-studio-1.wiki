@@ -2,7 +2,7 @@
 
 The achievements feature allows players to earn certain "badges" when they meet certain requirements. Whether achievements have been won or not, is detected in the `PlayerAchievementComponent`. If an achievement has been met, a small display will alert the player of the achievement won. This feature also keeps track of the achievements won by the player, and thus, the player cannot win the same achievement twice throughout the game, or even if they exit the game and return back in. 
 
-### Key Features of the PlayerAchievementComponent
+# Key Features of the PlayerAchievementComponent
 ## Saving achievements
 -In the initial initialization method, "achievements" is defined to be an array consisting of a HashMap<String, String>, which maps the name of the achievement to the icon associated with the badge. This HashMap is read in from the "config/achievements.json" which is stored in an external location, or if it does not exist externally, is read in from the local location. Any new achievements won are added to this new "achievements" array, which is then written to the external location to keep it up to date. 
 ## Event Handling
