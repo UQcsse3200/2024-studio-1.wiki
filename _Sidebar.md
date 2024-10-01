@@ -57,6 +57,7 @@
   * [Character's Inventory System](https://github.com/UQcsse3200/2024-studio-1/wiki/Inventory-System)
   * [Character's HealthBar](https://github.com/UQcsse3200/2024-studio-1/wiki/Character's-Health-Bar)
   * [Character's Interaction with Items](https://github.com/UQcsse3200/2024-studio-1/wiki/Item's-interaction-System-with-Key-bindings)
+  * [Character achievements](https://github.com/UQcsse3200/2024-studio-1/wiki/Character-achievements)
   * [Saving Character](https://github.com/UQcsse3200/2024-studio-1/wiki/Saving-the-Character)
   * [Player-(and-other-NPC)-invincibility-frames](https://github.com/UQcsse3200/2024-studio-1/wiki/Player-(and-other-NPC)-invincibility-frames)
   * [Scoring System](https://github.com/UQcsse3200/2024-studio-1/wiki/Scoring-System)
