@@ -23,9 +23,16 @@ To be able to render the animation in the <code>PlayerSelectAnimation</code>, th
 <br>
 
 ## UML Diagram
-The UML diagram for the updated PlayerSelectAnimation 
+The UML diagram for the PlayerSelectAnimation class
 
-<img width="416" alt="PlayerAnimationController" src="https://github.com/user-attachments/assets/628c0b8e-19d6-49e1-aa12-b86c71e104c5">
+<img width="416" alt="PlayerAnimationController" src="https://github.com/user-attachments/assets/44b2848b-a3a4-42b8-856b-0c80169ce81a">
+
+## Sequence Diagrams
+The sequence diagram for the startAnimation function:<br>
+<img width="416" alt="PlayerAnimationController" src="https://github.com/user-attachments/assets/b631f310-7419-4f64-8293-5cab89ff75ae">
+
+The sequence diagram for the draw function:<br>
+<img width="416" alt="PlayerAnimationController" src="https://github.com/user-attachments/assets/7ba775c2-9436-449a-8619-02072b9d6e57">
 
 ## Usage
 The player animation should be contained within a png file, and the associated atlas file needs to be generated.
