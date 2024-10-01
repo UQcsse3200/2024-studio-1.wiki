@@ -61,6 +61,7 @@
   * [Character achievements](https://github.com/UQcsse3200/2024-studio-1/wiki/Character-achievements)
   * [Saving Character](https://github.com/UQcsse3200/2024-studio-1/wiki/Saving-the-Character)
   * [Player-(and-other-NPC)-invincibility-frames](https://github.com/UQcsse3200/2024-studio-1/wiki/Player-(and-other-NPC)-invincibility-frames)
+  * [Player Factory](https://github.com/UQcsse3200/2024-studio-1/wiki/Refactor-the-PlayerFactory)
   * [Scoring System](https://github.com/UQcsse3200/2024-studio-1/wiki/Scoring-System)
   * [Test Plan for Inventory System](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-Plan-for-Inventory-system)
   * [Test Plan for Player's Interaction with Items](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-Plan-for-Item-Usage-Functionality)
