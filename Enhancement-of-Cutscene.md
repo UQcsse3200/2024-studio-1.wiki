@@ -1,2 +1,8 @@
 # Overview
 Enhancing the cutscene of the game by incorporating the storyline into the introduction using dramatic pictures. This approach helps set the tone and atmosphere right from the start, engaging players more effectively by visually immersing them in the narrative. The images were carefully chosen to convey key elements of the story, adding a sense of excitement and anticipation as players begin their journey. This method not only adds depth to the storytelling but also makes the overall gaming experience more captivating and dynamic.
+
+## Additional Feature
+
+Cutscenes Introduction: When players start the game, they are presented with four consecutive cutscenes that provide an introduction to the game’s storyline. These cutscenes use dramatic pictures to set the stage for the adventure ahead, giving players a sense of the narrative and the world they are about to explore.
+
+Skip Option: If players prefer to jump ahead, there’s a "Skip" button available that allows them to bypass the introduction and go straight to the final cutscene. From this point, they can select "Start Game" to begin playing immediately. This ensures that both players who enjoy an in-depth introduction and those who want to get right into the action have a tailored experience.
