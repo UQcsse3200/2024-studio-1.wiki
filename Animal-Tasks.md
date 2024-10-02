@@ -4,13 +4,9 @@ The Task system is a collection of AI behaviour components designed to create re
 
 To configure these tasks for each animal, see [NPC Configuration]().
 
----
-
 ## Overview
 
 Tasks are units of behaviour that NPCs can execute. Each task defines what the NPC does when the task is active and specifies a priority to determine when it should be executed. All tasks default to a priority of -1 when not active, however `WanderTask` and `StraightWanderTask` always have a constant priority of 1, making them the fallback tasks. The other tasks return their `INACTIVE_PRIORITY` when inactive and that conditions to be activated are met.
-
----
 
 ### WanderTask
 
@@ -195,8 +191,6 @@ public class MovementTask extends DefaultTask {
 }
 ```
 
----
-
 ## Implementation
 
 The tasks are implemented in the `NPCFactory` class, which creates the `AITaskComponent` based on the configuration:
@@ -221,8 +215,6 @@ private AITaskComponent createAIComponent(Entity target, NPCConfigs.NPCConfig.Ta
   return aiComponent;
 }
 ```
-
----
 
 ## Extensibility
 
