@@ -18,12 +18,12 @@ Setup: Clear prior room
 Execution: Walk into shop room   
 Expected Outcomes: Display is presented at the top of the screen for 3 seconds and is cleared after   
 
-Objective: Purchases items enter inventory if item or buffs have instant effect
+Objective: Purchases items enter inventory if item or buffs have instant effect <br>
 Setup: Clear a room with the required amount of money to purchase a buff and item (>= $20)
 Execution: Enter shop room and purchase a buff and item
 Expected Outcomes: buff is applied instantly and item is applied into player inventory and money is cleared of the item cost
 
-![ShopRoom](https://github.com/user-attachments/assets/0a99361c-d8f2-458a-930e-edbafa9921b0)
+![ShopRoom](https://github.com/user-attachments/assets/0a99361c-d8f2-458a-930e-edbafa9921b0)<br>
 
 # Objectives - Gambling Room
 - Objective: Verify Room loads with an item 
@@ -31,5 +31,5 @@ Expected Outcomes: buff is applied instantly and item is applied into player inv
 - Execution: Walk into shop room 
 - Expected Outcomes: Room spawns the item in the middle of the room 
 
-![GambleRoom](https://github.com/user-attachments/assets/c9b78bba-4b87-4f1d-94bc-0033f3ade45a)
+![GambleRoom](https://github.com/user-attachments/assets/c9b78bba-4b87-4f1d-94bc-0033f3ade45a)<br>
 
