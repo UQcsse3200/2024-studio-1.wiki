@@ -10,6 +10,8 @@ Animal attacks are managed through AttackComponent classes, which handle the log
 - **AttackComponent (Abstract Class)**: Implements `AttackBehaviour` and extends `Component`. It provides the base functionality for attacks, including cooldown management and effect application.
 - **MeleeAttackComponent**: Extends `AttackComponent` and handles close-range attacks. This component triggers when the animal is within a specified attack range of the target (usually the player).
 - **RangeAttackComponent**: Extends `AttackComponent`, handling ranged attacks. This component also triggers when the target is within a specified range. It takes an extra parameter for the type of ranged attack - single shot or spread shot.
+- **AOEAttackComponent**: Extends `AttackComponent`, managing Area of Effect attacks. This component introduces a preparation phase before the actual attack, allowing for visual cues or strategic positioning. It defines an AOE radius and can affect multiple targets within that area. The component supports both instant AOE attacks and delayed attacks with a preparation time.
+
 
 ## Effects
 Attack effects are additional actions triggered by attacks, such as knockback, poison, or stun. These effects can be applied to the target to enhance the complexity and strategy of combat. The architecture includes:
