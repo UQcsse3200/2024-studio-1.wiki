@@ -16,6 +16,10 @@ The ProjectileConfig is used to store variables that a group of projectiles migh
 The projectile constructor is part of the ProjectileFactory. ProjectileFactory is used to load assets and collate components that are needed for a projectile. Unique to this factory, are projectile specific components such as `ProjectileAttackComponent`, and `ProjectileActions`. Furthermore, the physics collider of a projectile entity is set to sensor, If you'd like projectiles to block or collide physically this sensor will need to be unset and managed. Assets are loaded according to LoadedFactory documentation. 
 
 
+
+
+
+
 # How to make a projectile
 
 Here is an example of creating and spawning a projectile from Components/Weapon/FiringController
@@ -39,6 +43,11 @@ This is also describes the polar transforms for calculating the shotgun bullet a
 ### Position and Spawning
 The SpawnEntityAt method will then unsurprisingly spawn the projectile on the map. However, the gridPoint is not used the projectile will move to the specified this.getEntity().getPosition() on the first update in projectileAttackComponent. 
 
+
+
+
+
+
 # Factory 
 
 
@@ -49,6 +58,10 @@ Multiple projectiles can be created using this factory.
  New projectile configurations can be made as public create<InsertCoolName>projectile() methods in this factory such as the shotgun projectile. 
 
 <img width="892" alt="Screenshot 2024-10-02 at 10 22 59 am" src="https://github.com/user-attachments/assets/f50ac8da-8ec9-4dc6-a154-28bceed83259">
+
+
+
+
 
 
 # Should I use projectile components on non-projectiles
@@ -69,35 +82,26 @@ This uncoupling is important architecture. If you are extending projectiles, try
 
 
 
+
+
+
 # ProjectileActions. 
 This component is dependant on a phsyicsMovmentComponent, and an animationRenderComponent. This component takes its entity to the position of its parent on the first update, then moves it in a straight line on a given layer at speed, it will also trigger an animation for its voyage. This action occurs on shoot() method.
+
+
+
+
+
 
 # ProjectileAttackComponent. 
 This component depends on projectileActions, ColliderComponent, CombatStatsComponent and renderAnimaitonComponent. This component will force any qualifying entity into a projectile lifecycle. Entities with this component are expected to behave like a bullet. They are shot on creation, and a collision is waited on, when collided they attempt an attack, and are then disposed. 
 
 
-### Extension:
-The updated `ProjectileFactory` class is responsible for creating and configuring different types of projectile entities within a game. It uses configuration data to set up entities with the appropriate components, animations, and behaviors, such as movement direction, attack stats, and collision properties. This factory supports multiple types of projectiles like "Dragon Projectile" and "Kitsune Projectiles," each with predefined properties and animations. The class also provides methods to load configurations from external JSON files and applies them to entities dynamically during runtime.
-
-#### Key Components:
-- Configuration Loading: The class reads projectile configurations from a JSON file (`projectiles.json`) and applies the loaded settings when creating projectile entities.
-- Entity Creation: Multiple methods exist to create different projectile entities, each with specific attributes and animations based on the configuration files.
-- Animation System: The `createAnimator` method builds an `AnimationRenderComponent` for a projectile using a texture atlas and its associated animation frames.
-Physics and Combat Components: Each projectile entity is configured with physics components, combat stats, and movement logic based on the projectile's configuration.
-
-### **How to Use**
-
-1. **Spawning**
-   - **Description**: Projectiles are spawned separately from initiating the entity, the gridpoint they are spawned at is not used to set the projectiles position. the parentPosition Vector2 var in the constructor is used.
-
-2. **Movement**
-   - **Description**: Once spawned, projectiles are managed by the `ProjectileActions` component. It controls the projectile's movement in a specified direction at a predetermined speed, on a given layer.
-
-3. **Collision Detection**
-   - **Description**: Projectiles utilize the collision detection mechanisms provided by the `HitboxComponent`. When a projectile collides with an enemy, terrain, or other objects, the `ProjectileAttackComponent` oncollision() is activated. 
 
 
-### **Assets**
+
+
+# **Assets**
 Projectile default animation.  
 
 Images/Projectile/GreenShoot.png 
