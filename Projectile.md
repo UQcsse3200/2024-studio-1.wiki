@@ -1,21 +1,45 @@
 ## **Projectile Overview**
 
-Main Classes: `ProjectileConfig`, `ProjectileFactory`, `ProjectileAttackComponent`, and `ProjectileActions`. 
+# Main Classes:
+ `ProjectileConfig`, `ProjectileFactory`, `ProjectileAttackComponent`, and `ProjectileActions`. 
 
-Updated Classes: `ProjectileFactory`, `ProjectileAnimationController`, and `ProjectileConfigs`
+# Updated Classes:
+ `ProjectileFactory`, `ProjectileAnimationController`, and `ProjectileConfigs`
 
+# Speed-run Summary
 A Projectile is made up of two types of variable: 
-- Re-usable (eg; animation asset, damage, speed, size, ect) - You'd read these variables on the side of the Ammunition box. 
-- Instance specific (eg; position, direction) - These variables are new when the bullet is shot. 
+- Config -> Re-usable (eg; animation asset, damage, speed, size, ect) - You'd read these variables on the side of the Ammunition box. 
+- Constructor Args -> Instance specific (eg; position, direction) - These variables are new when the bullet is shot. 
  
 
 The ProjectileConfig is used to store variables that a group of projectiles might share in common, they are re-usable. A ProjectileConfig object is then passed to the constructor createProjectile() along side Instance specific variables. 
 
-<img width="371" alt="Screenshot 2024-09-26 at 4 07 05 pm" src="https://github.com/user-attachments/assets/7c744c85-0ad1-45a9-a2c6-02339e909d95">
-
-
-
 The projectile constructor is part of the ProjectileFactory. ProjectileFactory is used to load assets and collate components that are needed for a projectile. Unique to this factory, are projectile specific components such as `ProjectileAttackComponent`, and `ProjectileActions`. Furthermore, the physics collider of a projectile entity is set to sensor, If you'd like projectiles to block or collide physically this sensor will need to be unset and managed. Assets are loaded according to LoadedFactory documentation. 
+
+
+# How to make a projectile
+
+Here is an example of creating and spawning a projectile from Components/Weapon/FiringController
+
+## Sample Implementation
+<img width="745" alt="Screenshot 2024-10-02 at 10 52 29 am" src="https://github.com/user-attachments/assets/b21bf0ae-5837-4557-a8c1-376832a77e44">
+
+## Having a Closer Look. 
+
+You can see that the gun has a projectile config defined in the class. this.projectileConfig, If the gun needs to make quick changes to the projectiles stats, like the damage going up or down, or the speed changes. 
+
+The direction var is which way the projectile is shot. This is given as a rectangular vector. The magnitude is also used as the projectiles speed. Effectively the speed var in the config will multiply the direction vectors Magnitude. So if you want the speed var in the config to reign supreme (which is mostly what you want), you should try to make sure the magnitude of this direction vector one. Note this is default behaviour for player direction variable and VectorUtils.LEFT/VectorUtils.UP and similar. 
+
+If the word vector is scary: [LibreTexts-Vectors](https://math.libretexts.org/Bookshelves/Algebra/Algebra_and_Trigonometry_1e_(OpenStax)/10%3A_Further_Applications_of_Trigonometry/10.03%3A_Polar_Coordinates#:~:text=To%20convert%20from%20rectangular%20coordinates,%E2%88%9Ax2%2By2.)
+
+This is also describes the polar transforms for calculating the shotgun bullet angles. 
+ 
+
+The SpawnEntityAt method will then unsurprisingly spawn the projectile on the map. However, the gridPoint is not used the projectile will move to the specified this.getEntity().getPosition() on the first update in projectileAttackComponent. 
+
+# Factory 
+
+<img width="371" alt="Screenshot 2024-09-26 at 4 07 05 pm" src="https://github.com/user-attachments/assets/7c744c85-0ad1-45a9-a2c6-02339e909d95">
 
 Multiple projectiles can be created using this factory.
 
@@ -26,7 +50,7 @@ Multiple projectiles can be created using this factory.
 <img width="892" alt="Screenshot 2024-10-02 at 10 22 59 am" src="https://github.com/user-attachments/assets/f50ac8da-8ec9-4dc6-a154-28bceed83259">
 
 
-## Should I use projectile components on non-projectiles
+# Should I use projectile components on non-projectiles
 
 Yes! and you could continue design and build as such. 
 
