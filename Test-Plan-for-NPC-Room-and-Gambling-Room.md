@@ -27,8 +27,8 @@ The video for this is available on youtube with this link
 https://www.youtube.com/watch?v=5aScZeHCJXk 
 
 # Objectives - Gambling Room
-Objective: Verify Room loads with an item
-Setup:
+Objective: Verify Room loads with an item <br\>
+Setup: Clear obstacle to NPC room location  
 Execution: Walk into shop room 
 Expected Outcomes: Room spawns the item in the middle of the room 
 
