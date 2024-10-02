@@ -1,0 +1,2 @@
+# Description
+Enhancing the game settings by adding a notification box that appears whenever any setting is changed, asking, "Are you sure you want to apply the changes?" This confirmation step ensures that players don’t accidentally make unwanted adjustments. Additionally, once any changes are applied, the settings screen automatically exits, streamlining the process and allowing players to return to their gameplay more quickly. These enhancements make the settings experience more intuitive and user-friendly.
