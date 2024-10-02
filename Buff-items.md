@@ -10,8 +10,7 @@ Compared to UsableItems, a buff item is not added to the inventory and thus, can
 - **BuffItem.java**: An abstract class for all BuffItems
 - **ItemPickupComponent.java**: Calls the `pickup()` method of the buff item
 
-# Class usage and details
-# Energy drink
+# Energy drink class usage and details
 ### Energy drink creation
 * When creating an energydrink, you must also specify what kind of speed power you would like it to have. This is either High, Medium or Low...
 ```java
@@ -32,7 +31,7 @@ Entity collectible = collectibleFactory.createCollectibleEntity("buff:energydrin
 ### Testing
 This item is tested in `EnergyDrinkTest.java`
 
-# Damge buff item 
+# Damge buff item class usage and details
 ### Damage buff item creation
 * The damage buff item is created using...
 
@@ -47,7 +46,7 @@ This item is tested in `EnergyDrinkTest.java`
 ### Testing
 This item is currently only tested manually. 
 
-# Tombstone item
+# Tombstone item class usage and details
 ### Damage buff item creation
 * The damage buff item is created using...
 
@@ -62,7 +61,7 @@ This item is currently only tested manually.
 ### Testing
 This item is currently only tested manually. 
 
-# Ring of fire item 
+# Ring of fire item class usage and details
 ### Damage buff item creation
 * The damage buff item is created using...
 
