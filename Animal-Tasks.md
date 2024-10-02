@@ -127,6 +127,19 @@ public static class RunAwayTaskConfig {
 }
 ```
 
+### FollowTask
+
+Makes an entity follow a target by moving to random positions within a specified range around the target, with pauses between movements.
+
+#### Configuration:
+```java
+public static class FollowTaskConfig {
+  public float followRadius;
+  public float waitTime;
+  public float followSpeed;
+}
+```
+
 ## Implementation
 
 The tasks are implemented in the `NPCFactory` class, which creates the `AITaskComponent` based on the configuration:
