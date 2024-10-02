@@ -20,5 +20,6 @@ Skip Option: If players prefer to jump ahead, there’s a "Skip" button availabl
 ### References
 In the introduction of the cutscene, I incorporated AI-generated images to enhance the visual storytelling of the game. These images were further refined and edited using Canva, which allowed me to adjust elements such as color, lighting, and composition to create a more dramatic and immersive experience. This combination of AI imagery by bing copilot and Canva editing helped in delivering a compelling and visually appealing narrative to set the stage for the game’s storyline.
 https://www.canva.com/
+
 https://www.bing.com/chat
 
