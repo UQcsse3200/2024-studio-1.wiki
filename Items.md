@@ -11,10 +11,10 @@ Call upon the `createCollectibleEntity(String specification)` method of the Coll
 `item:bandage`
 `item:medkit`
 `item:reroll`
-`item:beartrap`
+`item:beartrap`etc
 
 # Usable items vs Buff items
-A usable item is an item that can be stored in the player's inventory upon pickup. The player can then later use these items by pressing the use item keys 1-7 and 'R' for the reroll item. Usable items include: medkits, bandages, reroll and the shield potion. 
+A usable item is an item that can be stored in the player's inventory upon pickup. The player can then later use these items by pressing the use item keys 1-9 with an exception of pressing 'R'. Usable items include: medkits, bandages, reroll and the shield potion. 
 A buff item is an item that is used immediately upon pickup. As such, the unique effect is applied to the player. A buff item cannot be stored in the player's inventory. Buff items include: energy drink.
 
 # Description of the Usable item effects
