@@ -26,7 +26,7 @@ Syringe is an item that when picked up by the player, immediately increases the 
 
 
 ### Bear Trap
-Bear trap is an item which gives defensive strategy and does health damage to the enemy entity upon collision with it. 
+Bear trap is an item which gives defensive strategy and does health damage to the enemy entity upon collision with it. The bear trap uses trap component which is reponsible to spwan bear trap at entity's current position and handles the damage done to enemy upon collision
 
 ### Shield potion
 The shield potion is an item that grants the player temporary immunity against damage. The shield protects the player from taking two hits, after which, the shield is 'broken' and the player loses immunity. 
@@ -40,7 +40,7 @@ The Big Red Button is a usable item that allows the player to kill all enemies i
 ### Teleporter
 The teleporter item is a purple button that when used transports the player directly to the boss room bypassing all previous battles.
 
-# Description of the Usable item effects
+# Description of the Buff item effects
 
 ### Damage Buff
 The Damage buff is an item that when used will increase your total/ player damage by increments of 5 with a cap of 200 additional damage. This allows the player to increase damage dealt per attack. It extends Buff Item.
