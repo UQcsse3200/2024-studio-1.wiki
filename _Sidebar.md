@@ -130,7 +130,6 @@
   * [Testing plan for items](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-plan-for-items)
   * [Testing plan for buyable items](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-plan-for-buyable-items)
   * [Buff items](https://github.com/UQcsse3200/2024-studio-1/wiki/Buff-items)
-  * [Usable items](https://github.com/UQcsse3200/2024-studio-1/wiki/Usable-items)
   * [Usable items key methods](https://github.com/UQcsse3200/2024-studio-1/wiki/Usable-Items-key-methods)
   * [Damage buff and speed stats UI](https://github.com/UQcsse3200/2024-studio-1/wiki/Damage-buff-and-speed-stats-UI)
 
