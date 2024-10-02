@@ -196,7 +196,6 @@
 [Concurrency & Threading](Concurrency-&-Threading)
 
 [Settings](Settings)
-[Enhancement of Settings](Enhancement of Settings)
 
 ## Troubleshooting
 
