@@ -25,7 +25,7 @@ Entity collectible = collectibleFactory.createCollectibleEntity("item:reroll")
 - **Reroll.java**: The class for a reroll item
 - **ItemPickupComponent.java**: Contains a method `handleReroll()` that handles the reroll item effect. It spawns another item in place of the other item in collision. The random newly spawned item is handled in the `randomItemGenerator()` method of this class. 
 
-###Important features
+### Important features
 - **Key presses**: Unlike most UsableItems, the reroll item is "used" by pressing "R" when in collision with another item
 
 ### Testing
