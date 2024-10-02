@@ -39,7 +39,6 @@ The SpawnEntityAt method will then unsurprisingly spawn the projectile on the ma
 
 # Factory 
 
-<img width="371" alt="Screenshot 2024-09-26 at 4 07 05 pm" src="https://github.com/user-attachments/assets/7c744c85-0ad1-45a9-a2c6-02339e909d95">
 
 Multiple projectiles can be created using this factory.
 
