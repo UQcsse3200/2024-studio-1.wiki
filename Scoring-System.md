@@ -76,6 +76,9 @@ the coins appear on the top of the screen like:
 
 Reference for the coins image: https://pearlyarts.com/product/coin-clipart-a/
 
+## UML Diagram
+![image](https://github.com/user-attachments/assets/b6a84d18-1cac-47ea-950f-7f48040afaf9)
+
 
 ## Sequence Diagram
 <img width="953" alt="image" src="https://github.com/user-attachments/assets/861441d0-6ee9-412a-8d5c-20dae7488df5">
