@@ -28,13 +28,14 @@
 
   * [Overview](Animal-Overview)
   * [Animal Types](Animal-Attributes-and-Behaviors)
-  * [Health and Death Handling](Animal-Statistics-and-NPC-Behavior)
+  * [Animation System](Animal-Animations)
+  * [Attack System](Animal-Attack-System)
   * [AI Task System](AI-Task-System)
   * [Tasks](Animal-Tasks)
   * [Pets](Pets)
   * [Boss Room and Dialogue System](Boss-Room-Dialogue-System)
-  * [Attack System](Animal-Attack-System)
-  * [Animation System](Animal-Animations)
+  * [Health and Death Handling](Animal-Statistics-and-NPC-Behavior)
+  * [NPC Configuration](NPC-Configuration)
   * [Test Plan](Animal-Testing)
 </details>
 
