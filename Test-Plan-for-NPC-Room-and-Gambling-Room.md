@@ -23,8 +23,7 @@ Setup: Clear a room with the required amount of money to purchase a buff and ite
 Execution: Enter shop room and purchase a buff and item
 Expected Outcomes: buff is applied instantly and item is applied into player inventory and money is cleared of the item cost
 
-The video for this is available on youtube with this link
-https://www.youtube.com/watch?v=5aScZeHCJXk 
+![ShopRoom](https://github.com/user-attachments/assets/0a99361c-d8f2-458a-930e-edbafa9921b0)
 
 # Objectives - Gambling Room
 - Objective: Verify Room loads with an item 
