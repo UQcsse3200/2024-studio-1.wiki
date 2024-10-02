@@ -5,9 +5,6 @@
 # Main Classes:
  `ProjectileConfig`, `ProjectileFactory`, `ProjectileAttackComponent`, and `ProjectileActions`. 
 
-# Updated Classes:
- `ProjectileFactory`, `ProjectileAnimationController`, and `ProjectileConfigs`
-
 # Speed-run Summary
 A Projectile is made up of two types of variable: 
 - Config -> Re-usable (eg; animation asset, damage, speed, size, ect) - You'd read these variables on the side of the Ammunition box. 
