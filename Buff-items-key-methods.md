@@ -1,3 +1,17 @@
+# Overview
+
+# Key features of buff items
+
+# Types of buff items
+## EnergyDrink
+## DamageBuff
+## Tombstone
+## Ring of fire
+
+
+
+
+
 # Key methods
 
 ## Describing Item Effects on the Player
