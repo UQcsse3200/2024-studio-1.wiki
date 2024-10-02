@@ -36,8 +36,8 @@ The Load button in the MainMenuDisplay component provides the player with the op
 Load Button (CheckBox shouldLoadBtn)
 The load button is implemented as a checkbox in the main menu, allowing players to toggle whether they wish to load a previous save file or start a new game. This checkbox is only displayed if a valid save file is detected on the player's local system.
 
-loadFilesExist() Method
+- loadFilesExist() Method
 This method checks whether the necessary save files for the game exist in the expected file paths. It iterates over the SAVE_PATHS and checks if the local files corresponding to the player's saved state are present.
 
-Loading a Game
+- Loading a Game
 When the player selects a difficulty option in the main menu, the game checks if the "Load from save file" checkbox is selected. If it is checked, the game loads the player's previously saved progress.
