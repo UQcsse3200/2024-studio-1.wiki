@@ -1,15 +1,4 @@
-## ProjectileConfigTest
 
-`ProjectileConfigTest` is a unit test class designed to validate the behavior and properties of the `ProjectileConfig` class. It ensures that the projectile configuration provides the correct speed and scaling values as expected.
-
-### Key Methods:
-- **@Test void getSpeed()**
-    - **Description**: Validates that the speed of the projectile configuration is correctly initialized. It asserts that the expected speed is equal to `(6f, 6f)`.
-  
-- **@Test void getScale()**
-    - **Description**: Checks that the scaling values of the projectile configuration are correctly set. It asserts that the scaleX is `0.6f` and scaleY is `0.3f`.
-
----
 
 ## ProjectileAttackComponentTest
 
