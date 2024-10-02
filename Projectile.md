@@ -1,5 +1,7 @@
 ## **Projectile Overview**
 
+![Projectile - sequence diagram](https://github.com/user-attachments/assets/1babd935-7e38-4373-aa05-45c689e3a6ba)
+
 # Main Classes:
  `ProjectileConfig`, `ProjectileFactory`, `ProjectileAttackComponent`, and `ProjectileActions`. 
 
@@ -54,15 +56,17 @@ Multiple projectiles can be created using this factory.
 
 # Should I use projectile components on non-projectiles
 
-Yes! and you could continue design and build as such. 
+Yes! 
 
 Projectile specific components are designed to be uncoupled from ProjectileFactory entities, many things can act like a projectile, or have projectiles lifecycle (shot, collide, attack, dispose). By apply projectile components to non-projectile entities.
 
 ### Implementations
 
+#### ProjectileActionsComponent.
 Lets say you want to make a npc that charges like a bull when a player shoots their gun. For a while the Bull might act like a projectile and zoom in a straight line unaffected by other projectiles and control instructions attempting to hit the player. This is a perfect application for ProjectileActionsComponent. 
 
-Similarly, lets say you are designing an object entity, that if bumped, shoots across the map in the direction pushed. Well you'd like it to be a object that gets a projectileAttackComponent when bumped.
+#### ProjectileAttackComponent
+Similarly, lets say you are designing an object entity, that if bumped, shoots across the map in the direction pushed. Well you'd like it to be a object that gets a ProjectileAttackComponent when bumped.
 
 This uncoupling is important architecture. If you are extending projectiles, try to maintain the idea that components are contained value adds all on their own.  
 
@@ -74,7 +78,6 @@ This component is dependant on a phsyicsMovmentComponent, and an animationRender
 # ProjectileAttackComponent. 
 This component depends on projectileActions, ColliderComponent, CombatStatsComponent and renderAnimaitonComponent. This component will force any qualifying entity into a projectile lifecycle. Entities with this component are expected to behave like a bullet. They are shot on creation, and a collision is waited on, when collided they attempt an attack, and are then disposed. 
 
-![Projectile - sequence diagram](https://github.com/user-attachments/assets/1babd935-7e38-4373-aa05-45c689e3a6ba)
 
 ### Extension:
 The updated `ProjectileFactory` class is responsible for creating and configuring different types of projectile entities within a game. It uses configuration data to set up entities with the appropriate components, animations, and behaviors, such as movement direction, attack stats, and collision properties. This factory supports multiple types of projectiles like "Dragon Projectile" and "Kitsune Projectiles," each with predefined properties and animations. The class also provides methods to load configurations from external JSON files and applies them to entities dynamically during runtime.
