@@ -47,7 +47,7 @@ The Room System is a crucial component of our game's level design, responsible f
 - **Room Completion**: Tracks the completion status of the EnemyRooms
 
 **Dependencies**:
-- Inherits from `EnemyRoom`.
+- Inherits from `BaseRoom`.
 - Uses `NPCFactory`, `CollectibleFactory`, and `TerrainFactory` for entity creation.
 
 ## MainRoom
@@ -87,11 +87,29 @@ The Room System is a crucial component of our game's level design, responsible f
 **Key Responsibilities**:
 - **Initialize Specifications**: Configures the unique item for gambling.
 
+
 **Dependencies**:
 - Inherits from `BaseRoom`.
+- Uses `CollectibleFactory`
 
 **Attributes**:
 - `itemSpecifications`: Lists detailing the unique gambling item present in the room.
+- `isRoomCompleted`: Flags that manage room state.
+
+## ShopRoom
+
+**Purpose**: The `ShopRoom` class extends `BaseRoom` to create special shop rooms. These rooms feature a variety of items that the player can buy with their gold by using the purchase button (P).
+
+**Key Responsibilities**:
+- **Initialize Specifications**: Configures the items in the room for selling.
+- **Display message**: Display a message to help new users know how to buy items.
+
+**Dependencies**:
+- Inherits from `BaseRoom`.
+- Uses `CollectibleFactory`
+
+**Attributes**:
+- `itemSpecifications`: Lists detailing the items that are buyable.
 - `isRoomCompleted`: Flags that manage room state.
 
 ## Usage
