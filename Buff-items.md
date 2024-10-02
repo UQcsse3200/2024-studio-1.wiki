@@ -34,45 +34,50 @@ This item is tested in `EnergyDrinkTest.java`
 # Damge buff item class usage and details
 ### Damage buff item creation
 * The damage buff item is created using...
+```java
+CollectibleFactory collectibleFactory = new CollectibleFactory()
+Entity collectible = collectibleFactory.createCollectibleEntity("buff:damagebuff")
+//Creates a new damage buff item
+```
 
 ### Relevant classes
-- **Reroll.java**: The class for a reroll item
-- **ItemPickupComponent.java**: Contains a method `handleReroll()` that handles the reroll item effect. It spawns another item in place of the other item in collision. The random newly spawned item is handled in the `randomItemGenerator()` method of this class. 
+- **DamageBuff.java**: The class for a damage buff item
 
 ### Important features
-* Applies the effect to the player that increases total damage
+* The effect method: Refer to the `effect()` method of the DamageBuff class. Applies the effect to the player that increases total damage
 ![DamageBuff](https://github.com/user-attachments/assets/f23e4c7b-ed69-431d-8d08-10aa8a81ef53)
 
 ### Testing
-This item is currently only tested manually. 
+This item is currently tested in `DamageBuffTest.java`
 
 # Tombstone item class usage and details
-### Damage buff item creation
-* The damage buff item is created using...
+### Tombstone item creation
+* The tombstone item is created using...
+```java
+CollectibleFactory collectibleFactory = new CollectibleFactory()
+Entity collectible = collectibleFactory.createCollectibleEntity("buff:tombstone")
+//Creates a new tombstone buff item
+```
 
-### Relevant classes
-- **Reroll.java**: The class for a reroll item
-- **ItemPickupComponent.java**: Contains a method `handleReroll()` that handles the reroll item effect. It spawns another item in place of the other item in collision. The random newly spawned item is handled in the `randomItemGenerator()` method of this class. 
+### Relevant classes 
 
 ### Important features
-* `effect()`: This method is called when the tombstone item is initialised. This method selects a random number then accesses the `randomPetGenerator()` to declare the pet. This specification creates the entity of the pet in the `PetFactory.java` which is then spawned by the `effect()` method. This can be seen below:
+* Effect of this item: Refer to `effect()` method. This method is called when the tombstone item is initialised. This method selects a random number then accesses the `randomPetGenerator()` to declare the pet. This specification creates the entity of the pet in the `PetFactory.java` which is then spawned by the `effect()` method. This can be seen below:
 <img width="745" alt="Screen Shot 2024-10-02 at 1 34 11 am" src="https://github.com/user-attachments/assets/cbd73cb0-b2b3-4514-af7b-c732ce6ffeb8">
 
 ### Testing
-This item is currently only tested manually. 
+
 
 # Ring of fire item class usage and details
-### Damage buff item creation
-* The damage buff item is created using...
+### Ring of fire buff item creation
+* The ring of fire buff item is created using...
 
 ### Relevant classes
-- **Reroll.java**: The class for a reroll item
-- **ItemPickupComponent.java**: Contains a method `handleReroll()` that handles the reroll item effect. It spawns another item in place of the other item in collision. The random newly spawned item is handled in the `randomItemGenerator()` method of this class. 
 
 ### Important features
-* `effect()`: This method is called when the Ring Of Fire item is initialised. This method then creates a ring which is declared as a pet. This ring creates the entity of the pet in the `PetFactory.java` which is then spawned by the `effect()` method. This can be seen below:
+* Effect method of this item: `effect()` This method is called when the Ring Of Fire item is initialised. This method then creates a ring which is declared as a pet. This ring creates the entity of the pet in the `PetFactory.java` which is then spawned by the `effect()` method. This can be seen below:
 <img width="691" alt="Screen Shot 2024-10-02 at 1 34 55 am" src="https://github.com/user-attachments/assets/3ec112ce-5d9a-44e2-b020-13974b281135">
 
 ### Testing
-This item is currently only tested manually. 
+
 
