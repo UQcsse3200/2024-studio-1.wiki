@@ -81,3 +81,14 @@ Entity collectible = collectibleFactory.createCollectibleEntity("buff:tombstone"
 ### Testing
 
 
+# Heart item class usage and details
+
+### Relevant classes 
+`Heart.java`: The class for the Heart item, which increases the player's max health by a specified amount, up to a limit, and fully restores current health when picked up.
+`CombatStatsComponent.java`: Manages the player's health. The Heart item uses this component to get and set the player's current and maximum health.
+### Important features
+* Effect of this item: Refer to `effect()` method. The `effect()` method in the Heart class increases the player's maximum health by a specified amount, up to a set limit. It also restores the player's current health to the new maximum value after the increase.
+![Screenshot 2024-10-02 120631](https://github.com/user-attachments/assets/2e67b87b-e146-48f8-a8e4-864f28ae675a)
+
+
+
