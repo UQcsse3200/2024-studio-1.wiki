@@ -28,39 +28,39 @@ This class extends the 'BuffItem' class and gives the player a specific buff.
 # Sequence diagram 
 The sequence diagram are created using [https://plantuml.com/](https://plantuml.com/)
 
-**Medkit**
+## Medkit
  
 ![Screenshot 2024-10-02 123625](https://github.com/user-attachments/assets/e95939b3-d796-4a94-ad51-c4a593180817)
 
-**Bandage**
+## Bandage
  
 ![Screenshot 2024-10-02 123803](https://github.com/user-attachments/assets/1ea62363-6831-4a56-bd25-3b71a06b7bf6)
 
-**Syringe**
+## Syringe
 
 ![Screenshot 2024-10-02 124021](https://github.com/user-attachments/assets/06318ff8-19c0-464d-b1a4-04dd9908ddd2)
 
-**Heart**
+## Heart
 
 ![Screenshot 2024-10-02 124201](https://github.com/user-attachments/assets/5bff9958-02d2-49b9-8585-5661d8873c1a)
 
-**Divine Potion**
+## Divine Potion
 
 ![Screenshot 2024-10-02 124327](https://github.com/user-attachments/assets/d8e880fb-5308-4d5a-b474-988d262b0ca5)
 
-**Bear Trap**
+## Bear Trap
 
 ![Screenshot 2024-10-02 124517](https://github.com/user-attachments/assets/e9027dca-7c27-46ad-9450-be2c999a3be6)
 
 
-Damage Buff (`effect()` method)
+## Damage Buff (`effect()` method)
 
 ![Sequence diagram](https://github.com/user-attachments/assets/f9f4873d-025f-4fdd-9238-69592cb848f8)
 
-Energy Drink (`effect()` method)
+## Energy Drink (`effect()` method)
 
 ![Energy sequence](https://github.com/user-attachments/assets/d55e3734-889c-412b-aa3a-7254cd492a5b)
 
-Shield Potion('apply()' method)
+## Shield Potion('apply()' method)
 
 ![image](https://github.com/user-attachments/assets/d5551e27-e265-45a2-978d-e49d649d0334)
