@@ -91,7 +91,7 @@ To utilize the Room System in your game, follow these steps:
 ## UML Diagram 
 
 The diagram below depicts how each class is related to the other in the room system.
-![Room](https://github.com/user-attachments/assets/8d94173c-deb6-4f37-8032-e2e92349a4ef)
+![RoomSystemUML](https://github.com/user-attachments/assets/d6b295d2-2833-44d6-97ec-79bcee871f79)
 
 ## Sequence Diagram
 The following sequence diagram depicts the sequence of how each method and classes are being called:
