@@ -67,20 +67,6 @@ Entity collectible = collectibleFactory.createCollectibleEntity("buff:tombstone"
 
 ### Testing
 
-
-# Ring of fire item class usage and details
-### Ring of fire buff item creation
-* The ring of fire buff item is created using...
-
-### Relevant classes
-
-### Important features
-* Effect method of this item: `effect()` This method is called when the Ring Of Fire item is initialised. This method then creates a ring which is declared as a pet. This ring creates the entity of the pet in the `PetFactory.java` which is then spawned by the `effect()` method. This can be seen below:
-<img width="691" alt="Screen Shot 2024-10-02 at 1 34 55 am" src="https://github.com/user-attachments/assets/3ec112ce-5d9a-44e2-b020-13974b281135">
-
-### Testing
-
-
 # Heart item class usage and details
 
 ### Relevant classes 
