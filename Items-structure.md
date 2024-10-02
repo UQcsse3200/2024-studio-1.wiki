@@ -10,15 +10,15 @@ Creates 'Collectible' items that are either a 'UsableItem' or a 'BuffItem'. A us
 An interface implemented by various items that can be picked up and used in the game.
 
 ## UsableItem Class
-Implements the 'Collectible' interface and represents items that can be stored in the players inventory (e.g., 'MedKit', 'Bandage', 'ShieldPotion').
+Implements the 'Collectible' interface and represents items that can be stored in the players inventory (e.g., 'MedKit', 'Bandage', 'ShieldPotion','BearTrap').
 
 ## BuffItem Class
-Implementes the 'Collectible' interface and represents items that apply effects to the player immediately upon pickup (e.g., EnergyDrink, Syringe)
+Implementes the 'Collectible' interface and represents items that apply effects to the player immediately upon pickup (e.g., EnergyDrink, Syringe, Heart, DivinePotion)
 
 ## Medkit, Bandage, ShieldPotion Classes
 All of these classes extend the 'UsableItem' class and each of these classes apply specific effects to the player.
 
-## EnergyDrink, Syringe Class
+## EnergyDrink, Syringe, Heart, DivinePotion Class
 This class extends the 'BuffItem' class and gives the player a specific buff.
 
 # UML diagram
