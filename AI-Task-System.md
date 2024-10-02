@@ -1,4 +1,4 @@
-# AI Task System
+# Overview
 The AI task system is the core mechanism that controls NPC behaviours in the game. It uses a priority-based approach to decide which [task](Animal-Tasks) an NPC should execute at any given time.
 
 ## AITaskComponent
