@@ -80,14 +80,6 @@ The Room System is a crucial component of our game's level design, responsible f
 - `animalSpecifications` and `itemSpecifications`: Lists detailing the types of animals and items present in the room.
 - `isRoomFresh`, `isBossRoom`, and `isRoomCompleted`: Flags that manage room state.
 
-## Usage
-
-To utilize the Room System in your game, follow these steps:
-1. **Instantiate Factories**: Create instances of `NPCFactory`, `CollectibleFactory`, and `TerrainFactory`.
-2. **Create Rooms**: Use `RoomFactory` to create `MainRoom` or `BossRoom` instances as needed.
-3. **Configure Rooms**: Set up room specifications, connections, and additional attributes.
-4. **Spawn Entities**: Invoke methods in `BaseRoom` and its subclasses to spawn terrain, walls, and entities within the room.
-
 ## GambleRoom
 
 **Purpose**: The `GambleRoom` class extends `BaseRoom` to create special gambling rooms. These rooms feature a unique item that allows the player to interact with it to gamble their gold.
