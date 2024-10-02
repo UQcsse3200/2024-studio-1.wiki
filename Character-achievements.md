@@ -39,6 +39,8 @@ player.addComponent(new AchievementComponent);
 ```
 
 ## UML
+![image](https://github.com/user-attachments/assets/e634e51e-deeb-4b86-96eb-fbcd38e74aa0)
+
 
 ## Sequence Diagram
 <img width="949" alt="image" src="https://github.com/user-attachments/assets/852d5ea1-d09f-4c08-aea4-7bb4ef392078">
