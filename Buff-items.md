@@ -45,6 +45,7 @@ Entity collectible = collectibleFactory.createCollectibleEntity("buff:damagebuff
 
 ### Important features
 * The effect method: Refer to the `effect()` method of the DamageBuff class. Applies the effect to the player that increases total damage
+
 ![DamageBuff](https://github.com/user-attachments/assets/f23e4c7b-ed69-431d-8d08-10aa8a81ef53)
 
 ### Testing
