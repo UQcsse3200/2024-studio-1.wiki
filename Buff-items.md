@@ -84,11 +84,41 @@ Entity collectible = collectibleFactory.createCollectibleEntity("buff:tombstone"
 # Heart item class usage and details
 
 ### Relevant classes 
-`Heart.java`: The class for the Heart item, which increases the player's max health by a specified amount, up to a limit, and fully restores current health when picked up.
-`CombatStatsComponent.java`: Manages the player's health. The Heart item uses this component to get and set the player's current and maximum health.
+**`Heart.java`**: The class for the Heart item, which increases the player's max health by a specified amount, up to a limit, and fully restores current health when picked up.
+
+**`CombatStatsComponent.java`**: Manages the player's health. The Heart item uses this component to get and set the player's current and maximum health.
 ### Important features
-* Effect of this item: Refer to `effect()` method. The `effect()` method in the Heart class increases the player's maximum health by a specified amount, up to a set limit. It also restores the player's current health to the new maximum value after the increase.
+
+**Effect of this item**: The `effect()` method in the Heart class increases the player's maximum health by a specified amount, up to a set limit. It also restores the player's current health to the new maximum value after the increase.
 ![Screenshot 2024-10-02 120631](https://github.com/user-attachments/assets/2e67b87b-e146-48f8-a8e4-864f28ae675a)
+
+# Divine Potion item class usage and details
+
+### Relevant classes 
+**`DivinePotion.java`**: The class for the Divine Potion item, which boosts the player's speed, increases health by a set amount, and ensures the health and the speed does not exceed the maximum health and the maximum speed limit respectively.
+
+**`CombatStatsComponent.java`**: Manages the player's health. The DivinePotion item uses this component to set the player's health.
+
+**`PlayerActions.java`**: Controls the player's movement and speed. The Divine Potion interacts with this component to apply a speed boost and manage speed constraints.
+
+
+### Important features
+
+**Effect of this item**: The `effect()` method in the Divine Potion class increases the player's health by a fixed amount using the `Boost()` method and applies a speed boost using the `speed()` method.
+
+![Screenshot 2024-10-02 121622](https://github.com/user-attachments/assets/90a56b6c-48e9-4c2c-95d5-5b31d8a06a3c)
+
+
+**`Boost()`**:Increases the player's current health by a fixed amount, up to their maximum health limit.
+
+![Screenshot 2024-10-02 121748](https://github.com/user-attachments/assets/1c145561-8c17-4eee-9eb3-d2a4d90614d6)
+
+
+**`speed()`**:Applies a speed boost to the player, ensuring the speed doesn't exceed the maximum allowed limit.
+
+![image](https://github.com/user-attachments/assets/d53e05c0-d47c-447a-b0e6-842f6e2e53e8)
+
+
 
 
 
