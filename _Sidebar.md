@@ -49,6 +49,8 @@
   * [[StaticScreen]]
   * [[New screens]]
   * [[Death screens for last attack animal]]
+  * [[Enhancement of Cutscene]]
+
 </details>
 
 <details>
