@@ -12,4 +12,6 @@ To spawn room, method can be located in the `RoomFactory`
 roomFactory.createShopRoom(map.mapData.getPositions().get(roomKey),"0,0,14,10," + 0 + "," + levelNumber, roomKey)
 ```
 
-# Connected Classes
+# Connected Classes | UML
+![image](https://github.com/user-attachments/assets/22398b02-6281-42dd-8e4e-9c449ccbbf39)
+
