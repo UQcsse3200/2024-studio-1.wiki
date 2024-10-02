@@ -11,13 +11,42 @@ A Projectile is made up of two types of variable:
 
 The ProjectileConfig is used to store variables that a group of projectiles might share in common, they are re-usable. A ProjectileConfig object is then passed to the constructor createProjectile() along side Instance specific variables. 
 
+<img width="371" alt="Screenshot 2024-09-26 at 4 07 05 pm" src="https://github.com/user-attachments/assets/7c744c85-0ad1-45a9-a2c6-02339e909d95">
+
+
+
 The projectile constructor is part of the ProjectileFactory. ProjectileFactory is used to load assets and collate components that are needed for a projectile. Unique to this factory, are projectile specific components such as `ProjectileAttackComponent`, and `ProjectileActions`. Furthermore, the physics collider of a projectile entity is set to sensor, If you'd like projectiles to block or collide physically this sensor will need to be unset and managed. Assets are loaded according to LoadedFactory documentation. 
 
-Projectile specific components are designed to be uncoupled from ProjectileFactory entities, many things can act like a projectile. Or have even potentially have a projectiles lifecycle. 
+Multiple projectiles can be created using this factory.
 
-ProjectileActions. This component is dependant on a phsyicsMovmentComponent, and an animationRenderComponent. This component takes its entity to the position of its parent on the first update, then moves it in a straight line on a given layer at speed, it will also trigger an animation for its voyage. This action occurs on shoot() method.
+<img width="789" alt="Screenshot 2024-10-02 at 10 18 55 am" src="https://github.com/user-attachments/assets/63e483da-f9cf-41a7-86ae-3ffda90a618b">
 
-ProjectileAttackComponent. This component depends on projectileActions, ColliderComponent, CombatStatsComponent and renderAnimaitonComponent. This component will force any qualifying entity into a projectile lifecycle. Entities with this component are expected to behave like a bullet. They are shot on creation, and a collision is waited on, when collided they attempt an attack, and are then disposed. 
+ New projectile configurations can be made as public create<InsertCoolName>projectile() methods in this factory such as the shotgun projectile. 
+
+<img width="892" alt="Screenshot 2024-10-02 at 10 22 59 am" src="https://github.com/user-attachments/assets/f50ac8da-8ec9-4dc6-a154-28bceed83259">
+
+
+## Should I use projectile components on non-projectiles
+
+Yes! and you could continue design and build as such. 
+
+Projectile specific components are designed to be uncoupled from ProjectileFactory entities, many things can act like a projectile, or have projectiles lifecycle (shot, collide, attack, dispose). By apply projectile components to non-projectile entities.
+
+### Implementations
+
+Lets say you want to make a npc that charges like a bull when a player shoots their gun. For a while the Bull might act like a projectile and zoom in a straight line unaffected by other projectiles and control instructions attempting to hit the player. This is a perfect application for ProjectileActionsComponent. 
+
+Similarly, lets say you are designing an object entity, that if bumped, shoots across the map in the direction pushed. Well you'd like it to be a object that gets a projectileAttackComponent when bumped.
+
+This uncoupling is important architecture. If you are extending projectiles, try to maintain the idea that components are contained value adds all on their own.  
+
+
+
+# ProjectileActions. 
+This component is dependant on a phsyicsMovmentComponent, and an animationRenderComponent. This component takes its entity to the position of its parent on the first update, then moves it in a straight line on a given layer at speed, it will also trigger an animation for its voyage. This action occurs on shoot() method.
+
+# ProjectileAttackComponent. 
+This component depends on projectileActions, ColliderComponent, CombatStatsComponent and renderAnimaitonComponent. This component will force any qualifying entity into a projectile lifecycle. Entities with this component are expected to behave like a bullet. They are shot on creation, and a collision is waited on, when collided they attempt an attack, and are then disposed. 
 
 ![Projectile - sequence diagram](https://github.com/user-attachments/assets/1babd935-7e38-4373-aa05-45c689e3a6ba)
 
