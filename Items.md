@@ -45,6 +45,13 @@ The teleporter item is a purple button that when used transports the player dire
 ### Damage Buff
 The Damage buff is an item that when used will increase your total/ player damage by increments of 5 with a cap of 200 additional damage. This allows the player to increase damage dealt per attack. It extends Buff Item.
 
+### Heart
+The Heart item increases the player's maximum health by 50, up to a cap of 150. When the player picks up this item, their current health is fully restored to the new maximum value. This effect ensures that the player is better equipped to withstand damage in future encounters. The Heart item interacts directly with the player's CombatStatsComponent, which manages the player's health attributes. It does not have any special effects when dropped, as its boost is applied immediately upon pickup.
+
+### DivinePotion 
+The Divine Potion provides both a health boost and a temporary speed increase. It instantly increases the player's current health by 30, up to their maximum health. Additionally, it enhances the player's movement speed by 25%, ensuring that the speed does not exceed a fixed cap. The potion interacts with both the CombatStatsComponent for health management and the PlayerActions component for speed modification. This dual effect makes it a powerful item for both survivability and quick mobility during gameplay.
+
+
 ### Energy drink
 The Energy drink is an item that when picked up by the player, immediately increases the speed of the player by a set value. The effect of this item lasts the duration of the whole level. Currently, there are three types of energy drink speed boosts: "Low", "Medium" and "High". Currently, the "Low" boost will add 3% of the original speed on top of the current speed, "Medium" with 5% and "High" with 10%. This percentage value can be easily edited. Depending on the energy drink type, the icon will have a different colour. Currently, the player has a max boost of x1.5, such that when the current speed is at this level, picking up additional energy drink items will have no effect. 
 
