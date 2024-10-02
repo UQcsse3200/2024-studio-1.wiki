@@ -72,16 +72,13 @@ Projectile specific components are designed to be uncoupled from ProjectileFacto
 
 ### Implementations
 
-#### ProjectileActionsComponent.
-Lets say you want to make a npc that charges like a bull when a player shoots their gun. For a while the Bull might act like a projectile and zoom in a straight line unaffected by other projectiles and control instructions attempting to hit the player. This is a perfect application for ProjectileActionsComponent. 
+Lets say you want to make a npc that charges like a bull when a player shoots their gun. This is a perfect application for ProjectileActionsComponent. The bull will charge on command and stop charging after a collision. It wont be disposed and if it hits anything along the way the npc touchAttackComponent will trigger and attempt an attack. 
 
-#### ProjectileAttackComponent
-Similarly, lets say you are designing an object entity, that if bumped, shoots across the map in the direction pushed. Well you'd like it to be a object that gets a ProjectileAttackComponent when bumped.
+Similarly, lets say you are designing an object entity, that if bumped, shoots across the map in the direction pushed. Adding both ProjectileAttackComponent and ProjectileActionsComponent after being pushed for a few seconds would do the trick. Now that rock or tree is a big old flying wall. Give it a combatStatsComponent and now thats a serious weapon or leave it out and now you have some cool puzzle game style sliding walls or falling rocks. 
+
+Now don't be fooled, that is a simple way of describing a hard little feature but its a good application either way. 
 
 This uncoupling is important architecture. If you are extending projectiles, try to maintain the idea that components are contained value adds all on their own.  
-
-
-
 
 
 
