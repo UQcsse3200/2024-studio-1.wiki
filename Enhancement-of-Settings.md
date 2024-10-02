@@ -11,3 +11,7 @@ Automatic Exit:
 
 When the "Okay" button is pressed, the game calls game.setScreen(ScreenType.MAIN_MENU) to exit the settings screen and return to the main menu.
 The exitMenu method also handles the transition back to the main menu when the "Exit" button is clicked.
+
+## Implementation
+<img width="1440" alt="Screenshot 2024-10-02 at 10 23 17 AM" src="https://github.com/user-attachments/assets/4757f36b-8205-4c2f-9ef4-47304647145e">
+
