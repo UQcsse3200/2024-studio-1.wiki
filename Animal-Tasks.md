@@ -1,14 +1,14 @@
-# Tasks
+# Overview
 
 The Task system is a collection of AI behaviour components designed to create realistic and dynamic animal behaviours in our game. These tasks are built on top of the [AI Task System](AI-Task-System), which allows for priority-based task execution and seamless switching between different behaviours based on which has the highest priority. Each task specifies its priority using static variables.
 
 To configure these tasks for each animal, see [NPC Configuration]().
 
-## Overview
+# Tasks
 
 Tasks are units of behaviour that NPCs can execute. Each task defines what the NPC does when the task is active and specifies a priority to determine when it should be executed. All tasks default to a priority of -1 when not active, however `WanderTask` and `StraightWanderTask` always have a constant priority of 1, making them the fallback tasks. The other tasks return their `INACTIVE_PRIORITY` when inactive and that conditions to be activated are met.
 
-### WanderTask
+## WanderTask
 
 NPC wanders around within a specified range from its starting position.
 
@@ -24,7 +24,7 @@ public class WanderTask extends DefaultTask implements PriorityTask {
 }
 ```
 
-### StraightWanderTask
+## StraightWanderTask
 
 NPC moves in a straight line in a random direction. On collision, it changes direction randomly. It is not compatible with `WanderTask`.
 
@@ -38,7 +38,7 @@ public class StraightWanderTask extends DefaultTask implements PriorityTask {
 }
 ```
 
-### FollowTask
+## FollowTask
 
 NPC follows the player or another target entity within a specified range.
 
@@ -54,7 +54,7 @@ public class FollowTask extends DefaultTask implements PriorityTask {
 }
 ```
 
-### ChaseTask
+## ChaseTask
 
 NPC chases a target entity when within a `viewDistance` until it gets too far away (`chaseDistance`) or loses line of sight.
 
@@ -71,7 +71,7 @@ public class ChaseTask extends DefaultTask implements PriorityTask {
 }
 ```
 
-### ChargeTask
+## ChargeTask
 
 NPC charges towards a target's current position. It can overshoot the target based on a distance multiplier and stops when colliding with entities or obstacles. It gives the task manager its inactive priority, when the target is with a specified range away from the charging entity.
 
@@ -90,7 +90,7 @@ public class ChargeTask extends DefaultTask implements PriorityTask {
 }
 ```
 
-### JumpTask
+## JumpTask
 
 NPC jumps toward a target, bypassing obstacles, and simulates a jump arc in the y-direction. Upon landing, it performs an AOE attack. It waits after the jump for a given amount of time, then stops. It activates when the target is with a specified range away from the charging entity then waits after the charge for a given amount of time before stopping.
 
@@ -108,7 +108,7 @@ public class JumpTask extends DefaultTask implements PriorityTask {
 }
 ```
 
-### RunAwayTask
+## RunAwayTask
 
 NPC runs away from a target when its health falls below a certain percentage and the target is within a certain set range of the NPC.
 
@@ -128,7 +128,7 @@ public class RunAwayTask extends DefaultTask implements PriorityTask {
 }
 ```
 
-### RangeAttackTask
+## RangeAttackTask
 
 NPC performs a ranged attack on a target entity. It gives the inactive priority when the target is within a specified range.
 
@@ -147,7 +147,7 @@ public class RangeAttackTask extends DefaultTask implements PriorityTask {
 }
 ```
 
-### AOEAttackTask
+## AOEAttackTask
 
 NPC performs an Area of Effect (AOE) attack with a preparation phase. It gives the inactive priority when the target is within a specified range.
 
@@ -164,7 +164,7 @@ public class AOEAttackTask extends DefaultTask implements PriorityTask {
 }
 ```
 
-### WaitTask
+## WaitTask
 
 Task that does nothing other than waiting for a given time. Used within other tasks as it is not a priority task.
 
@@ -177,7 +177,7 @@ public class WaitTask extends DefaultTask {
 }
 ```
 
-### MovementTask
+## MovementTask
 
 Moves the entity to a given position, finishing when it gets close enough. Used within other tasks as it is not a priority task.
 
@@ -191,7 +191,7 @@ public class MovementTask extends DefaultTask {
 }
 ```
 
-## Implementation
+# Implementation
 
 The tasks are implemented in the `NPCFactory` class, which creates the `AITaskComponent` based on the configuration:
 
@@ -216,7 +216,7 @@ private AITaskComponent createAIComponent(Entity target, NPCConfigs.NPCConfig.Ta
 }
 ```
 
-## Extensibility
+# Extensibility
 
 The task system is designed to be easily extensible. To create a new task:
 
