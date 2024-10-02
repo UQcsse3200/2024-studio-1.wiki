@@ -17,6 +17,59 @@ Skip Option: If players prefer to jump ahead, there’s a "Skip" button availabl
 
 <img width="880" alt="Screenshot 2024-10-02 at 10 22 53 AM" src="https://github.com/user-attachments/assets/3708e7f2-fbd5-43fc-9f1d-bf61983d01ee">
 
+## Implementation 
+
+Using the below code for loading images, begin by calling loadTextures() during the initialization phase to load all required textures. This method handles loading multiple images from predefined file paths. You can then access any specific texture using the getTexture(index) method, which allows retrieval of the texture based on its index in the array. When the textures are no longer needed, such as when exiting a screen or transitioning to another scene, ensure to call disposeTextures() to properly release the memory resources, preventing potential memory leaks.
+
+public class ImageLoader {
+    private Texture[] cutsceneTextures;
+
+    /**
+     * Load the cutscene images from file paths.
+     */
+    public void loadTextures() {
+        // Define the texture file paths
+        String[] texturePaths = {
+                "images/screen/cutscene1.jpg",
+                "images/screen/cutscene2.jpg",
+                "images/screen/cutscene3.jpg",
+                "images/screen/cutscene4.jpg"
+        };
+
+        // Initialize the array of textures
+        cutsceneTextures = new Texture[texturePaths.length];
+
+        // Load each texture in a loop using the predefined paths
+        for (int i = 0; i < texturePaths.length; i++) {
+            cutsceneTextures[i] = new Texture(Gdx.files.internal(texturePaths[i]));
+        }
+    }
+
+    /**
+     * Dispose of all textures to free up resources.
+     */
+    public void disposeTextures() {
+        for (Texture texture : cutsceneTextures) {
+            if (texture != null) {
+                texture.dispose();
+            }
+        }
+    }
+
+    /**
+     * Get the texture for a specific page index.
+     *
+     * @param index The index of the page.
+     * @return The corresponding texture.
+     */
+    public Texture getTexture(int index) {
+        if (index >= 0 && index < cutsceneTextures.length) {
+            return cutsceneTextures[index];
+        }
+        return null;
+    }
+}
+
 ### References
 In the introduction of the cutscene, I incorporated AI-generated images to enhance the visual storytelling of the game. These images were further refined and edited using Canva, which allowed me to adjust elements such as color, lighting, and composition to create a more dramatic and immersive experience. This combination of AI imagery by bing copilot and Canva editing helped in delivering a compelling and visually appealing narrative to set the stage for the game’s storyline.
 https://www.canva.com/
