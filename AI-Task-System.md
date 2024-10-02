@@ -1,8 +1,6 @@
 # AI Task System
 The AI task system is the core mechanism that controls NPC behaviours in the game. It uses a priority-based approach to decide which [task](Animal-Tasks) an NPC should execute at any given time.
 
----
-
 ## AITaskComponent
 
 The `AITaskComponent` is the core of the AI system. It manages a list of `PriorityTask`s and decides which task the NPC should execute based on their priorities.
@@ -44,12 +42,8 @@ The `AITaskComponent` uses the following logic to select and execute tasks:
 3. **Task Switching**: If the desired task is different from the current task, it stops the current task and starts the new one.
 4. **Task Execution**: The current task's `update()` method is called on each update cycle.
 
----
-
 ## UML Diagram
 ![UML_Movements](https://github.com/user-attachments/assets/d1170ae3-832d-4c6b-8429-3c7cea40c58b)
-
----
 
 ## Conclusion
 
