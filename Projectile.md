@@ -26,15 +26,18 @@ Here is an example of creating and spawning a projectile from Components/Weapon/
 
 ## Having a Closer Look. 
 
+### Config
+
 You can see that the gun has a projectile config defined in the class. this.projectileConfig, If the gun needs to make quick changes to the projectiles stats, like the damage going up or down, or the speed changes. 
 
+### Direction 
 The direction var is which way the projectile is shot. This is given as a rectangular vector. The magnitude is also used as the projectiles speed. Effectively the speed var in the config will multiply the direction vectors Magnitude. So if you want the speed var in the config to reign supreme (which is mostly what you want), you should try to make sure the magnitude of this direction vector one. Note this is default behaviour for player direction variable and VectorUtils.LEFT/VectorUtils.UP and similar. 
 
 If the word vector is scary: [LibreTexts-Vectors](https://math.libretexts.org/Bookshelves/Algebra/Algebra_and_Trigonometry_1e_(OpenStax)/10%3A_Further_Applications_of_Trigonometry/10.03%3A_Polar_Coordinates#:~:text=To%20convert%20from%20rectangular%20coordinates,%E2%88%9Ax2%2By2.)
 
 This is also describes the polar transforms for calculating the shotgun bullet angles. 
  
-
+## Position and Spawning
 The SpawnEntityAt method will then unsurprisingly spawn the projectile on the map. However, the gridPoint is not used the projectile will move to the specified this.getEntity().getPosition() on the first update in projectileAttackComponent. 
 
 # Factory 
