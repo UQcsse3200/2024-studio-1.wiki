@@ -1,13 +1,12 @@
 # Overview
+Compared to UsableItems, a buff item is not added to the inventory and thus, cannot be used at any time by the player. Instead, buff items immediately apply an effect upon pickup. The buff items impact the player in various ways, such as the speed of the player, the player's total damage, or creating a pet for the player. 
 
 # Key features of buff items
-
 # Types of buff items
 ## EnergyDrink
 ## DamageBuff
 ## Tombstone
 ## Ring of fire
-
 
 
 
