@@ -1,6 +1,6 @@
 # Tasks
 
-The Task system is a collection of AI behaviour components designed to create realistic and dynamic animal behaviours in our game. These tasks are built on top of the [AI Task System](AI_Behaviour), which allows for priority-based task execution and seamless switching between different behaviours based on which has the highest priority. Each task specifies its priority using static variables.
+The Task system is a collection of AI behaviour components designed to create realistic and dynamic animal behaviours in our game. These tasks are built on top of the [AI Task System](AI-Task-System), which allows for priority-based task execution and seamless switching between different behaviours based on which has the highest priority. Each task specifies its priority using static variables.
 
 To configure these tasks for each animal, see [NPC Configuration]().
 
