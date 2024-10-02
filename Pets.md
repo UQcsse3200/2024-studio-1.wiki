@@ -24,3 +24,9 @@ Upon entering a new room, pets reassess their surroundings. If enemies are detec
 Players can utilize pets to clear out animal threats, making exploration easier and allowing them to focus on other tasks or objectives.
 
 Pets add an element of unpredictability and strategic depth, requiring players to manage them carefully to maximize their usefulness and overcome challenges.
+
+# Sequence Diagram
+![image](https://github.com/user-attachments/assets/44abcfbe-a573-4e82-9795-8180c5ea2e2b)
+# UML Diagram
+This diagram is only showing only the differences compared to enemies
+![image](https://github.com/user-attachments/assets/1654a163-5f9f-49a8-a68a-e170f0981eaf)
