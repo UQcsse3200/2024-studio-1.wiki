@@ -8,13 +8,45 @@ The MinimapComponent class is the core of the minimap system. It extends RenderC
 
 ### Key Features
 * Renders a portion of the game map using a `TiledMapRenderer`
-* Draws a player locator on the minimap
- 
-![image](https://github.com/user-attachments/assets/769ade40-3df1-4861-ba15-e032a377146e)
-
-
+* Draws a player locator on the minimap ( as shown green is the player coordinates and the room connection keeps changing relatively as th player navigates the game )
+ ![giphy](https://github.com/user-attachments/assets/1096d0d4-18f4-4343-bbd4-1a6ee070ab2a)
 * Converts between tile coordinates and world positions
 
 ### Usage
 
-![image](https://github.com/user-attachments/assets/a1e32d80-cb4a-41a5-91fd-3c5d00de4d31)
+![image](https://github.com/user-attachments/assets/7ab4238a-f08d-442e-96ac-7eb1b706baff)
+
+
+## Minimap Tile
+
+The MinimapTile class implements `TiledMapTile` and represents individual tiles on the minimap.
+
+### Key Features
+
+* Stores texture region for the tile
+* Manages tile properties such as ID and blend mode
+
+### Tilesets 
+
+The minimap uses different tile sets for `Normalroom`,`boss room`,`Gamblingroom` and `NPC shop room` to provide visual distinction to the player 
+
+1. Normal room - 
+![image](https://github.com/user-attachments/assets/1a642479-6fae-46f1-b9fd-56525b1a2c1e)
+
+1. Boss Room - 
+
+![image](https://github.com/user-attachments/assets/1dfd4d7b-52df-41fb-a205-b74960972c8e)
+
+1. Gambling room -
+
+![image](https://github.com/user-attachments/assets/30637b5a-e2e2-47da-81d3-a99b458f5175)
+
+1. NPC Shop room -
+
+![image](https://github.com/user-attachments/assets/a2844b40-15fb-44ac-8e83-54cb532ef249)
+
+
+1. overall minimap.png asset:
+![image](https://github.com/user-attachments/assets/22f1204b-0792-445b-aaa3-b9ba0fbd332a)
+
+
