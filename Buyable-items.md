@@ -11,7 +11,7 @@ A buyable item is an item that can be purchased by the player. A buyable item ha
 - **CoinsComponent.java**: Defines the player funds, and thus, helps determine whether an item is affordable or not
 - **ItemPickupComponent.java**: Handles the main functionality for checking whether an item can be purchased or not. Handles this by getting the cost of the item, the funds of the player and the item that is being attempted to purchase (the item in collision)
 
-## Class usage 
+# Class usage 
 ```java
 CollectibleFactory collectibleFactory = new CollectibleFactory()
 Entity collectible = collectibleFactory.createCollectibleEntity("item:medkit:buyable")
