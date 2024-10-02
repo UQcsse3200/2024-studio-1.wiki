@@ -126,7 +126,6 @@
   * [Player interaction with item](https://github.com/UQcsse3200/2024-studio-1/wiki/Player-interaction-with-item)
   * [Testing plan for items](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-plan-for-items)
   * [Testing plan for buyable items](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-plan-for-buyable-items)
-  * [Buff Items Key Methods](https://github.com/UQcsse3200/2024-studio-1/wiki/Buff-items-key-methods)
   * [Buff items](https://github.com/UQcsse3200/2024-studio-1/wiki/Buff-items)
   * [Usable items](https://github.com/UQcsse3200/2024-studio-1/wiki/Usable-items)
   * [Damage buff and speed stats UI](https://github.com/UQcsse3200/2024-studio-1/wiki/Damage-buff-and-speed-stats-UI)
