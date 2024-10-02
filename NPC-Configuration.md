@@ -1,8 +1,8 @@
-# NPC Configuration
+# Overview
 
 NPCs are configured using the `NPCConfigs` class and corresponding JSON files. These configurations define the NPC's stats, tasks, attacks, and animations.
 
-## NPCConfigs.java
+# NPCConfigs.java
 
 This class defines the structure for NPC configurations.
 
@@ -30,7 +30,7 @@ public class NPCConfigs {
   - `animations`: List of (animations)[Animal-Animations] available to the NPC.
   - `isDirectional`: Indicates if the NPC has directional animations.
 
-## NPCs.json
+# NPCs.json
 
 This JSON file contains the actual configurations for each NPC. If a task or attack component is not specified, the NPC will not be given it.
 
