@@ -1,0 +1,2 @@
+# Overview
+Enhancing the cutscene of the game by incorporating the storyline into the introduction using dramatic pictures. This approach helps set the tone and atmosphere right from the start, engaging players more effectively by visually immersing them in the narrative. The images were carefully chosen to convey key elements of the story, adding a sense of excitement and anticipation as players begin their journey. This method not only adds depth to the storytelling but also makes the overall gaming experience more captivating and dynamic.
