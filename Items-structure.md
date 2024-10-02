@@ -25,18 +25,33 @@ This class extends the 'BuffItem' class and gives the player a specific buff.
 ![UsableItem](https://github.com/user-attachments/assets/280c6dde-addc-43cc-a611-1c56ed515ff5)
 
 
-# Sequence diagram (Key methods - Health items)
-Medkit (`apply()`method)
+# Sequence diagram 
+The sequence diagram are created using [https://plantuml.com/](https://plantuml.com/)
 
-![MedKit_apply](https://github.com/user-attachments/assets/a06bcc80-b57d-427b-af67-32b045daf266)
+**Medkit**
+ 
+![Screenshot 2024-10-02 123625](https://github.com/user-attachments/assets/e95939b3-d796-4a94-ad51-c4a593180817)
 
-Bandage (`apply()`method)
+**Bandage**
+ 
+![Screenshot 2024-10-02 123803](https://github.com/user-attachments/assets/1ea62363-6831-4a56-bd25-3b71a06b7bf6)
 
-![Bandage_apply](https://github.com/user-attachments/assets/6beed4c4-ac50-45ed-b987-397255dec7f9)
+**Syringe**
 
-Syringe (`effect()`method)
+![Screenshot 2024-10-02 124021](https://github.com/user-attachments/assets/06318ff8-19c0-464d-b1a4-04dd9908ddd2)
 
-![Syringe_effect](https://github.com/user-attachments/assets/4173edb2-28a1-4253-8b74-e0ef62108aa6)
+**Heart**
+
+![Screenshot 2024-10-02 124201](https://github.com/user-attachments/assets/5bff9958-02d2-49b9-8585-5661d8873c1a)
+
+**Divine Potion**
+
+![Screenshot 2024-10-02 124327](https://github.com/user-attachments/assets/d8e880fb-5308-4d5a-b474-988d262b0ca5)
+
+**Bear Trap**
+
+![Screenshot 2024-10-02 124517](https://github.com/user-attachments/assets/e9027dca-7c27-46ad-9450-be2c999a3be6)
+
 
 Damage Buff (`effect()` method)
 
