@@ -13,33 +13,25 @@ Compared to UsableItems, a buff item is not added to the inventory and thus, can
 # Class usage and details
 # Energy drink
 ### Energy drink creation
-* The energy drink item is created using...
+* When creating an energydrink, you must also specify what kind of speed power you would like it to have. This is either High, Medium or Low...
 ```java
 CollectibleFactory collectibleFactory = new CollectibleFactory()
-Entity collectible = collectibleFactory.createCollectibleEntity("item:reroll")
-//Creates a usable reroll item
+Entity collectible = collectibleFactory.createCollectibleEntity("buff:energydrink:High")
+//Creates an energy drink with "High" speed
 ```
 ### Relevant classes
-- **Reroll.java**: The class for a reroll item
-- **ItemPickupComponent.java**: Contains a method `handleReroll()` that handles the reroll item effect. It spawns another item in place of the other item in collision. The random newly spawned item is handled in the `randomItemGenerator()` method of this class. 
+- **EnergyDrink.java**: The class for an energy drink
+- **PlayerActions.java**: Contains methods responsible for updating and obtaining the player's speed. These methods also help in updating the UI showing the player's speed. 
+- **PlayerStatsDisplay**: Contains methods that update the speed UI
 
 ### Important features
-* `effect()`: Applies the effect to the player by adding the 'speed' vector associated with this specific energy drink type. This methods also handles updates to the UI.
-<img width="686" alt="image" src="https://github.com/user-attachments/assets/0d2e2ca2-75fe-43dd-8d47-b1b5a6ed2a47">
-
-* `setScalar()`: This method is called when an EnergyDrink class is first initialized. It sets the specific speed effect based on the 'speedType' parameter that was obtained previously from the specification. The 'speedType' may either be "Low", "Medium" or "High". The 'speedPercentage' (used for the UI) is a simple percentage. Whereas, the 'speed' is calculated by finding a vector which is a specific percentage of the original base speed. 
-<img width="654" alt="image" src="https://github.com/user-attachments/assets/0360e3ea-0762-4e89-8ce9-e58f2c220023">
-
-* `setIcon()`: This method is called when an EnergyDrink class is first initialized. It sets the icon of this energy drink based on the 'speedType' parameter that was obtained previously from the specification. As such, a "Low" powered energy drink is blue, "Medium" is purple and "High" is red.
-<img width="677" alt="image" src="https://github.com/user-attachments/assets/80a6916c-f901-4170-93b7-417b64a9eabb">
+* The effect of the energy drink: Refer to `effect()` of the EnnergyDrink class Depending on the 'speed' type of this specific energy drink, the associated 'speed' vector is added to the player's current speed. 
+* Setting the speed depending on the type of energy drink: Refer to `setScalar()` of the EnergyDrink class. This method is called when an EnergyDrink class is first initialized. It sets the specific speed effect based on the 'speedType' parameter that was obtained previously from the specification. The 'speedType' may either be "Low", "Medium" or "High". The 'speedPercentage' (used for the UI) is a simple percentage. Whereas, the 'speed' is calculated by finding a vector which is a specific percentage of the original base speed. 
+* Different icons: Refer to `setIcon()` of the EnergyDrink class. This method is called when an EnergyDrink class is first initialized. It sets the icon of this energy drink based on the 'speedType' parameter that was obtained previously from the specification. As such, a "Low" powered energy drink is blue, "Medium" is purple and "High" is red.
 
 ### Testing
-This item is currently only tested manually. 
+This item is tested in `EnergyDrinkTest.java`
 
-
-
-
-# Class usage and details
 # Damge buff item 
 ### Damage buff item creation
 * The damage buff item is created using...
@@ -55,7 +47,6 @@ This item is currently only tested manually.
 ### Testing
 This item is currently only tested manually. 
 
-# Class usage and details
 # Tombstone item
 ### Damage buff item creation
 * The damage buff item is created using...
@@ -71,7 +62,6 @@ This item is currently only tested manually.
 ### Testing
 This item is currently only tested manually. 
 
-# Class usage and details
 # Ring of fire item 
 ### Damage buff item creation
 * The damage buff item is created using...
