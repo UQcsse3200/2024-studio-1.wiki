@@ -3,7 +3,8 @@
 Items appear throughout the level and can be picked up by the player. To pick up an item, the player must come into contact with the specific item and press 'E'. A variety of items are available, each with unique effects on the player. Some items are used immediately upon pickup, while others are stored in the player's [[Inventory]] for future use, depending on the item type.
 
 # Creating an item entity
-Call upon the `createCollectibleEntity(String specification)` method of the CollectibleFactory. Pass in the unique specification of the desired item. Examples of specifications that can be passed in are:
+
+To create an item entity, use the createCollectibleEntity(String specification) method from the CollectibleFactory. Pass the specific item details as a unique string. Some example specifications include:
 `buff:energydrink:Low`
 `buff:energydrink:Medium`
 `buff:energydrink:High`
@@ -11,11 +12,12 @@ Call upon the `createCollectibleEntity(String specification)` method of the Coll
 `item:bandage`
 `item:medkit`
 `item:reroll`
-`item:beartrap`etc
+`item:beartrap`
 
 # Usable items vs Buff items
-A usable item is an item that can be stored in the player's inventory upon pickup. The player can then later use these items by pressing the use item keys 1-9 with an exception of pressing 'R'. Usable items include: medkits, bandages, reroll and the shield potion. 
-A buff item is an item that is used immediately upon pickup. As such, the unique effect is applied to the player. A buff item cannot be stored in the player's inventory. Buff items include: energy drink.
+Usable items are stored in the player's inventory after being picked up. They can be activated later by pressing the corresponding keys (1-9), with 'R' being reserved for the reroll item. Usable items include the medkit, bandage, shield potion, reroll, bear trap, target dummy, big red button, and teleporter.
+
+Buff items, on the other hand, are automatically activated upon pickup, applying their effects directly to the player without being stored in the inventory. Buff items include the energy drink, damage buff, syringe, heart, feather, tombstone, divine potion, ring of fire, and bleed buff.
 
 # Description of the Usable item effects
 ### Medkit and Bandage
