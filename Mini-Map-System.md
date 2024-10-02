@@ -9,7 +9,8 @@ The MinimapComponent class is the core of the minimap system. It extends RenderC
 ### Key Features
 * Renders a portion of the game map using a `TiledMapRenderer`
 * Draws a player locator on the minimap ( as shown green is the player coordinates and the room connection keeps changing relatively as th player navigates the game )
- ![giphy](https://github.com/user-attachments/assets/1096d0d4-18f4-4343-bbd4-1a6ee070ab2a)
+ <img src="https://github.com/user-attachments/assets/1096d0d4-18f4-4343-bbd4-1a6ee070ab2a" alt="Minimap Example" width="300" />
+
 * Converts between tile coordinates and world positions
 
 ### Usage
