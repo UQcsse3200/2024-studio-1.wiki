@@ -13,7 +13,7 @@ Usable items are immediately added to the player inventory upon pickup. As a res
 - **ItemPickupComponent.java**: Calls the `pickup()` method of the usable item 
 
 # Class usage and details
-## Reroll item
+# Reroll item
 ### Reroll creation
 * The reroll item is created using...
 ```java
