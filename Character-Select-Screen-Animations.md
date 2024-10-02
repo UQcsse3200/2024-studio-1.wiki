@@ -74,7 +74,7 @@ public void startAnimation() {
 Linked below is the sample testing of the working of the player select animations. <br>
 (As of 25 Sep. 2024)
 
-https://github.com/user-attachments/assets/af077269-88f2-4752-b0b3-6cdf4128f7de
+[!Player Select Screen](https://github.com/user-attachments/assets/af077269-88f2-4752-b0b3-6cdf4128f7de)
 
 ## References
 Below is the citation for the use of the assets. <br>
