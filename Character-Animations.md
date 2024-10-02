@@ -120,3 +120,17 @@ Available at: https://bagong-games.itch.io/hana-caraka-base-character (Accessed:
 
 Free Homeless Pixel Sprite Sheets, itch.io. <br>
 Available at: https://free-game-assets.itch.io/free-homeless-character-sprite-sheets-pixel-art (Accessed: 20 September 2024).
+
+20110302_ouch.ogg, freesound. <br>
+Available at: https://freesound.org/people/DanielCraig909/sounds/496904/
+
+bell.ogg, freesound. <br>
+Available at: https://freesound.org/people/passllooll/sounds/557282/
+
+Hit Impact, freesound. <br>
+Available at: https://freesound.org/people/MadPanCake/sounds/660770/
+
+Tossing a thing at someone. <br>
+Available at: https://freesound.org/people/pfranzen/sounds/321505/
+
+
