@@ -37,7 +37,7 @@ If the word vector is scary: [LibreTexts-Vectors](https://math.libretexts.org/Bo
 
 This is also describes the polar transforms for calculating the shotgun bullet angles. 
  
-## Position and Spawning
+### Position and Spawning
 The SpawnEntityAt method will then unsurprisingly spawn the projectile on the map. However, the gridPoint is not used the projectile will move to the specified this.getEntity().getPosition() on the first update in projectileAttackComponent. 
 
 # Factory 
