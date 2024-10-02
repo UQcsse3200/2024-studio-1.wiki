@@ -8,8 +8,8 @@ Cutscenes Introduction: When players start the game, they are presented with fou
 Skip Option: If players prefer to jump ahead, there’s a "Skip" button available that allows them to bypass the introduction and go straight to the final cutscene. From this point, they can select "Start Game" to begin playing immediately. This ensures that both players who enjoy an in-depth introduction and those who want to get right into the action have a tailored experience.
 
 ## Cutscene Screens
-<img width="1440" alt="Screenshot 2024-10-02 at 10 22 33 AM" src="https://github.com/user-attachments/assets/70d78322-e351-4e2c-b3f6-834ec08b01cc">
-<img width="1440" alt="Screenshot 2024-10-02 at 10 22 39 AM" src="https://github.com/user-attachments/assets/fe418c70-a998-440b-b042-26c2bcb86123">
-<img width="1440" alt="Screenshot 2024-10-02 at 10 22 42 AM" src="https://github.com/user-attachments/assets/efd2b2d4-57ca-4281-8b1e-8a85c171c5c7">
-<img width="1440" alt="Screenshot 2024-10-02 at 10 22 53 AM" src="https://github.com/user-attachments/assets/3708e7f2-fbd5-43fc-9f1d-bf61983d01ee">
+<img width="880" alt="Screenshot 2024-10-02 at 10 22 33 AM" src="https://github.com/user-attachments/assets/70d78322-e351-4e2c-b3f6-834ec08b01cc">
+<img width="880" alt="Screenshot 2024-10-02 at 10 22 39 AM" src="https://github.com/user-attachments/assets/fe418c70-a998-440b-b042-26c2bcb86123">
+<img width="880" alt="Screenshot 2024-10-02 at 10 22 42 AM" src="https://github.com/user-attachments/assets/efd2b2d4-57ca-4281-8b1e-8a85c171c5c7">
+<img width="880" alt="Screenshot 2024-10-02 at 10 22 53 AM" src="https://github.com/user-attachments/assets/3708e7f2-fbd5-43fc-9f1d-bf61983d01ee">
 
