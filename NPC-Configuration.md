@@ -2,7 +2,7 @@
 
 This page outlines the structure and configuration of NPC entities within the game, including their tasks, animations, and attack components. NPC configurations are stored in JSON format and loaded into the game via the `NPCConfigs` class. Each NPC is defined by its name and a set of attributes such as health, strength, tasks, attacks, and animations.
 
-# NPCConfigs Class
+# NPCConfigs.java
 
 The `NPCConfigs` class loads all NPC configurations from a JSON file and maps each NPC's string name to its corresponding configuration. This allows the game to dynamically create NPCs using these configurations.
 
@@ -27,7 +27,7 @@ Each NPC can have multiple animations, which are defined by the `AnimationData` 
 - `frameDuration`: The duration of each frame in the animation.
 - `playMode`: The play mode of the animation (e.g., LOOP, NORMAL).
 
-# TaskConfig
+# TaskConfig.java
 
 The `TaskConfig` class defines the set of tasks that an NPC can perform. Tasks represent the behaviours and actions an NPC can execute, such as wandering, chasing, or attacking. Each task has its own configuration structure. If a task is not specified in the JSON file, it will not be added to the entity on creation.
 
@@ -43,7 +43,7 @@ The `TaskConfig` class defines the set of tasks that an NPC can perform. Tasks r
 - **RangeAttackTaskConfig**: Defines ranged attack parameters, such as attack range, number of attacks, and cooldown.
 - **AOEAttackTaskConfig**: Configures AOE (Area of Effect) attacks with parameters for preparation time, range, and cooldown.
 
-# AttackConfig
+# AttackConfig.java
 
 The `AttackConfig` class defines the attack capabilities of an NPC, including melee, ranged, and AOE attacks. Each attack has its own configuration structure. If an attack is not specified in the JSON file, it will not be added to the entity on creation.
 
