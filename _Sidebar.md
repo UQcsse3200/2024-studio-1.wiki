@@ -91,6 +91,7 @@
   * [Level Factory](https://github.com/UQcsse3200/2024-studio-1/wiki/MaingameLevel-Factory)
   * [Map Saving and Loading](https://github.com/UQcsse3200/2024-studio-1/wiki/Map-Saving-and-Loading)
   * [Minimap System](https://github.com/UQcsse3200/2024-studio-1/wiki/Mini-Map-System)
+  * [Mini-map Test Plan](https://github.com/UQcsse3200/2024-studio-1/wiki/Test-Plan-for-Minimap)
 
 
 </details>
