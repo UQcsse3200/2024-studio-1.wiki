@@ -112,6 +112,35 @@ Linked below is the sample testing of the working of the player and new player a
 
 https://github.com/user-attachments/assets/3ef1bed3-b954-4473-b2aa-8060625789e7
 
+### Test Plan
+Manual UI Testing Plan
+
+Objective: To verify the animation is working for each character during in-game scenarios.
+
+Scenario 1: Walk-direction triggers play the correct animation
+- Task: Start the game and use the keys to move the player in different directions.
+- Expected Outcome: The player animation associated with the correct walk direction should start.
+
+Scenario 2: Damage triggers play the correct animation
+- Task: Start the game and move towards the enemies, letting them attack you.
+- Expected Outcome: The player animation associated with the damage trigger should start.
+
+Scenario 3: Idle triggers play the correct animation
+- Task: Start the game and use the keys to move the player in different directions, then stop.
+- Expected Outcome: When no triggers are received, the idle animations should be playing.
+
+Scenario 4: Death triggers play the correct animation
+- Task: Start the game and move towards the enemies, letting them attack you until health reaches 0.
+- Expected Outcome: The death animation should play, and the corpse then displayed.
+
+Scenario 5: Animation works throughout each level
+- Task: Start the game and progress through levels.
+- Expected Outcome: The desired animations should play throughout the game.
+
+Scenario 6: Animation works when multiple triggers are sent
+- Task: Start the game and walk towards an enemy, letting them attack.
+- Expected Outcome: The walk animation and damage animation should play.
+
 ## References
 Below is the citation for the use of the assets. <br>
 
