@@ -14,7 +14,7 @@ The `NPCConfig` class defines the structure of an NPC's configuration. Each NPC 
 - `health`: The NPC's max health.
 - `baseAttack`: The NPC's base attack damage.
 - `strength`: The NPC's strength level.
-- `isBoss`: A boolean indicating if the NPC is a boss.
+- `isBoss`: A boolean indicating if the NPC is a boss. Is false if not specified in the JSON file.
 - `isDirectional`: A boolean indicating if the NPC uses directional movement.
 - `tasks`: A set of task configurations for the NPC, detailing the actions the NPC can perform (e.g., wander, chase, charge).
 - `attacks`: A set of attack configurations, defining the types of attacks the NPC can use (e.g., melee, ranged, AOE).
