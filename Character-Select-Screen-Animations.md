@@ -76,6 +76,20 @@ Linked below is the sample testing of the working of the player select animation
 
 [!Player Select Screen](https://github.com/user-attachments/assets/af077269-88f2-4752-b0b3-6cdf4128f7de)
 
+
+Test Plan
+Manual UI Testing Plan
+
+Objective: To verify the animation is working for each character on the Select Screen.
+
+Scenario 1: Walk-direction triggers play the correct animation
+Task: Stay on the select screen.
+Expected Outcome: The animations for every character should start.
+
+Scenario 2: Damage triggers play the correct animation
+Task: Start the game and play, before exiting and moving back to the select screen.
+Expected Outcome: The animations for every character should start.
+
 ## References
 Below is the citation for the use of the assets. <br>
 
