@@ -52,6 +52,7 @@
   * [[New screens]]
   * [[Death screens for last attack animal]]
   * [[Enhancement of Cutscene]]
+  * [[Player selection]]
 
 </details>
 
