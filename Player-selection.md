@@ -1,7 +1,8 @@
 The game has a *Player Select* screen that lets you choose from a range of players, each with different health, speed and animations.
 
 <img src="https://github.com/UQcsse3200/2024-studio-1/blob/player-select/assets/wiki/player_select/player_select.png" alt="Player select screen">
- *Updated player select screen*
+
+*Updated player select screen*
 
 Selecting a player gives you a choice between different stats and abilities, e.g. the pets of the necromancer or the lower health of the drunk guy. Note that loading a game will reuse the player you chose before and skip the selection screen.
 
