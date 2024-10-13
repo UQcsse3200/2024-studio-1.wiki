@@ -33,3 +33,5 @@ public enum MusicType {
 ```
 
 To add or change music files, simply change these path names or add new enum values. Then call `MainGameArea.playMusic(MusicType musicType)`.
+
+Be sure to reference your asset source in [`assets/sounds/music/music_citations.txt`](https://github.com/UQcsse3200/2024-studio-1/blob/main/source/core/assets/sounds/music/music_citations.txt).
