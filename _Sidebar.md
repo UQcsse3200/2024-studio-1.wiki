@@ -143,6 +143,7 @@
   <summary>Music/sound</summary>
 
   * [[Sound effects]]
+  * [[Playing, changing and stopping music]]
 </details>
 
 ## User Guide
