@@ -1,4 +1,4 @@
-The LibGDX standard for playing music, `AssetManager.getAsset(name, Music.class).play()` won't account for the user-specified volume and mute settings from `UserSettings`. To fix this, the `ResourceService` has been extended to add new music functionality that accounts for this, thus allowing calling classes to now worry about the user settings and prevent code repetition.
+The LibGDX standard for playing music, `AssetManager.getAsset(name, Music.class).play()` won't account for the user-specified volume and mute settings from `UserSettings`. To fix this, the `ResourceService` has been extended to add new music functionality that accounts for this, thus allowing calling classes to not worry about the user settings and prevent code repetition.
 
 # Playing music
 
