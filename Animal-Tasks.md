@@ -164,6 +164,18 @@ public class AOEAttackTask extends DefaultTask implements PriorityTask {
 }
 ```
 
+## BulletStormTask
+
+An NPC moves to the centre of the room, enables `BossRangeAttackComponent` and becomes invincible. This runs after the NPC drops below 50% health and deactivates after a specified duration has passed. It can only be activated once. This has been designed for bosses to use.
+
+```java
+public class BulletStormTask extends DefaultTask implements PriorityTask {
+    private static final int TASK_PRIORITY = 15; // Highest priority
+    private static final float ACTIVATION_HEALTH_PERCENTAGE = 50f;
+    private final Vector2 centerPosition = new Vector2(7, 5); // Centre of room
+    // ...
+```
+
 ## WaitTask
 
 Task that does nothing other than waiting for a given time. Used within other tasks as it is not a priority task.
@@ -196,23 +208,20 @@ public class MovementTask extends DefaultTask {
 The tasks are implemented in the `NPCFactory` class, which creates the `AITaskComponent` based on the configuration:
 
 ```java
-private AITaskComponent createAIComponent(Entity target, NPCConfigs.NPCConfig.TaskConfig tasks) {
-  AITaskComponent aiComponent = new AITaskComponent();
+private void addAIComponent(Entity npc, Entity target, TaskConfig tasks) {
+    AITaskComponent aiComponent = new AITaskComponent();
+    Map<TaskType, Object> taskConfigs = tasks.getTaskConfigs();
 
-  if (tasks.wander != null) {
-    aiComponent.addTask(new WanderTask(new Vector2(tasks.wander.wanderRadius, tasks.wander.wanderRadius),
-            tasks.wander.waitTime, tasks.wander.wanderSpeed));
-  }
-  if (tasks.straightWander != null) {
-    aiComponent.addTask(new StraightWanderTask(tasks.straightWander.wanderSpeed));
-  }
-  if (tasks.chase != null) {
-    aiComponent.addTask(new ChaseTask(target, tasks.chase.priority, tasks.chase.viewDistance,
-            tasks.chase.chaseDistance, tasks.chase.chaseSpeed));
-  }
+    for (Map.Entry<TaskType, Object> entry : taskConfigs.entrySet()) {
+      switch (entry.getKey()) {
+        case WANDER -> aiComponent.addTask(new WanderTask((TaskConfig.WanderTaskConfig) entry.getValue()));
+        case STRAIGHT_WANDER
+                -> aiComponent.addTask(new StraightWanderTask((TaskConfig.StraightWanderTaskConfig) entry.getValue()));
+        case FOLLOW -> aiComponent.addTask(new FollowTask((TaskConfig.FollowTaskConfig) entry.getValue()));
+        case CHASE -> aiComponent.addTask(new ChaseTask(target, (TaskConfig.ChaseTaskConfig) entry.getValue()));
   // ... other tasks ...
 
-  return aiComponent;
+  npc.addComponent(aiComponent);
 }
 ```
 
