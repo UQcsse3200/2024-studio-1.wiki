@@ -27,16 +27,16 @@
   <summary>Animals</summary>
 
   * [Overview](Animal-Overview)
-  * [Animal Types](Animal-Types)
-  * [Animal Animation System](Animal-Animations)
-  * [Animal Health System](Animal-Health-System)
-  * [Animal Attack System](Animal-Attack-System)
+  * [Types](Animal-Types)
+  * [Configuration](NPC-Configuration)
+  * [Animation System](Animal-Animations)
+  * [Health System](Animal-Health-System)
+  * [Attack System](Animal-Attack-System)
   * [Attack Effects](Attack-Effects)
   * [AI Task System](AI-Task-System)
   * [Tasks](Animal-Tasks)
   * [Pet System](Pets)
   * [Boss Room Dialogue System](Boss-Room-Dialogue-System)
-  * [NPC Configuration](NPC-Configuration)
   * [Test Plan](Animal-Testing)
 </details>
 
