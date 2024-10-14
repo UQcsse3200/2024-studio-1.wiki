@@ -56,3 +56,7 @@ This dragon has a melee attack when the target is within a range of 1, and attac
 2. **Behaviour Check**: During each update cycle, the component checks if the animal can attack (by default this is if the target is in a given range) and whether the cooldown period has passed.
 3. **Performing Attack**: If the conditions are met, the component executes the `performAttack` method, with triggers an attack and with any associated effects. Attack animations are also triggered to provide visual feedback to the player.
 4. **Cooldown Management**: After an attack is performed, the component resets its cooldown timer to prevent immediate subsequent attacks.
+
+---
+
+[⬅ Back to Animal Overview](Animal-Overview)
