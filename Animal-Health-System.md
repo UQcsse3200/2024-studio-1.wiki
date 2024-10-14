@@ -165,3 +165,6 @@ These changes resulted in a more robust, performant, and visually appealing syst
 
 ![UML_Statistics_Updated](https://github.com/user-attachments/assets/4c5e1827-6c28-4d4f-92ff-791e0d83170c)
 
+---
+
+[⬅ Back to Animal Overview](Animal-Overview)
