@@ -17,17 +17,34 @@ This wiki contains information about the game design, features, and engine. Use 
 ### Game Features
 - Animals
   - [Overview](Animal-Overview)
-  - [Animal Types](Animal-Attributes-and-Behaviors)
+  - [Types](Animal-Types)
+  - [Health System](Animal-Health-System)
   - [Animation System](Animal-Animations)
   - [Attack System](Animal-Attack-System)
+  - [Attack Effects](Attack-Effects)
   - [AI Task System](AI-Task-System)
   - [Tasks](Animal-Tasks)
   - [Pets](Pets)
-  - [Boss Room and Dialogue System](Boss-Room-Dialogue-System)
-  - [Health and Death Handling](Animal-Statistics-and-NPC-Behavior)
+  - [Boss Room Dialogue System](Boss-Room-Dialogue-System)
   - [NPC Configuration](NPC-Configuration)
   - [Test Plan](Animal-Testing)
 
+<details>
+  <summary>Animals</summary>
+
+  * [Overview](Animal-Overview)
+  * [Animal Types](Animal-Types)
+  * [Animal Animation System](Animal-Animations)
+  * [Animal Health System](Animal-Health-System)
+  * [Animal Attack System](Animal-Attack-System)
+  * [Attack Effects](Attack-Effects)
+  * [AI Task System](AI-Task-System)
+  * [Tasks](Animal-Tasks)
+  * [Pet System](Pets)
+  * [Boss Room Dialogue System](Boss-Room-Dialogue-System)
+  * [NPC Configuration](NPC-Configuration)
+  * [Test Plan](Animal-Testing)
+</details>
 - Character
   - [Character Animations](https://github.com/UQcsse3200/2024-studio-1/wiki/Character-Animations)
   - [Inventory System](https://github.com/UQcsse3200/2024-studio-1/wiki/Inventory-System)
