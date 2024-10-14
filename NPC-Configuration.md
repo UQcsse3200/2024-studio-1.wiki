@@ -1,12 +1,12 @@
-# Overview
+## Overview
 
 This page outlines the structure and configuration of NPC entities within the game, including their tasks, animations, and attack components. NPC configurations are stored in JSON format and loaded into the game via the `NPCConfigs` class. Each NPC is defined by its name and a set of attributes such as health, strength, tasks, attacks, and animations.
 
-# NPCConfigs.java
+## NPCConfigs.java
 
 The `NPCConfigs` class loads all NPC configurations from the `NPCs.json` file and maps each NPC's string name to its corresponding configuration. This allows the game to dynamically create NPCs using these configurations.
 
-## NPCConfig
+### NPCConfig
 
 The `NPCConfig` class defines the structure of an NPC's configuration. Each NPC configuration includes the following properties:
 
@@ -22,18 +22,18 @@ The `NPCConfig` class defines the structure of an NPC's configuration. Each NPC 
 - `attacks`: A set of attack configurations, defining the types of attacks the NPC can use (e.g., melee, ranged, AOE).
 - `animations`: An array of animations, defining the visual representation of the NPC's actions (e.g., idle, walk, attack).
 
-## AnimationData
+### AnimationData
 
 Each NPC can have multiple animations, which are defined by the `AnimationData` class. Each animation includes:
 - `name`: The name of the animation.
 - `frameDuration`: The duration of each frame in the animation.
 - `playMode`: The play mode of the animation (e.g., LOOP, NORMAL).
 
-# TaskConfig.java
+## TaskConfig.java
 
 The `TaskConfig` class defines the set of tasks that an NPC can perform. Tasks represent the behaviours and actions an NPC can execute, such as wandering, chasing, or attacking. Each task has its own configuration structure. If a task is not specified in the JSON file, it will not be added to the entity on creation.
 
-## Task Types and Configurations
+### Task Types and Configurations
 
 - **WanderTaskConfig**: Defines parameters for wandering behaviour, including `wanderRadius`, `waitTime`, and `wanderSpeed`.
 - **StraightWanderTaskConfig**: Defines the straight wandering parameter `wanderSpeed`.
@@ -46,17 +46,17 @@ The `TaskConfig` class defines the set of tasks that an NPC can perform. Tasks r
 - **AOEAttackTaskConfig**: Configures AOE (Area of Effect) attacks with parameters for preparation time, range, and cooldown.
 - **BulletStormTaskConfig**: Configures bullet storm attacks with a single parameter for duration.
 
-# AttackConfig.java
+## AttackConfig.java
 
 The `AttackConfig` class defines the attack capabilities of an NPC, including melee, ranged, and AOE attacks. Each attack has its own configuration structure. If an attack is not specified in the JSON file, it will not be added to the entity on creation.
 
-## Attack Types and Configurations
+### Attack Types and Configurations
 
 - **MeleeAttack**: Configures melee attack properties such as `range`, `rate`, and possible `effects` (e.g., knockback, poison).
 - **RangeAttack**: Defines ranged attack parameters including `range`, `rate`, and attack type (e.g., projectile).
 - **AOEAttack**: Configures area of effect attacks with parameters such as `range`, `rate`, and `effects`.
 
-# EffectConfig
+## EffectConfig
 
 Each attack can optionally have one or more effects defined by the `EffectConfig` class. These effects include properties such as:
 - `type`: The type of effect (e.g., knockback, stun, poison).
@@ -64,7 +64,7 @@ Each attack can optionally have one or more effects defined by the `EffectConfig
 - `duration`: The duration of the effect (e.g., for stun or poison).
 - `damagePerSecond`: The damage dealt per second (e.g., for poison effects).
 
-# Example Configuration (JSON)
+## Example Configuration (JSON)
 
 Below is an example of how an NPC is configured in the JSON file:
 
@@ -74,6 +74,11 @@ Below is an example of how an NPC is configured in the JSON file:
     "health": 100,
     "strength": 3,
     "baseAttack": 10,
+    "isScaled": true,
+    "scale": {
+        "x": 0.75,
+        "y": 0.75
+    },
     "tasks": {
       "straightWander": {
         "wanderSpeed": 2
@@ -94,6 +99,13 @@ Below is an example of how an NPC is configured in the JSON file:
       "melee": {
         "range": 1.2,
         "rate": 2
+        "effects": [
+          {
+            "type": "POISON",
+            "duration": 3,
+            "damagePerSecond": 3
+          }
+        ]
       }
     },
     "animations": [
