@@ -140,3 +140,7 @@ When contributing to the Boss Room and Dialogue System, please:
 4. Write unit tests for any new functionality.
 
 For major changes, please open an issue first to discuss what you would like to change.
+
+---
+
+[⬅ Back to Animal Overview](Animal-Overview)
