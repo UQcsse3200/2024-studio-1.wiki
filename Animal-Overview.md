@@ -21,3 +21,7 @@ For specific animal types, refer to the [Animal Types](Animal-Types) page.
 
 ## Integration with Other Systems
 Animals interact with core game systems such as AI, Physics, Animation, and Combat. Each system contributes to making the animals responsive, realistic, and challenging.
+
+---
+
+[⬅ Back to Home](..)
