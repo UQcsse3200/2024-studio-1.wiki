@@ -53,3 +53,7 @@ Below is the an example configuration for bear, which uses a combination of knoc
     ]
 }
 ```
+
+---
+
+[⬅ Back to Animal Overview](Animal-Overview)
