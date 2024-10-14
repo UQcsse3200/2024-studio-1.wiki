@@ -13,6 +13,7 @@ The behaviour and characteristics of each animal are defined in the `NPCs.json` 
 - **Behavior Components**: [AI Task System](AI-Task-System), [Animal Tasks](Animal-Tasks)
 - **Combat and Attack Components**: [Animal Attack System](Animal-Attack-System), [Effects](Effects-System)
 - **Animations**: [Animal Animations](Animal-Animations)
+- **Health Management**: [Animal Health System](Animal-Health-System)
 - **Boss System**: [Boss Room Dialogue System](Boss-Room-Dialogue-System)
 
 For specific animal types, refer to the [Animal Types](Animal-Types) page.
