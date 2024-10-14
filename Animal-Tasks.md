@@ -234,3 +234,7 @@ The task system is designed to be easily extensible. To create a new task:
 3. Add the task creation logic in the `NPCFactory.createAIComponent` method.
 
 This modular design allows for the creation of complex behaviors by combining simpler tasks, all configurable through the `NPCConfigs` class.
+
+---
+
+[⬅ Back to Animal Overview](Animal-Overview)
