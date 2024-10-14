@@ -1,5 +1,5 @@
 ## Overview
-Animal attacks can apply special effects like knockback, poison, or stun. These effects add depth and complexity to combat, forcing players to adjust their strategies.
+Animal attacks can apply special effects like knockback, poison, or stun. These effects add depth and complexity to combat, forcing players to adjust their strategies. To understand the configuration of effects, got to the [NPC Configuration](NPC-Configuration) page.
 
 ## Types of Effects
 Each effect type has its own implementation, but all share a common `Effect` interface, ensuring consistency and extensibility across different effects.
