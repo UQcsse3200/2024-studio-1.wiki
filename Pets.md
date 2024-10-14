@@ -30,3 +30,7 @@ Pets add an element of unpredictability and strategic depth, requiring players t
 ## UML Diagram
 This diagram is only showing only the differences compared to enemies
 ![image](https://github.com/user-attachments/assets/1654a163-5f9f-49a8-a68a-e170f0981eaf)
+
+---
+
+[⬅ Back to Animal Overview](Animal-Overview)
