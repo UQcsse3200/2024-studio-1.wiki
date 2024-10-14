@@ -13,7 +13,7 @@ The implementation of the `CoinsComponent` follows a component-based architectur
 ## Relevant Classes 
 - **CoinsComponent.java**: Responsible for handling the coins, this includes adding coins, setting coins to a value and spending coins
 
-- **PlayerCoinDisplay**: This UI component displays the current coin count on the screen. It listens out for any change in coin amount and updates the label whenever it changes, ensuring players can see their current currency at a glance.
+- **PlayerCoinDisplay**: This UI component displays the current coin count on the screen. It listens out for any change in coin amount and updates the label whenever it changes, ensuring players can see their current currency at a glance. Moreover, it adds sound effects when an animal is defeated and displays the amount of coins earned from each animal
   
 - **NPCDeathHandler**: This component triggers coin collection events when an NPC dies based on the NPC's strength, which directly affects how many coins are awarded to the player.
 
@@ -74,7 +74,6 @@ To access or modify the player's coin count, you can use the following methods p
 the coins appear on the top of the screen like: 
 ![image](https://github.com/user-attachments/assets/cd242465-e556-4674-b524-d7312f2365f6)
 
-Reference for the coins image: https://pearlyarts.com/product/coin-clipart-a/
 
 ## UML Diagram
 ![image](https://github.com/user-attachments/assets/b6a84d18-1cac-47ea-950f-7f48040afaf9)
@@ -87,6 +86,9 @@ Reference for the coins image: https://pearlyarts.com/product/coin-clipart-a/
 Please refer to the following link to view the test plans for Scoring System:
 [Test Plans for Scoring System](https://github.com/UQcsse3200/2024-studio-1/wiki/Test-Plan-for-Scoring-System)
 
+## Reference
+- [sound](https://www.youtube.com/watch?v=AFYWsbUSasw)
+- [coins image](https://pearlyarts.com/product/coin-clipart-a/)
 
 ## Conclusion
 
