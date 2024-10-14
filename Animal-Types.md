@@ -1,4 +1,4 @@
-# Overview
+## Overview
 The game features a variety of escaped experimental animals that the player must contend with as they progress through the facility. Each animal type has unique attributes and behaviours that present distinct challenges for the player to overcome.
 
 ## Basic Animals
