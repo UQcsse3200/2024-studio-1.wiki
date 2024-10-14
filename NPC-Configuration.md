@@ -119,3 +119,7 @@ Below is an example of how an NPC is configured in the JSON file:
 }
 ```
 This configuration defines an NPC named “rat” with health, strength, attack, tasks, and animations.
+
+---
+
+[⬅ Back to Animal Overview](Animal-Overview)
