@@ -54,7 +54,8 @@ private void triggerDirectionalAnimation(String baseAnimation) {
 }
 ```
 The tasks then trigger the actions (idle, walk etc) and those depending on if the sprite accepts directions or not. The overall structure of the animations process is visible in the sequence diagram as below. 
-# Sequence Diagram 
+
+## Sequence Diagram 
 ![image](https://github.com/user-attachments/assets/40960090-cff7-41af-95c4-ca743ceae6a3)
 
 ## UML Diagram
