@@ -60,3 +60,7 @@ The tasks then trigger the actions (idle, walk etc) and those depending on if th
 
 ## UML Diagram
 ![UML_Animation](https://github.com/user-attachments/assets/a2d25e62-7f2e-4414-a6ae-596656c0144d)
+
+---
+
+[⬅ Back to Animal Overview](Animal-Overview)
