@@ -2,21 +2,21 @@
 The game features a variety of escaped experimental animals that the player must contend with as they progress through the facility. Each animal type has unique attributes and behaviours that present distinct challenges for the player to overcome.
 
 ## Basic Animals
-### Rats
+### Rat
 Highly mobile and agile, these small animals can quickly dart around the environment.
 They have the ability to "dash" the player, dealing damage.
 While weak individually, rats can swarm the player in groups, overwhelming them with sheer numbers.
-### Bats
+### Bat
 Higher in mobility than rats but with smaller damage output, these small animals can be one-shotted. They could be a challenge for our users to deal damage to bosses and other strong animals as they cancel out bullets.
-### Bears
+### Bear
 A powerful animal with the highest health of any base animal. Bear like to charge at players quickly, applying a strong knockback and short stun effect to players hit.
-### Snakes
+### Snake
 Aggressive and relentless, snakes will slowly chase down the player then leap at blazing speeds once close enough, inflicting the player with a punishing poison effect.
-### Dogs
+### Dog
 Dogs are characterised by their fast charges towards the player and relentless pursuit. While not engaged with the player, they wander around a point at a regular speed, while watching for any player that gets too close. They have medium health and damage.
 ### Minotaur
 A large, high health animal that poses a huge threat with its large melee attack range.
-### Dinosaurs
+### Dinosaur
 A speedy large animal, that requires many hits to be taken down.
 ### Dragon
 Dragons wander around the map and shoot fire projectiles whenever the player gets in the attack range. Getting too close will make it chase you.
