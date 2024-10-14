@@ -30,6 +30,7 @@
   * [Animal Types](Animal-Types)
   * [Animal Animation System](Animal-Animations)
   * [Animal Attack System](Animal-Attack-System)
+  * [Attack Effects](Attack-Effects)
   * [AI Task System](AI-Task-System)
   * [Tasks](Animal-Tasks)
   * [Pet System](Pets)
