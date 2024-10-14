@@ -34,3 +34,7 @@ It will possess a normal range attack type that constantly annoy the player, for
 The final boss of the game, minotaur is a terrifying hybrid creature that combines the traits of multiple animal types.
 It will possess a variety of powerful attacks and abilities, such as ranged projectiles, area-of-effect attacks, or call the other animals to assist it. 
 Defeating the boss animal will require the player to use all the skills and strategies they've learned throughout the game, making it a climactic and challenging encounter.
+
+---
+
+[⬅ Back to Animal Overview](Animal-Overview)
