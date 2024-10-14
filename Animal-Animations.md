@@ -1,9 +1,10 @@
-# Animation Render Component 
-For information oh how to invoke specific animations from the atlas file refer to [Animations](https://github.com/UQcsse3200/2024-studio-1/wiki/Animations). 
-The `NPCFactory` is in charge of loading the assets for all NPC's and the base create functions for all NPC entities. 
-# Sprite Sheets and Atlas Files 
-Most open source sprite sheets will provide sprite sheets collated together. These will have to be split into individual frames of animation and named in the format action_index (death_1). These can then be imported into the [Texture Packer GUI](https://github.com/crashinvaders/gdx-texture-packer-gui) to produce the associated atlas file. PLEASE NOTE. A frame needs to be allocated as the default frame for any entity which has an animation render component. 
+# Animation Render System 
+For detailed information on triggering animations, refer to the [Animation System](https://github.com/UQcsse3200/2024-studio-1/wiki/Animations) page.
 
+# Sprite Sheets and Atlas Files 
+Sprite sheets contain all animation frames. These are split into individual frames and named according to their action (`attack_1`, `idle_1`) in ATLAS files. The `NPCFactory` loads these assets and assigns them to NPCs.
+
+## Sprite example
 ### Spritesheet found online 
 ![Attack](https://github.com/user-attachments/assets/26d5d44f-41f6-4ba6-addf-d627865bd816)
 ### Split with correct naming convention
@@ -12,7 +13,7 @@ Most open source sprite sheets will provide sprite sheets collated together. The
 ![attack_3](https://github.com/user-attachments/assets/8a9d89bf-77af-48b4-8173-8b4a5b10c0a0)
 ![attack_4](https://github.com/user-attachments/assets/5c12ef5e-8b01-44cf-89b2-96402d19f342)
 ### Atlas and SpriteSheet 
-![dog](https://github.com/user-attachments/assets/6468d959-df0f-4890-8c95-dc758a8231d6)
+![dog](https://github.com/user-attachments/assets/6468d959-df0f-4890-8c95-dc758a8231d6)\
 dog.png\
 size:1024,64\
 repeat:none\
@@ -26,15 +27,13 @@ attack\
 index:2\
 bounds:552,2,48,48\
 ...
-# NPCs.json Rework(Sprint 2)
-This file now stores the values for animations, playback modes, tasks and directible value. 
-# Animal Directions (Sprint 2)
-The animals with larger sprites were changed so that they accounted for directions when animating their sprites in relation to the player character. 
-There is a isDirectable variable in the NPCs.json which when true makes the animationcontroller call for direction based animations. 
 
-Basic structure of tasks in NPCAnimationController but for all animation types. 
+# Animation Configuration and Directions
+NPCs' animations are defined in the `NPCs.json` file and along with whether an animal 'isDirectable', which sets up `DirectionalComponent` to give the current direction an animal is facing. The `NPCAnimationController` is responsible for synchronising their movements from entity event triggers. Here's how directional animations are handled in code:
 
-    void animateIdle() {
+```java
+void animateIdle() {
+    if (!dead) {
         if (animator.hasAnimation("idle_right") && animator.hasAnimation("idle_left")) {
             triggerDirectionalAnimation("idle");
         } else if (animator.hasAnimation("idle")) {
@@ -43,15 +42,17 @@ Basic structure of tasks in NPCAnimationController but for all animation types.
             throw new IllegalStateException("No idle animation found");
         }
     }
+}
 
-    private void triggerDirectionalAnimation(String baseAnimation) {
-        String direction = directionalComponent.getDirection();
-        if (direction.equals("right")) {
-            animator.startAnimation(baseAnimation + "_right");
-        } else {
-            animator.startAnimation(baseAnimation + "_left");
-        }
+private void triggerDirectionalAnimation(String baseAnimation) {
+    String direction = directionalComponent.getDirection();
+   if (direction.equals("right")) {
+        animator.startAnimation(baseAnimation + "_right");
+    } else {
+        animator.startAnimation(baseAnimation + "_left");
     }
+}
+```
 The tasks then trigger the actions (idle, walk etc) and those depending on if the sprite accepts directions or not. The overall structure of the animations process is visible in the sequence diagram as below. 
 # Sequence Diagram 
 ![image](https://github.com/user-attachments/assets/40960090-cff7-41af-95c4-ca743ceae6a3)
