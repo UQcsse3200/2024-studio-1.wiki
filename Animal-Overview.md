@@ -24,4 +24,4 @@ Animals interact with core game systems such as AI, Physics, Animation, and Comb
 
 ---
 
-[⬅ Back to Home](..)
+[⬅ Back to Home](../wiki)
