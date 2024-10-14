@@ -47,3 +47,7 @@ Animals have a variety of tasks that can be active. For a detailed overview of a
 
 ## UML Diagram
 ![UML_Movements](https://github.com/user-attachments/assets/d1170ae3-832d-4c6b-8429-3c7cea40c58b)
+
+---
+
+[⬅ Back to Animal Overview](Animal-Overview)
