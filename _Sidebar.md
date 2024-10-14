@@ -29,7 +29,7 @@
   * [Overview](Animal-Overview)
   * [Animal Types](Animal-Types)
   * [Animal Animation System](Animal-Animations)
-  * [Animal Health Management](Animal-Health-Management)
+  * [Animal Health System](Animal-Health-System)
   * [Animal Attack System](Animal-Attack-System)
   * [Attack Effects](Attack-Effects)
   * [AI Task System](AI-Task-System)
