@@ -16,6 +16,8 @@ The `NPCConfig` class defines the structure of an NPC's configuration. Each NPC 
 - `strength`: The NPC's strength level.
 - `isBoss`: A boolean indicating if the NPC is a boss. Is false if not specified in the JSON file.
 - `isDirectional`: A boolean indicating if the NPC uses directional movement.
+- `isScaled`: A boolean indication if the NPC is scaled to a different size on creation.
+- `scale`: A list containing a floats for scaling `x` and `y`.
 - `tasks`: A set of task configurations for the NPC, detailing the actions the NPC can perform (e.g., wander, chase, charge).
 - `attacks`: A set of attack configurations, defining the types of attacks the NPC can use (e.g., melee, ranged, AOE).
 - `animations`: An array of animations, defining the visual representation of the NPC's actions (e.g., idle, walk, attack).
@@ -42,6 +44,7 @@ The `TaskConfig` class defines the set of tasks that an NPC can perform. Tasks r
 - **RunAwayTaskConfig**: Configures running away behavior based on NPC health and distance from the player.
 - **RangeAttackTaskConfig**: Defines ranged attack parameters, such as attack range, number of attacks, and cooldown.
 - **AOEAttackTaskConfig**: Configures AOE (Area of Effect) attacks with parameters for preparation time, range, and cooldown.
+- **BulletStormTaskConfig**: Configures bullet storm attacks with a single parameter for duration.
 
 # AttackConfig.java
 
@@ -53,7 +56,7 @@ The `AttackConfig` class defines the attack capabilities of an NPC, including me
 - **RangeAttack**: Defines ranged attack parameters including `range`, `rate`, and attack type (e.g., projectile).
 - **AOEAttack**: Configures area of effect attacks with parameters such as `range`, `rate`, and `effects`.
 
-## EffectConfig
+# EffectConfig
 
 Each attack can optionally have one or more effects defined by the `EffectConfig` class. These effects include properties such as:
 - `type`: The type of effect (e.g., knockback, stun, poison).
