@@ -4,7 +4,7 @@ This page outlines the structure and configuration of NPC entities within the ga
 
 # NPCConfigs.java
 
-The `NPCConfigs` class loads all NPC configurations from a JSON file and maps each NPC's string name to its corresponding configuration. This allows the game to dynamically create NPCs using these configurations.
+The `NPCConfigs` class loads all NPC configurations from the `NPCs.json` file and maps each NPC's string name to its corresponding configuration. This allows the game to dynamically create NPCs using these configurations.
 
 ## NPCConfig
 
