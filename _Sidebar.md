@@ -27,7 +27,7 @@
   <summary>Animals</summary>
 
   * [Overview](Animal-Overview)
-  * [Animal Types](Types-of-Animals)
+  * [Animal Types](Animal-Types)
   * [Animal Animation System](Animal-Animations)
   * [Animal Attack System](Animal-Attack-System)
   * [AI Task System](AI-Task-System)
