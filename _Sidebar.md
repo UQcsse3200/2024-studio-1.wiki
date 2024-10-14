@@ -35,7 +35,7 @@
   * [Tasks](Animal-Tasks)
   * [Pet System](Pets)
   * [Boss Room Dialogue System](Boss-Room-Dialogue-System)
-  * [Animal Statistics and Behaviour](Animal-Statistics-and-NPC-Behavior)
+  * [Animal Health Management](Animal-Health-Management)
   * [NPC Configuration](NPC-Configuration)
   * [Test Plan](Animal-Testing)
 </details>
