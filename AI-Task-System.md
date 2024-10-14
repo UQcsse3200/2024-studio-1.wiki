@@ -42,9 +42,8 @@ The `AITaskComponent` uses the following logic to select and execute tasks:
 3. **Task Switching**: If the desired task is different from the current task, it stops the current task and starts the new one.
 4. **Task Execution**: The current task's `update()` method is called on each update cycle.
 
+# Tasks
+Animals have a variety of tasks that can be active. For a detailed overview of all tasks available, refer to the [Animal Tasks](Animal-Task) page.
+
 # UML Diagram
 ![UML_Movements](https://github.com/user-attachments/assets/d1170ae3-832d-4c6b-8429-3c7cea40c58b)
-
-# Conclusion
-
-The AI task system provides a flexible and dynamic way to control NPC behaviours. By utilizing priorities and task interfaces, we can create complex AI behaviours that respond to the game's state.
