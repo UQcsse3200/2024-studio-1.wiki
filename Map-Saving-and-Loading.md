@@ -77,7 +77,7 @@ shopRoomItems: [
 	item:reroll:buyable
 	item:targetdummy:buyable
 ]
-currentLevel: 2
+currentLevel: 0
 currentRoom: 2_1
 seed: seed
 mapSize: 40
@@ -86,12 +86,11 @@ mapSize: 40
 
 ## Steps to check Loading 
 1) Start up the game and click the load button:
-![image](https://github.com/user-attachments/assets/4f67016e-b8ff-4b0e-a7fc-45c7028a95ef)
+![image](https://github.com/user-attachments/assets/38f24098-cf1f-464c-9ddb-e10b80f88de3)
 
-2) This should load up both the MapSave.json and PlayerLocationSave.json and the player will be inside the completed room that was saved as the current room number when saved (0_-2), like so:
+2) This should load up MapSave.json and the player will be inside the completed room that was saved as the current room number when saved (2_1), like so:
 
-![image](https://github.com/user-attachments/assets/01ce8270-564b-4aca-98dd-fa19ca4a51d0)
-
+![image](https://github.com/user-attachments/assets/c6a2681a-222b-4e72-87dc-a9ee09c097b5)
 
 ---
 # Behind the Scenes
