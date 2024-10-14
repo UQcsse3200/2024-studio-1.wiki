@@ -15,6 +15,7 @@ The behaviour and characteristics of each animal are defined in the `NPCs.json` 
 - **Animations**: [Animal Animations](Animal-Animations)
 - **Health Management**: [Animal Health System](Animal-Health-System)
 - **Boss System**: [Boss Room Dialogue System](Boss-Room-Dialogue-System)
+- **Pet System**: [Pet System](Pets)
 
 For specific animal types, refer to the [Animal Types](Animal-Types) page.
 
