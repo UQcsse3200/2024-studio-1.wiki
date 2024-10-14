@@ -2,7 +2,7 @@ Pets are friendly animals that assist the player by engaging in combat with host
 ## Behavior Overview
 
 Initially, pets may act unpredictably. If no enemies are nearby, they may become aggressive toward the player. However, once hostile animals are present, pets quickly recognize the player as an ally and focus their aggression on those enemies. This loyalty is also reestablished when moving into new rooms if enemies are detected.
-# Combat and Task Priority
+## Combat and Task Priority
 
 ### Pets rely on a set of tasks to determine their behavior:
 Attack Enemies: This is the highest priority when pets detect hostile animals nearby. They immediately switch to engage and protect the player.
