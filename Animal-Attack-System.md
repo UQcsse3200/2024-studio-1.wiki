@@ -1,7 +1,7 @@
-# Overview
+## Overview
 Animal attacks are a core component of enemy behaviour in the game, providing unique challenges to players. Each animal can perform specific attacks, defined by their range, rate, and effects. The attack system is designed to be highly configurable, allowing for varied combat encounters that are tailored to each animal type.
 
-# Attack Components
+## Attack Components
 Animal attacks are managed through AttackComponent classes, which handle the logic for executing attacks when certain conditions are met (e.g., proximity to the player). The architecture includes:
 
 - **AttackBehaviour Interface**: Defines the key methods `performAttack`, `applyEffects`, and `canAttack`, ensuring consistency across different attack types.
@@ -12,12 +12,12 @@ Animal attacks are managed through AttackComponent classes, which handle the log
 - **AOEAttackComponent**: Extends `AttackComponent`, managing Area of Effect attacks. This component introduces a preparation phase before the actual attack, allowing for visual cues or strategic positioning. It defines an AOE radius and can affect multiple targets within that area. The component supports both instant AOE attacks and delayed attacks with a preparation time. Is activated within `JumpTask` and `AOEAttackTask`.
 
 
-## Effects
+### Effects
 Attack effects are additional actions triggered by attacks, including knockback, poison, or stun. These effects can be applied to the target to enhance the complexity and strategy of combat. 
 
 For detailed information about effects, refer to the [Attack Effects](Attack-Effects) page.
 
-# Configuration
+## Configuration
 Animal attacks are configured in the `NPCs.json` file, where parameters for each animal's attack component can be changed. Example configuration for a dragon is shown below. Further explanation can be found within [NPC Configuration](https://github.com/UQcsse3200/2024-studio-1/wiki/NPC-Configuration).
 
 ```json
@@ -51,7 +51,7 @@ Animal attacks are configured in the `NPCs.json` file, where parameters for each
 
 This dragon has a melee attack when the target is within a range of 1, and attacks 0.5 times per second, applying knockback on each hit. Its ranged attack shoots at a target within a range of 10, shooting twice per second and applying a stun effect for 0.5 seconds to the target when hit.
 
-# Attack Execution
+## Attack Execution
 1. **Initialisation**: The attack component(s) are added to the animal entity during its creation in the NPCFactory taking parameters from the configuration file.
 2. **Behaviour Check**: During each update cycle, the component checks if the animal can attack (by default this is if the target is in a given range) and whether the cooldown period has passed.
 3. **Performing Attack**: If the conditions are met, the component executes the `performAttack` method, with triggers an attack and with any associated effects. Attack animations are also triggered to provide visual feedback to the player.
