@@ -1,6 +1,6 @@
 ## Description
 
-The Animal Statistics feature in our game provides a comprehensive system for managing Non-Player Character (NPC) health, death animations, and health bar visualization. This system enhances the game's visual feedback and contributes to a more immersive player experience.
+The Animal Health System in our game provides a comprehensive system for managing Non-Player Character (NPC) health, death animations, and health bar visualisation. This system enhances the game's visual feedback and contributes to a more immersive player experience.
 
 ## Components
 
