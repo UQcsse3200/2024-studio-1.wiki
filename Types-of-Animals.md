@@ -9,21 +9,15 @@ While weak individually, rats can swarm the player in groups, overwhelming them 
 ### Bats:
 Higher in mobility than rats but with smaller damage output, these small animals can be one-shotted. They could be a challenge for our users to deal damage to bosses and other strong animals as they cancel out bullets.
 ### Bears:
-Powerful and heavily armored, Bears are immune to most ranged attacks, requiring the player to use melee weapons to defeat them.
-Bears have devastating close-range AOE damage that have a charge up time that can quickly deplete the player's health if they don't escape it’s attack range during the attack charge time 
-Their size and strength allow them to smash through certain environmental obstacles, opening up new pathways for the player to explore.
+A powerful animal with the highest health of any base animal. Bear like to charge at players quickly, applying a strong knockback and short stun effect to players hit.
 ### Snakes:
-Aggressive and relentless, snakes will chase down the player and attack with their powerful fangs.
-Some snakes may be trained to assist the facility staff, making them more intelligent and coordinated in their pursuit of the player.
-### Dinosaurs:
-Powerful and heavily armored, dinosaurs are immune to most ranged attacks, requiring the player to use melee weapons to defeat them.
-Gorillas have devastating close-range AOE damage that have a charge up time that can quickly deplete the player's health if they don't escape it’s attack range during the attack charge time 
-Their size and strength allow them to smash through certain environmental obstacles, opening up new pathways for the player to explore.
-### Crocodiles:
-Stationary and if player gets too close then it one shot bites 
-Crocodiles are resilient to most melee attacks, requiring the player to use ranged weapons or specific tactics to effectively take them down.
+Aggressive and relentless, snakes will slowly chase down the player then leap at blazing speeds once close enough, inflicting the player with a punishing poison effect.
 ### Dogs:
 Dogs are characterised by their fast charges towards the player and relentless pursuit. While not engaged with the player, they wander around a point at a regular speed, while watching for any player that gets too close. They have medium health and damage.
+### Minotaur:
+A large, high health animal that poses a huge threat with its large melee attack range.
+### Dinosaurs:
+A speedy large animal, that requires many hits to be taken down.
 ### Dragon:
 Dragons wander around the map and shoot fire projectiles whenever the player gets in the attack range. Getting too close will make it chase you.
 
