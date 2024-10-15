@@ -19,6 +19,8 @@ The `CombatStatsComponent` is the core component that manages the health and com
 
 The `NPCDeathHandler` component manages the death process for NPCs.
 
+![WhatsAppVideo2024-10-15at12 29 33_d905d613-ezgif com-crop (1)](https://github.com/user-attachments/assets/cfd5024f-81f2-45fa-a2c8-afb688d817be)
+
 #### Key Features:
 - Plays a death animation when the NPC's health reaches zero
 - Disables physics, AI, hitbox, and collider components upon death
@@ -28,6 +30,8 @@ The `NPCDeathHandler` component manages the death process for NPCs.
 ### 3. NPCHealthBarComponent
 
 The `NPCHealthBarComponent` renders a visual health bar above NPCs.
+
+![WhatsAppVideo2024-10-15at12 29 33_d905d613-ezgif com-crop](https://github.com/user-attachments/assets/b494f5f1-81aa-4e11-92a4-62b800d0103d)
 
 #### Key Features:
 - Displays current health as a percentage of maximum health
