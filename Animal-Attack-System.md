@@ -57,6 +57,91 @@ This dragon has a melee attack when the target is within a range of 1, and attac
 3. **Performing Attack**: If the conditions are met, the component executes the `performAttack` method, with triggers an attack and with any associated effects. Attack animations are also triggered to provide visual feedback to the player.
 4. **Cooldown Management**: After an attack is performed, the component resets its cooldown timer to prevent immediate subsequent attacks.
 
+## Class Diagram
+
+```mermaid
+classDiagram
+    class AttackComponent {
+        -target: Entity
+        -attackRange: float
+        -attackCooldown: float
+        -timeSinceLastAttack: float
+        -combatStats: CombatStatsComponent
+        +performAttack()
+        +canAttack(attacker: Entity, target: Entity): boolean
+        +enableForNumAttacks(numberOfAttacks: int)
+    }
+    class MeleeAttackComponent {
+        +performAttack()
+    }
+    class RangeAttackComponent {
+        -projectileNames: String[]
+        +performAttack()
+        +shoot(direction: Vector2)
+    }
+    class AOEAttackComponent {
+        -origin: Vector2
+        +performAttack()
+    }
+
+    AttackComponent <|-- MeleeAttackComponent
+    AttackComponent <|-- RangeAttackComponent
+    AttackComponent <|-- AOEAttackComponent
+```
+
+## Sequence Diagram
+
+### Part 1: Update and Attack Check
+```mermaid
+sequenceDiagram
+    participant Game Loop
+    participant AttackComponent
+
+    Game Loop->>AttackComponent: update()
+    AttackComponent->>AttackComponent: canAttack(entity, target)
+    alt Can Attack
+        AttackComponent->>AttackComponent: performAttack()
+    end
+```
+
+### Part 2: Melee Attack Execution
+```mermaid
+sequenceDiagram
+    participant MeleeAttackComponent
+    participant TargetEntity
+    participant EffectComponent
+
+    MeleeAttackComponent->>TargetEntity: hit(damage)
+    MeleeAttackComponent->>EffectComponent: addEffect(effect)
+    MeleeAttackComponent->>MeleeAttackComponent: resetCooldown()
+```
+
+### Part 3: Range Attack Execution
+```mermaid
+sequenceDiagram
+    participant RangeAttackComponent
+    participant ProjectileFactory
+    participant GameArea
+
+    RangeAttackComponent->>ProjectileFactory: create(projectile)
+    ProjectileFactory-->>RangeAttackComponent: projectile
+    RangeAttackComponent->>GameArea: spawnEntityAt(projectile, position)
+    RangeAttackComponent->>RangeAttackComponent: resetCooldown()
+```
+
+### Part 4: AOE Attack Execution
+```mermaid
+sequenceDiagram
+    participant AOEAttackComponent
+    participant TargetEntity
+    participant EffectComponent
+
+    AOEAttackComponent->>AOEAttackComponent: executeAOEAttack()
+    AOEAttackComponent->>TargetEntity: hit(damage)
+    AOEAttackComponent->>EffectComponent: addEffect(effect)
+    AOEAttackComponent->>AOEAttackComponent: resetCooldown()
+```
+
 ---
 
 [⬅ Back to Animal Overview](Animal-Overview)
