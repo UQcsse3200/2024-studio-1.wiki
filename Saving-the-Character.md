@@ -19,12 +19,23 @@ These components are designed with modularity and scalability in mind, allowing 
 This serves as a data model that encapsulates all necessary information about the player's state that needs to be saved. It includes attributes such as health, base attack, collected items and equipped weapons.
 
 **Key Attributes**:
+- `name`: Name of the player
+- `armour`: The amount of armour
+- `buff`: The amount of buff
+- `canCrit`: ability to crit
+- `critChance`: the amount of critChance
 - `health`: Represents the player's current health points.
 - `baseAttack`: Indicates the player's base attack strength.
 - `items`: An array containing specification of all items collected by the player.
 - `coins`: The amount of coins player has earned
+- `difficulty`: the difficult that game was being played in
+- `timeInvincible`: the amount of invincibility
 - `speed`: x and y coordinates for speed vector of player
 - `melee`: Specification of the currently equipped melee weapon.
+- `maxHealth`: The Mac health a player can have
+- `pets`: the name of the pets 
+- `textureFilename`: the texture filename
+- `textureAtlasFilename`: the texture atlas this player uses
 - `ranged`: Specification of the currently equipped ranged weapon.
 - `equipped`: Indicates the currently active weapon type (e.g. 'melee' or 'ranged')
 
@@ -104,17 +115,24 @@ Upon saving, the `player_save.json` file will contain structured data representi
 
 ```java
 {
-  "name": "default",
-  "health": 100,
-  "coins": 0,
-   speed: {
-    x: 3
-    y: 3 
-   }
-  "textureFilename": "images/player/player.png",
-  "textureAtlasFilename": "images/player/player.atlas",
-  "melee": "pickaxe",
-  "ranged": "shotgun"
+health: 60
+name: default
+items: [
+	item:medkit
+	item:medkit
+]
+speed: {
+	x: 3
+	y: 3
+}
+difficulty: EASY
+maxHealth: 100
+pets: []
+coins: 55
+melee: melee:knife
+ranged: ranged:shotgun
+textureFilename: images/player/player.png
+textureAtlasFilename: images/player/player.atlas
 }
 ```
 _(NOTE: as items and weapons are not fully implemented, this is based on initial assumptions formed from Collectible Interface)_
