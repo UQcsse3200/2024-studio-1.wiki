@@ -160,6 +160,10 @@ Key methods:
 - `showDialog(String newText)`: Initiates the display of a new dialogue.
 - `draw(SpriteBatch batch)`: Renders the dialogue box and text on the screen.
 
+### Visual on the Screen
+
+![boss-dialogue](https://github.com/user-attachments/assets/c79b7299-1801-4e7d-8e3e-042c211dd6d6)
+
 ## Implementation Details
 
 ### Health Monitoring
