@@ -66,6 +66,11 @@ Weapons are divided into two main categories:
 - **Fire Rate**: 0 (instant use)
 - **Icon Path**: `images/Weapons/Centered/Knife.png`
 
+&nbsp;&nbsp;&nbsp;&nbsp; ![output-onlinegiftools (3)](https://github.com/user-attachments/assets/947597db-7f28-4a5a-80b3-7e03872fb54a)
+
+
+
+
 #### 2. Axe
 - **Name**: Axe
 - **Damage**: 50
