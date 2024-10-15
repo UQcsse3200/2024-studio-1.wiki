@@ -105,6 +105,7 @@
   * [Weapon Overview](https://github.com/UQcsse3200/2024-studio-1/wiki/Weapons)
   * [Weapon Types](https://github.com/UQcsse3200/2024-studio-1/wiki/Weapon-Types)
   * [Weapon Structure](https://github.com/UQcsse3200/2024-studio-1/wiki/Weapon-Structure)
+  * [Weapon Stats Display](https://github.com/UQcsse3200/2024-studio-1/wiki/Weapon-Stats-Display)
   * [Testing Plan for Weapon Factory](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-Planning-for-Weapon-Factory)
   * [Testing Plan for Firing Controller Component](https://github.com/UQcsse3200/2024-studio-1/wiki/Test-Plan-for-FiringController)
   * [Testing Plan for Position Tracker Component](https://github.com/UQcsse3200/2024-studio-1/wiki/Testing-Plan-for-Position-Tracker)
