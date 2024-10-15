@@ -124,6 +124,37 @@ A closer look.
 
 ho88it has agreed for the public use of the pixel art. 
 
+## **Animal Projectiles**
+
+### Dragon
+Dragon projectile are from this file:
+images/npc/dragon/dragon.png
+
+![image](https://github.com/user-attachments/assets/95df864e-a97a-4226-8c5b-7f413e111839)
+![image](https://github.com/user-attachments/assets/6a08dc62-01cf-4d94-8547-f1160d4a04f2)
+![image](https://github.com/user-attachments/assets/7bedab67-0d8f-4c96-bfbf-be43c55fb425)
+![image](https://github.com/user-attachments/assets/86cd0e7f-ac4f-46d3-8814-94f1a6890a08)
+
+
+
+### Cthulhu and Kitsune
+All the projectile assets are from the following open-source website:
+[Free Effect and Bullet 16x16]https://bdragon1727.itch.io/free-effect-and-bullet-16x16)
+
+#### Cthulhu:
+
+![image](https://github.com/user-attachments/assets/1104cf64-c18b-41b2-8e31-ae53b1f80c8a)
+
+#### Kitsune:
+
+- Last phases:
+
+![image](https://github.com/user-attachments/assets/263e8f23-5cdf-40d2-83e8-73f762145b37)
+
+- Normal phases:
+
+![image](https://github.com/user-attachments/assets/18b89dd2-0256-469a-9f64-c4c2d15ffbe2)
+
 
 ### **Conclusion**
 
