@@ -134,6 +134,7 @@ Below is an example of how an NPC is configured in the JSON file:
       {"name": "death_right", "frameDuration": 0.2, "playMode": "NORMAL"}
     ]
   }
+  ...
 }
 ```
 
