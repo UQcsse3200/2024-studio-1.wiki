@@ -83,9 +83,9 @@ The ProjectileAnimationControllerTest class utilizes the JUnit 5 framework, inte
 
 ## Helper Methods:
 
--**Entity createProjectile()**
+-**`Entity createProjectile()`**
     - **Description**: Creates and returns a new projectile entity using the ProjectileFactory with a predefined configuration and initial position. This method simplifies the creation of projectile instances for testing.
 
--**ProjectileAnimationController getAnimationController(Entity projectile)**
+-**`ProjectileAnimationController getAnimationController(Entity projectile)`**
     - **Description**: Retrieves and returns the ProjectileAnimationController component from the specified projectile entity. This helper method provides a streamlined way to access the animation controller for testing purposes.
 
