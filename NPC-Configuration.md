@@ -49,6 +49,24 @@ The `TaskConfig` class defines the set of tasks that an NPC can perform. Tasks r
 - **BulletStormTaskConfig**: Configures bullet storm attacks with a single parameter for duration.
 - **SpreadRangeAttackTaskConfig**: Configures spread range attacks with parameters for activation ranges, number of attacks, and cooldown.
 
+### Task Configurations:
+- `wanderRadius`: The area within which the NPC moves randomly.
+- `waitTime`: The duration the NPC pauses between actions.
+- `wanderSpeed`: The speed at which the NPC moves while wandering.
+- `viewDistance`: The distance at which the NPC can detect the player.
+- `chaseDistance`: The distance within which the NPC actively chases the player.
+- `chaseSpeed`: The speed at which the NPC moves while chasing.
+- `maxTime`: The maximum duration the NPC will chase before reverting to other behaviors.
+- `activationRange`: The range within which a specific task (like charge or attack) is triggered.
+- `distanceMultiplier`: Adjusts the distance covered during specific tasks like charging.
+- `cooldown`: The cooldown period before a NPC can perform the same task again.
+- `preparationTime`: Time taken to prepare for a task like AOE attacks.
+- `jumpDuration`: Duration of jump actions.
+- `runSpeed`: Speed during run-away behaviours.
+- `stopDistance`: The distance at which the NPC stops running away.
+- `maxRunTime`: Maximum duration the NPC can run away.
+- `attackNum`: Number of projectiles or attacks performed in ranged tasks.
+
 ## AttackConfig.java
 
 The `AttackConfig` class defines the attack capabilities of an NPC, including melee, ranged, and AOE attacks. Each attack has its own configuration structure. If an attack is not specified in the JSON file, it will not be added to the entity on creation.
