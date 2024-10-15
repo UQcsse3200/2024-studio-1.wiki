@@ -14,6 +14,7 @@ This test plan outlines the testing strategy for Beast Breakout, a top-down dung
 - AttackComponent
 - MeleeAttackComponent
 - RangeAttackComponent
+- BossRangeAttackComponent
 
 ### AI Tasks
 - BulletStormTask
