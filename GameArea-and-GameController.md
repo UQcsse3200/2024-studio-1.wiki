@@ -14,6 +14,25 @@ The `GameController` class is responsible for managing complex operations relate
 * `minimapFactory`: A factory responsible for creating and updating the minimap for navigation.
 * `gameArea`: The game area injected into the controller, facilitating interactions with the game environment.
 
+### Public Functions
+* `create()`: Initializes the game area by loading assets and setting up the initial level and room.
+* `getPlayer()`: Returns the player entity.
+* `getCurrentRoom()`: Returns the room the player is currently in.
+* `getCurrentLevel()`: Returns the current level object.
+* `changeRooms(String roomKey)`: Changes the current room based on the specified room key.
+* `spawnCurrentRoom()`: Spawns the current room if it has not yet been spawned.
+* `changeLevel(int levelNumber)`: Updates the game to a new level based on the specified level number.
+
+## Usage
+```java
+LevelFactory levelFactory = new LevelFactory();
+Entity player = new Entity();
+GameArea gameArea = new GameArea(); // Dependency Injection
+GameController gameController = new GameController(gameArea, levelFactory, player, false, new MapLoadConfig());
+
+
+
+
 
 
 # GameArea Class
@@ -50,19 +69,3 @@ gameArea.setTerrain(terrain);
 Entity room = new Entity(); // Represents a room
 gameArea.spawnEntity(room);
 
-
-### Public Functions
-* `create()`: Initializes the game area by loading assets and setting up the initial level and room.
-* `getPlayer()`: Returns the player entity.
-* `getCurrentRoom()`: Returns the room the player is currently in.
-* `getCurrentLevel()`: Returns the current level object.
-* `changeRooms(String roomKey)`: Changes the current room based on the specified room key.
-* `spawnCurrentRoom()`: Spawns the current room if it has not yet been spawned.
-* `changeLevel(int levelNumber)`: Updates the game to a new level based on the specified level number.
-
-## Usage
-```java
-LevelFactory levelFactory = new LevelFactory();
-Entity player = new Entity();
-GameArea gameArea = new GameArea(); // Dependency Injection
-GameController gameController = new GameController(gameArea, levelFactory, player, false, new MapLoadConfig());
