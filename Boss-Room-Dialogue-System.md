@@ -241,23 +241,3 @@ void testDialogueTriggeredAt75PercentHealth() {
     );
 }
 ```
-
-## Future Improvements
-
-1. Implement more customized boss behaviors based on health thresholds (e.g., changing attack patterns).
-2. Add support for multiple phases in boss fights, each with unique dialogue and mechanics.
-3. Create a config file for easy adjustment of boss parameters (health thresholds, dialogue options, enemy types to spawn).
-4. Implement a boss defeat cinematic or special effect.
-5. Add localization support for dialogue to easily support multiple languages.
-
-## Contributing Guidelines
-
-When contributing to the Boss Room Dialogue System, please adhere to the following guidelines:
-
-1. Follow the existing code style and naming conventions.
-2. Add appropriate comments, especially for complex logic.
-3. Update this documentation if you make significant changes.
-4. Write unit tests for any new functionality.
-5. Use meaningful commit messages that clearly describe your changes.
-6. Create a new branch for each feature or bug fix.
-7. Submit a pull request for review before merging into the main branch.
