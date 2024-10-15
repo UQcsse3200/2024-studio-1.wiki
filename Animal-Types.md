@@ -61,4 +61,4 @@ This mystical nine-tailed fox blends ancient magic with modern weaponry. Master 
 The ultimate amalgamation of science and cosmic horror. Cthulhu wields an arsenal of eldritch abilities, from reality-warping charges to sanity-shredding bullet storms. Facing this abomination is the ultimate test of a player's skill and resolve.
 
 ---
-[⬅ Back to Creature Overview](Creature-Overview)
+[⬅ Back to Animal Overview](Animal-Overview)
