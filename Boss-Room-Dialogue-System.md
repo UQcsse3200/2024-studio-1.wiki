@@ -69,6 +69,33 @@ classDiagram
     DialogComponent --> NameComponent: uses
 ```
 
+## Sequence Diagram
+
+```mermaid
+sequenceDiagram
+    participant Player
+    participant BossHealthDialogueComponent
+    participant BossRoom
+    participant DialogComponent
+    participant AlertBoxService
+
+    Player->>BossHealthDialogueComponent: Damage Boss
+    BossHealthDialogueComponent->>BossHealthDialogueComponent: update()
+    alt Health threshold reached
+        BossHealthDialogueComponent->>BossHealthDialogueComponent: getRandomBossDialogue()
+        BossHealthDialogueComponent->>AlertBoxService: confirmDialogBox()
+        AlertBoxService->>DialogComponent: showDialog()
+        DialogComponent->>Player: Display Dialogue
+        alt 50% health threshold
+            BossHealthDialogueComponent->>BossRoom: spawnRandomAdditionalEnemies()
+            BossRoom->>BossRoom: getRandomPosition()
+            BossRoom->>Player: Spawn Additional Enemies
+        end
+    end
+    Player->>DialogComponent: Dismiss Dialogue
+    DialogComponent->>BossHealthDialogueComponent: Resume Game
+```
+
 ## Detailed Component Breakdown
 
 ### BossHealthDialogueComponent
