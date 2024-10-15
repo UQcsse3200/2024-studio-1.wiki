@@ -151,3 +151,7 @@ Entity createNPC(Entity player, int strength) {
 4. **Improved Health Bar Rendering**: The `NPCHealthBarComponent` now uses a more efficient rendering approach, improving performance for games with many NPCs.
 
 These changes have resulted in a more robust, performant, and visually appealing system for managing NPC health and providing feedback to the player. The revised architecture allows for easier expansion and maintenance of the Animal Health System, aligning well with our goals of creating an immersive and responsive game environment.
+
+---
+
+[⬅ Back to Animal Overview](Animal-Overview)
