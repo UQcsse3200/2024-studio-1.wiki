@@ -51,11 +51,7 @@ The minimap uses different tile sets for `Normalroom`,`boss room`,`Gamblingroom`
 
    <img src="https://github.com/user-attachments/assets/1dfd4d7b-52df-41fb-a205-b74960972c8e" alt="Boss Room" height="100" width="100" />
 
-3. Gambling room -
-
-   <img src="https://github.com/user-attachments/assets/30637b5a-e2e2-47da-81d3-a99b458f5175" alt="Gambling Room" height="100" width="100" />
-
-4. NPC Shop room -
+4. Shop room -
 
    <img src="https://github.com/user-attachments/assets/a2844b40-15fb-44ac-8e83-54cb532ef249" alt="NPC Shop Room" height="100" width="100" />
 
