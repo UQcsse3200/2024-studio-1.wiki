@@ -16,8 +16,10 @@ The `NPCConfig` class defines the structure of an NPC's configuration. Each NPC 
 - `strength`: The NPC's strength level.
 - `isBoss`: A boolean indicating if the NPC is a boss. Is false if not specified in the JSON file.
 - `isDirectional`: A boolean indicating if the NPC uses directional movement.
-- `isScaled`: A boolean indication if the NPC is scaled to a different size on creation.
-- `scale`: A list containing a floats for scaling `x` and `y`.
+- `isScaled`: A boolean indicating if the NPC is scaled to a different size on creation.
+- `scale`: A list containing floats for scaling `x` and `y`.
+- `variableDensity`: A boolean indicating if the NPC has variable density.
+- `density`: A float value representing the NPC's density (only used if `variableDensity` is true).
 - `tasks`: A set of task configurations for the NPC, detailing the actions the NPC can perform (e.g., wander, chase, charge).
 - `attacks`: A set of attack configurations, defining the types of attacks the NPC can use (e.g., melee, ranged, AOE).
 - `animations`: An array of animations, defining the visual representation of the NPC's actions (e.g., idle, walk, attack).
@@ -37,14 +39,15 @@ The `TaskConfig` class defines the set of tasks that an NPC can perform. Tasks r
 
 - **WanderTaskConfig**: Defines parameters for wandering behaviour, including `wanderRadius`, `waitTime`, and `wanderSpeed`.
 - **StraightWanderTaskConfig**: Defines the straight wandering parameter `wanderSpeed`.
-- **FollowTaskConfig**: Configures NPC following behavior, including `followRadius`, `waitTime`, and `followSpeed`.
-- **ChaseTaskConfig**: Defines NPC chasing behavior, with attributes such as `chaseSpeed`, `viewDistance`, and `chaseDistance`.
-- **ChargeTaskConfig**: Configures charging behavior, including activation ranges, speed, and cooldown time.
+- **FollowTaskConfig**: Configures NPC following behavior, including `followRadius`, `waitTime`, `followDistance`, and `followSpeed`.
+- **ChaseTaskConfig**: Defines NPC chasing behavior, with attributes such as `chaseSpeed`, `viewDistance`, `chaseDistance`, and `maxTime`.
+- **ChargeTaskConfig**: Configures charging behavior, including activation ranges, speed, cooldown time, and `distanceMultiplier`.
 - **JumpTaskConfig**: Defines the NPC's jumping behavior, with parameters such as `jumpDuration`, `cooldownTime`, and activation ranges.
 - **RunAwayTaskConfig**: Configures running away behavior based on NPC health and distance from the player.
 - **RangeAttackTaskConfig**: Defines ranged attack parameters, such as attack range, number of attacks, and cooldown.
 - **AOEAttackTaskConfig**: Configures AOE (Area of Effect) attacks with parameters for preparation time, range, and cooldown.
 - **BulletStormTaskConfig**: Configures bullet storm attacks with a single parameter for duration.
+- **SpreadRangeAttackTaskConfig**: Configures spread range attacks with parameters for activation ranges, number of attacks, and cooldown.
 
 ## AttackConfig.java
 
@@ -53,7 +56,7 @@ The `AttackConfig` class defines the attack capabilities of an NPC, including me
 ### Attack Types and Configurations
 
 - **MeleeAttack**: Configures melee attack properties such as `range`, `rate`, and possible `effects` (e.g., knockback, poison).
-- **RangeAttack**: Defines ranged attack parameters including `range`, `rate`, and attack type (e.g., projectile).
+- **RangeAttack**: Defines ranged attack parameters including `range`, `rate`, and attack type.
 - **AOEAttack**: Configures area of effect attacks with parameters such as `range`, `rate`, and `effects`.
 
 ## EffectConfig
@@ -70,56 +73,71 @@ Below is an example of how an NPC is configured in the JSON file:
 
 ```json
 {
-  "rat": {
-    "health": 100,
-    "strength": 3,
-    "baseAttack": 10,
+  "bear": {
+    "strength": 6,
+    "health": 600,
+    "baseAttack": 35,
+    "isDirectional": true,
+    "variableDensity": true,
+    "density": 2,
     "isScaled": true,
     "scale": {
-        "x": 0.75,
-        "y": 0.75
+        "x": 1.5,
+        "y": 1.5
     },
     "tasks": {
-      "straightWander": {
-        "wanderSpeed": 2
+      "wander": {
+        "wanderRadius": 3,
+        "waitTime": 2,
+        "wanderSpeed": 0.5
       },
       "chase": {
-        "viewDistance": 4,
-        "chaseDistance": 5,
-        "chaseSpeed": 2
+        "chaseSpeed": 1.5,
+        "viewDistance": 5,
+        "chaseDistance": 5.5
       },
       "charge": {
-        "activationMinRange": 1,
-        "activationMaxRange": 2,
-        "chaseSpeed": 3,
-        "waitTime": 0.2
+        "activationMinRange": 4,
+        "activationMaxRange": 5,
+        "distanceMultiplier": 1.2,
+        "chaseSpeed": 4,
+        "waitTime": 1.5,
+        "cooldownTime": 5
       }
     },
     "attacks": {
       "melee": {
-        "range": 1.2,
-        "rate": 2
+        "range": 1.7,
+        "rate": 1,
         "effects": [
           {
-            "type": "POISON",
-            "duration": 3,
-            "damagePerSecond": 3
+            "type": "KNOCKBACK",
+            "force": 3
+          },
+          {
+            "type": "STUN",
+            "duration": 1
           }
         ]
       }
     },
     "animations": [
-      {"name": "idle", "frameDuration": 0.1, "playMode": "LOOP"},
-      {"name": "gesture", "frameDuration": 0.1, "playMode": "LOOP"},
-      {"name": "walk", "frameDuration": 0.1, "playMode": "LOOP"},
-      {"name": "attack", "frameDuration": 0.1, "playMode": "NORMAL"},
-      {"name": "death", "frameDuration": 0.1, "playMode": "NORMAL"}
+      {"name": "idle_left", "frameDuration": 0.2, "playMode": "LOOP"},
+      {"name": "idle_right", "frameDuration": 0.2, "playMode": "LOOP"},
+      {"name": "walk_left", "frameDuration": 0.2, "playMode": "LOOP"},
+      {"name": "walk_right", "frameDuration": 0.2, "playMode": "LOOP"},
+      {"name": "run_left", "frameDuration": 0.1, "playMode": "LOOP"},
+      {"name": "run_right", "frameDuration": 0.1, "playMode": "LOOP"},
+      {"name": "attack_left", "frameDuration": 0.2, "playMode": "NORMAL"},
+      {"name": "attack_right", "frameDuration": 0.2, "playMode": "NORMAL"},
+      {"name": "death_left", "frameDuration": 0.2, "playMode": "NORMAL"},
+      {"name": "death_right", "frameDuration": 0.2, "playMode": "NORMAL"}
     ]
   }
 }
 ```
-This configuration defines an NPC named “rat” with health, strength, attack, tasks, and animations.
 
+This configuration defines an NPC named "bear" with health, strength, attack, tasks, and animations, as well as density and scaling properties.
 ---
 
 [⬅ Back to Animal Overview](Animal-Overview)
