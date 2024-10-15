@@ -129,7 +129,20 @@ sequenceDiagram
     RangeAttackComponent->>RangeAttackComponent: resetCooldown()
 ```
 
-### Part 4: AOE Attack Execution
+### Part 4: Boss Range Attack (Bullet Storm) Execution
+```mermaid
+sequenceDiagram
+    participant BossRangeAttackComponent
+    participant ProjectileFactory
+    participant GameArea
+
+    BossRangeAttackComponent->>ProjectileFactory: create(projectile)
+    ProjectileFactory-->>BossRangeAttackComponent: projectile
+    BossRangeAttackComponent->>GameArea: spawnEntityAt(projectile, position)
+    BossRangeAttackComponent->>BossRangeAttackComponent: resetCooldown()
+```
+
+### Part 5: AOE Attack Execution
 ```mermaid
 sequenceDiagram
     participant AOEAttackComponent
