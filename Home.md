@@ -17,7 +17,7 @@ This wiki contains information about the game design, features, and engine. Use 
 ### Game Features
 - Animals
   - [Overview](Animal-Overview)
-  - [Types](Animal-Types)
+  - [Animal Types](Animal-Types)
   - [Health System](Animal-Health-System)
   - [Animation System](Animal-Animations)
   - [Attack System](Animal-Attack-System)
