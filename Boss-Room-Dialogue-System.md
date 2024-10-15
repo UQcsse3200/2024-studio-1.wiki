@@ -245,3 +245,7 @@ void testDialogueTriggeredAt75PercentHealth() {
     );
 }
 ```
+
+---
+
+[⬅ Back to Animal Overview](Animal-Overview)
