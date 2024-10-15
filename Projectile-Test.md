@@ -65,3 +65,27 @@ The `ProjectileActionsTest` class uses JUnit 5 and Mockito to create a controlle
 - **Entity createProjectile(Vector2 direction)**
     - **Description**: A utility method that creates and returns a new projectile entity using the `ProjectileFactory` with the specified direction. The projectile is configured and initialized before being returned.
 
+
+## ProjectileAnimationControllerTest
+
+The ProjectileAnimationControllerTest class is a unit test designed to validate the behavior of the ProjectileAnimationController. It ensures that the animation controller can be created and operates without throwing exceptions, laying the groundwork for more comprehensive animation tests in future scenarios.
+
+### Class Description
+The ProjectileAnimationControllerTest class utilizes the JUnit 5 framework, integrating with the game's service architecture to establish a controlled testing environment. It verifies that the animation controller can be instantiated and that the create() method functions as expected without exceptions.
+
+### Key Methods:
+
+- **@BeforeEach void beforeEach()**
+    - **Description**: Sets up the necessary game services, including Resource, Physics, and Entity Services, prior to executing each test. It registers these services with the ServiceLocator, ensuring that the testing environment is correctly configured. A projectile entity is created using the ProjectileFactory, and the associated ProjectileAnimationController is retrieved for testing.
+
+- **@Test void testCreate()**
+    - **Description**: Tests the create() method of the ProjectileAnimationController. This test verifies that the method executes without throwing any exceptions, ensuring that the controller can initialize properly.
+
+## Helper Methods:
+
+-**Entity createProjectile()**
+    - **Description**: Creates and returns a new projectile entity using the ProjectileFactory with a predefined configuration and initial position. This method simplifies the creation of projectile instances for testing.
+
+-**ProjectileAnimationController getAnimationController(Entity projectile)**
+    - **Description**: Retrieves and returns the ProjectileAnimationController component from the specified projectile entity. This helper method provides a streamlined way to access the animation controller for testing purposes.
+
