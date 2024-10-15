@@ -75,7 +75,72 @@ The `setUp()` method initializes key components before each test case, ensuring 
    - **Setup:** 
      - Multiple items (Energy bar, Food) are added to the inventory.
    - **Expected Outcome:** 
-     - items array contains two elements: ["Energy bar", "Food"].
+     - items array contains two elements: ["Energy bar", "Food”].
+
+## 8. **Test Case 3: Saving Player Coins**
+   - **Objective**: Validate that the `PlayerConfigGenerator` correctly saves the player's coins.
+   - **Setup**: Player is assigned 10 coins.
+   - **Expected Outcome**:
+     - `coins` is 10.
+
+## 9. **Test Case 4: Saving Player Speed**
+   - **Objective**: Validate that the `PlayerConfigGenerator` correctly saves the player's speed.
+   - **Setup**: Player's speed is set to `Vector2(5f, 5f)`.
+   - **Expected Outcome**:
+     - `speed` is `Vector2(5f, 5f)`.
+
+## 10. **Test Case 8: Player with No Inventory Items**
+   - **Objective**: Ensure that the items array remains empty if the player has not collected any items.
+   - **Setup**: Player has no items in their inventory.
+   - **Expected Outcome**: 
+     - `items.length` is 0.
+
+## 11. **Test Case 11: Player's Max Health**
+   - **Objective**: Validate that the player's max health is saved correctly.
+   - **Setup**: Player's max health is set to 120.
+   - **Expected Outcome**:
+     - `maxHealth` is 120.
+
+## 12. **Test Case 12: Saving Armor and Buffs**
+   - **Objective**: Ensure that player's armor and buffs are saved correctly.
+   - **Setup**: Player picks up an armor item and a damage buff.
+   - **Expected Outcome**:
+     - `armor` is 20.
+     - `buff` is 15.0f.
+
+## 13. **Test Case 13: Saving Critical Stats**
+   - **Objective**: Ensure that the player's critical stats are saved correctly.
+   - **Setup**: Player has a critical chance of 5% and is able to perform critical hits.
+   - **Expected Outcome**:
+     - `critChance` is 5%.
+     - `canCrit` is `true`.
+
+## 14. **Test Case 14: Saving Pets**
+   - **Objective**: Validate that the player's pets are saved correctly.
+   - **Setup**: Player collects a pet ("dragon").
+   - **Expected Outcome**:
+     - `pets[0]` is "pet:dragon".
+     - `pets.length` is 1.
+
+## 15. **Test Case 15: Multiple Pets**
+   - **Objective**: Ensure that multiple pets are saved correctly.
+   - **Setup**: Player collects two pets ("Dragon", "Wolf").
+   - **Expected Outcome**:
+     - `pets` array contains "Dragon", "Wolf".
+     - `pets.length` is 2.
+
+## 16. **Test Case 16: Player with No Coins**
+   - **Objective**: Ensure that player's coin count is saved correctly when the player has no coins.
+   - **Setup**: Player has 0 coins.
+   - **Expected Outcome**:
+     - `coins` is 0.
+
+## 17. **Test Case 17: Player with Empty Inventory and No Pets**
+   - **Objective**: Validate that the `PlayerConfigGenerator` correctly saves a player with no items or pets.
+   - **Setup**: Player has no items and no pets.
+   - **Expected Outcome**:
+     - `items.length` is 0.
+     - `pets.length` is 0.
 
 # Execution
 Tests were be executed using the JUnit framework within the development environment, ensuring that each test case passes independently, confirming the integrity and correctness of the `PlayerConfigGenerator` class.
