@@ -124,22 +124,3 @@ This item is currently only tested manually.
 <img width="350" alt="image" src="https://github.com/user-attachments/assets/54b5ba6a-a76f-43f6-a91e-592d7fc6d196">
 
 
-
-## Methods for Player Interaction upon collision with the item 
-
-* Implementing Pickup Action on Collision using onCollisionStart() in the ItemPickupComponent
-
-<img width="624" alt="Screenshot 2024-08-28 at 12 04 37 am" src="https://github.com/user-attachments/assets/af00d05f-29ed-41cb-b06e-5e41df655f3f">
-
-
-## Removing the Item upon Player Contact:  
-
-* In ItemPickupComponent.java, markEntityForRemoval()
-
-<img width="583" alt="Screenshot 2024-08-28 at 12 06 31 am" src="https://github.com/user-attachments/assets/49b80f79-8795-49ef-88b2-7706e5ce5720">
-
-* In EntityService.java, markEntityForRemoval() , update() , disposedMarkedUpdates() , dispose() methods to dispose of the marked entities.
-
-<img width="624" alt="Screenshot 2024-08-28 at 12 15 54 am" src="https://github.com/user-attachments/assets/28577432-3003-4388-863e-4d9a227b50b2">
-
-<img width="394" alt="Screenshot 2024-08-28 at 12 16 09 am" src="https://github.com/user-attachments/assets/ef6e22be-0731-4a89-9dac-4a02ee8fa7cb">
