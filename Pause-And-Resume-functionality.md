@@ -13,7 +13,7 @@ The "resume" button and the resume functionality can be found in the pause menu.
 
 ## UML
 
-![pause wiki](https://github.com/UQcsse3200/2024-studio-1/blob/main/assets/wiki/pause_wiki.png?raw=true)
+![pause wiki](https://github.com/UQcsse3200/2024-studio-1/raw/main/assets/wiki/pause_wiki.png)
 
 ## **Technical Information**
 The updated render function inside MainGameScreen.java is used to call renderer.render() method based on value of the isPaused variable
