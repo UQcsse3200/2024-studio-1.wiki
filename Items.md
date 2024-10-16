@@ -5,9 +5,9 @@ Items appear throughout the level and can be picked up by the player. To pick up
 # Creating an item entity
 
 To create an item entity, use the createCollectibleEntity(String specification) method from the CollectibleFactory. Pass the specific item details as a unique string. Some example specifications include:
-`buff:energydrink:Low`
-`buff:energydrink:Medium`
-`buff:energydrink:High`
+`buff:energydrink:low`
+`buff:energydrink:medium`
+`buff:energydrink:high`
 `item:shieldpotion`
 `item:bandage`
 `item:medkit`
