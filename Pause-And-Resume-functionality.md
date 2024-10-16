@@ -13,7 +13,7 @@ The "resume" button and the resume functionality can be found in the pause menu.
 
 ## UML
 
-![WhatsApp Image 2024-09-11 at 10 08 38](https://github.com/user-attachments/assets/c932fdeb-7974-4ba0-a7d0-7d2d8b039f77)
+![pause wiki](https://github.com/UQcsse3200/2024-studio-1/blob/main/assets/wiki/pause_wiki.png)
 
 ## **Technical Information**
 The updated render function inside MainGameScreen.java is used to call renderer.render() method based on value of the isPaused variable
@@ -32,10 +32,9 @@ public void render(float delta) {
         renderer.render();
     }
 ```
-
-Created pauseGame and unpause function in MainGameExitDisplay.java. Assign the isPaused value based on the function being called.
+Created pauseGame, unpause & saveGame function in MainGameExitDisplay.java. Assign the isPaused value based on the function being called.
 ```
-public void pauseGame() {
+  public void pauseGame() {
     MainGameScreen.isPaused = true;
     stage.addActor(pauseTable);
     table.remove();
@@ -45,11 +44,25 @@ public void pauseGame() {
     pauseTable.remove();
     stage.addActor(table);
   }
+  public void saveGame() {
+    Array<EntityCoordinates> entities = new Array<>();
+    for (Entity entity : ServiceLocator.getEntityService().getEntities()) {
+      if (entity.getName().equals("Main Player")) {
+        player = entity;
+        SavePlayerService savePlayerService = new SavePlayerService();
+        savePlayerService.savePlayerState(player);
+        //triggers to save map data and player location, listeners in MainGameArea
+        player.getEvents().trigger("saveMapData");
+        logger.info("Saved Successfully");
+      }
+    }
+  }
+
 ```
-Added an listener to pause button and it will be triggered pauseGame() function and Added an listener to resume button and it will be triggered unpause()
+Added listeners to pause button and they will trigger pauseGame(), unpause() & saveGame() respectively
 in MainGameExitDisplay.java file.
 ```
-pauseBtn.addListener(
+    pauseBtn.addListener(
       new ChangeListener() {
         @Override
         public void changed(ChangeEvent changeEvent, Actor actor) {
@@ -63,11 +76,36 @@ pauseBtn.addListener(
              unpause();
           }
       });
+    saveBtn.addListener(
+            new ChangeListener() {
+              @Override
+              public void changed(ChangeEvent changeEvent, Actor actor) {
+                logger.info("Save button clicked");
+                Label saveLabel = new Label("Game saved!", skin);
+                pauseTable.add(saveLabel).padTop(BTN_SPACING);
+                pauseTable.row();
+                saveGame();
+              }});
 
 ```
-![pause_wiki](https://github.com/user-attachments/assets/13b34546-eed5-42c0-9e3e-dba1c3fe4b1e)
-
-![pause_wiki]
-
-
-
+Added listeners to pause button and they will trigger onRestart() & onExit()
+in MainGameActions.java file respectively.
+```
+    restartBtn.addListener(
+            new ChangeListener() {
+              @Override
+              public void changed(ChangeEvent changeEvent, Actor actor) {
+                unpause();
+                logger.debug("Restart button clicked");
+                entity.getEvents().trigger("restart");
+              }
+            });
+    exitBtn.addListener(
+            new ChangeListener() {
+              @Override
+              public void changed(ChangeEvent changeEvent, Actor actor) {
+                unpause();
+                logger.debug("Exit button clicked");
+                entity.getEvents().trigger("exit");
+              }
+            });
