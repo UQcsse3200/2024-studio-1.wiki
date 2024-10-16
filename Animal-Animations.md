@@ -49,7 +49,9 @@ root_directory = "Kitsune/"
 
 # Call the function to rename and move files
 rename_and_move_files_to_root(root_directory)
+```
 
+```python
 from PIL import Image, ImageFilter, ImageOps
 from os import listdir
 from os.path import isfile, join
