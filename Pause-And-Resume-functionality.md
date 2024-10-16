@@ -65,7 +65,7 @@ pauseBtn.addListener(
       });
 
 
-![pause_wiki](https://github.com/user-attachments/assets/808d41bf-8475-4eab-a69b-7f426087e7ff)
+![pause_wiki]
 
 
 
