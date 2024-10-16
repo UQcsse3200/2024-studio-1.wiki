@@ -9,6 +9,7 @@ This progress bar, represented by an energy drink icon, shows the player's curre
 3. Upon pickup, the `effect()` method of the EnergyDrink class is called, which calculates the new speed (in the form of a Vector2) and the new speed boost that the character has accumulated. The new speed boost accumulated is also calculated using the `getSpeedProgressBarProportion` of PlayerActions, which gets the new speed as a proportion of the base speed. 
 4. The event "updateSpeedPercentage" is triggered from the `effect()` method, passing in the new updated speed percentage and speed type of the energy drink.  
 5. As explained above, the `updateSpeedPercentageUI` method of the PlayerStatsDisplay class is called, which sets the value of the progress bar to the new updated speed percentage
-This process is similar with the damage buff UI, however, the event "updateDamageBuff" is triggered.
+## Damage buff UI element
+This process is similar to the above, however, the event "updateDamageBuff" is instead triggered.
 
 
