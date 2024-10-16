@@ -17,7 +17,7 @@ The Room System is a crucial component of our game's level design, responsible f
 - `TerrainFactory`: Provides terrain components.
 - `MainGameLevelFactory`: initialises a room factory to create main room instances and add it to a map of rooms and their keys
    and also creates a boss room instance. 
-- `MainGameArea` : uses methods in the 'RoomFactory' to spawn rooms and implement features in the room systems.  
+
 
 ## BaseRoom
 
