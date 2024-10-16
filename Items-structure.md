@@ -68,3 +68,11 @@ The sequence diagram are created using [https://plantuml.com/](https://plantuml.
 ## Shield Potion('apply()' method)
 
 ![image](https://github.com/user-attachments/assets/d5551e27-e265-45a2-978d-e49d649d0334)
+
+## Reroll ('apply()' method)
+
+<img width="383" alt="Screenshot 2024-10-16 at 11 03 23 am" src="https://github.com/user-attachments/assets/9e3916d6-e0bf-4b86-ab37-8f806a76ba7f">
+
+## Werewolf Fang ('effect()' method)
+
+<img width="529" alt="Screenshot 2024-10-16 at 11 04 47 am" src="https://github.com/user-attachments/assets/9109b765-ef67-406b-bcd9-6eb0b769b7c1">
