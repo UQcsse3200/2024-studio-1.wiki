@@ -105,6 +105,9 @@ Entity collectible = collectibleFactory.createCollectibleEntity("item:reroll")
 ### Testing
 This item is currently only tested manually. 
 
+### Sequence diagram
+
+
 
 ***
 
