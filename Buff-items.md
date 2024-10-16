@@ -77,7 +77,12 @@ Entity collectible = collectibleFactory.createCollectibleEntity("buff:tombstone"
 ### Important features
 
 **Effect of this item**: The `effect()` method in the Heart class increases the player's maximum health by a specified amount, up to a set limit. It also restores the player's current health to the new maximum value after the increase.
+
 ![Screenshot 2024-10-02 120631](https://github.com/user-attachments/assets/2e67b87b-e146-48f8-a8e4-864f28ae675a)
+
+### Testing
+This item is tested in `HeartTest.java`
+
 
 # Divine Potion item class usage and details
 
@@ -105,7 +110,8 @@ Entity collectible = collectibleFactory.createCollectibleEntity("buff:tombstone"
 
 ![image](https://github.com/user-attachments/assets/d53e05c0-d47c-447a-b0e6-842f6e2e53e8)
 
-
+### Testing
+This item is tested in `DivinePotionTest.java`
 
 
 
