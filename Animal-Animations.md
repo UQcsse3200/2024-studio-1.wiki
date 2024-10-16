@@ -89,7 +89,9 @@ These sheets can the be put into GdxTexture (copu one of the sheets and make it 
 This will then generate the spritesheets with correct naming 
 
 ![ezgif com-animated-gif-maker(1)](https://github.com/user-attachments/assets/0cf1f636-c311-403c-9043-50808eade923)
+![ezgif com-animated-gif-maker(2)](https://github.com/user-attachments/assets/d6c4d474-d9e1-4982-8f85-16f617c2b38c)
 
+Above shows the generated images from the process described above 
 #### Spritesheet found online 
 ![Attack](https://github.com/user-attachments/assets/26d5d44f-41f6-4ba6-addf-d627865bd816)
 
