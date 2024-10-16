@@ -9,7 +9,6 @@ The Room System is a crucial component of our game's level design, responsible f
 **Key Responsibilities**:
 - **Create Main Room**: Initialises a `MainRoom` with the specified NPC, collectible, and terrain factories, along with room connections and specifications.
 - **Create Boss Room**: Initialises a `BossRoom`, incorporating additional features such as special terrain and unique entities.
-- **Create Gamble Room**: Initialises a `GambleRoom `, incorporating additional features such as special terrain and unique entities and instantiation of the unique child class 
 - **Create Shop Room**: Initialises a `ShopRoom`, , incorporating additional features such as special terrain and unique entities and instantiation of the unique child class 
 
 **Dependencies**:
@@ -80,21 +79,6 @@ The Room System is a crucial component of our game's level design, responsible f
 - `animalSpecifications` and `itemSpecifications`: Lists detailing the types of animals and items present in the room.
 - `isRoomFresh`, `isBossRoom`, and `isRoomCompleted`: Flags that manage room state.
 
-## GambleRoom
-
-**Purpose**: The `GambleRoom` class extends `BaseRoom` to create special gambling rooms. These rooms feature a unique item that allows the player to interact with it to gamble their gold.
-
-**Key Responsibilities**:
-- **Initialize Specifications**: Configures the unique item for gambling.
-
-
-**Dependencies**:
-- Inherits from `BaseRoom`.
-- Uses `CollectibleFactory`
-
-**Attributes**:
-- `itemSpecifications`: Lists detailing the unique gambling item present in the room.
-- `isRoomCompleted`: Flags that manage room state.
 
 ## ShopRoom
 
@@ -123,7 +107,9 @@ To utilize the Room System in your game, follow these steps:
 ## UML Diagram 
 
 The diagram below depicts how each class is related to the other in the room system.
-![RoomSystemUML](https://github.com/user-attachments/assets/d6b295d2-2833-44d6-97ec-79bcee871f79)
+
+![image](https://github.com/user-attachments/assets/8afccce4-a273-4b36-839e-f781a2c1fee3)
+
 
 ## Sequence Diagram
 The following sequence diagram depicts the sequence of how each method and classes are being called:
