@@ -15,11 +15,6 @@ The `GameController` class is responsible for managing complex operations relate
 * **`gameArea`**: The game area injected into the controller, facilitating interactions with the game environment.
 
 
-
-
-![image](https://github.com/user-attachments/assets/afa5fda2-2327-4b43-8d60-3c5f95cb7e99)
-
-
 ### Public Functions
 * **`void create()`**: Initializes the game area by loading assets and setting up the initial level and room.
 * **`Entity getPlayer()`**: Returns the player entity.
@@ -76,5 +71,8 @@ gameArea.spawnEntity(room);
 
 
 
+
+
+![image](https://github.com/user-attachments/assets/afa5fda2-2327-4b43-8d60-3c5f95cb7e99)
 
 
