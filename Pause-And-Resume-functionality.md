@@ -11,6 +11,10 @@ The "resume" button and the resume functionality can be found in the pause menu.
 # This is Resumed screen
 ![Resumed image](https://github.com/UQcsse3200/2024-studio-1/blob/main/assets/wiki/Screenshot%20(754).png)
 
+# Restart Option 
+The Restart feature allows players to reset the game to its initial state from the pause menu. This functionality provides a quick way for players to start over without having to exit and relaunch the game
+The "Restart" button can be found in the pause menu, accessible by pressing the pause button or the Esc key during gameplay. When activated, it resets all game progress and returns the player to the main game screen.
+
 ## UML
 
 ![pause wiki](https://github.com/UQcsse3200/2024-studio-1/blob/bug-fix-jigyasu/assets/wiki/pause_wiki.png?raw=true)
