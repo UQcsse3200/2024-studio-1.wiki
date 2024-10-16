@@ -65,6 +65,7 @@ TerrainComponent terrain = new TerrainComponent();
 gameArea.setTerrain(terrain);
 Entity room = new Entity(); // Represents a room
 gameArea.spawnEntity(room);
+```
 
 
 
