@@ -24,9 +24,10 @@ Entity collectible = collectibleFactory.createCollectibleEntity("buff:energydrin
 - **PlayerStatsDisplay**: Contains methods that update the speed UI
 
 ### Important features
-* The effect of the energy drink: Refer to `effect()` of the EnnergyDrink class Depending on the 'speed' type of this specific energy drink, the associated 'speed' vector is added to the player's current speed. 
-* Setting the speed depending on the type of energy drink: Refer to `setScalar()` of the EnergyDrink class. This method is called when an EnergyDrink class is first initialized. It sets the specific speed effect based on the 'speedType' parameter that was obtained previously from the specification. The 'speedType' may either be "Low", "Medium" or "High". The 'speedPercentage' (used for the UI) is a simple percentage. Whereas, the 'speed' is calculated by finding a vector which is a specific percentage of the original base speed. 
-* Different icons: Refer to `setIcon()` of the EnergyDrink class. This method is called when an EnergyDrink class is first initialized. It sets the icon of this energy drink based on the 'speedType' parameter that was obtained previously from the specification. As such, a "Low" powered energy drink is blue, "Medium" is purple and "High" is red.
+* The "speedType" of an energy drink: An energy drink has three different speed types, including "low", "medium" and "high". 
+* The effect of the energy drink: Refer to `effect()` of the EnnergyDrink class Depending on the speedType of this specific energy drink, the associated 'speed' vector is added to the player's current speed. 
+* Setting the speed depending on the type of energy drink: Refer to `setScalar()` of the EnergyDrink class. This method is called when the `effect()` method is called. It sets the specific speed effect based on the 'speedType' parameter that was obtained previously from the specification. 
+* Different icons: Refer to `setIcon()` of the EnergyDrink class. This method is called when an EnergyDrink class is first initialized. It sets the icon of this energy drink based on the 'speedType' parameter that was obtained previously from the specification. As such, a "low" powered energy drink is blue, "medium" is purple and "high" is red.
 
 ### Testing
 This item is tested in `EnergyDrinkTest.java`
