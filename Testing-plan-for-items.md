@@ -62,7 +62,7 @@ The purpose of this plan is to test the basic functionality of all four items, t
 * **Expected outcome**: The value retrieved using the `getArmor()` method should correctly return the initial armor value (0)
 
 
-# Test Cases - Testing methods that 'apply to' or 'affect' the player 
+# Test Cases - Testing methods that "apply to" or "affect" the player 
 
 ### Bandage
 
@@ -135,14 +135,13 @@ The purpose of this plan is to test the basic functionality of all four items, t
 ### Energy drink
 
 ### 1. Basic energy drink effects
-* **Purpose:** To verify that the energy drink correctly updates the player's speed, as well as speed percentage (which is used for the speed stats UI)
+* **Purpose:** To verify that the energy drink correctly updates the player's speed, as well as calculates the correct speed boost to update the UI with
 * **Test methods**: `effectTest()`in EnergyDrinkTest
-* **Expected outcome**: Before applying the `effect()` method of the energy drink on the entity (representing the player), the player's initial speed should be the base speed and the initial speed percentage should be 0. After applying the effect, the player's speed and speed percentage should be updated to the expected amount. 
-
+* **Expected outcome**: Before applying the `effect()` method of the energy drink on the entity (representing the player), the player's initial speed should be the base speed (defined to be Vector2(3f, 3f) in the player config mocked during the `setup()`), and the initial speed boost (calculated using `getSpeedProgressBarProportion`) should be 0.0. After applying the effect, the player's speed and calculated speed boost should be updated to the expected amount. 
 ### 2. Energy drink effects when speed is at its maximum limit
 * **Purpose:** To verify that the energy drink will not affect the player's speed or speed percentage (used for the UI) if their speed is already at a maximum
 * **Test methods**: `effectTestMax()`in EnergyDrinkTest
-* **Expected outcome**: The player's speed is initially set to the maximum using `setSpeedPercentage(speedLimit)` of the PlayerActions class. When the energy drink is applied using the `effect()` method, it is expected that the player's speed and speed percentage should remain at the maximum - the effect did not get applied. 
+* **Expected outcome**: The player's maximum speed is obtained using `getMaxPlayerSpeed()` of the PlayerActions class. Initially, the player's speed is set to this maximum. When the energy drink is applied using the `effect()` method, it is expected that the player's speed should be capped at the maximum speed. The maximum speed is expected to be 0.5% of the base speed + the base speed. Additionally, the speed boost (calculated using `getSpeedProgressBarProportion`) used for the UI should also be the maximum, which is 0.5. 
 
 ***
 ### Damage buff item
