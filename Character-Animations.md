@@ -83,9 +83,9 @@ void walkLeft() { animationController.startAnimation("walk-left"); }
 
 Linked below is two different sample testing of all the player animations in-game. <br>
 
-https://github.com/user-attachments/assets/3ef1bed3-b954-4473-b2aa-8060625789e7
+https://github.com/user-attachments/assets/9d6a2ea2-43f2-4897-a11d-e4eb0b58821d
 
-https://github.com/user-attachments/assets/b40dd9c7-402f-4641-add6-93ef1a4f576c
+https://github.com/user-attachments/assets/6f6455d2-0a90-41cd-8ef1-af2a1e4bf2de
 
 ### Test Plan
 Manual UI Testing Plan
