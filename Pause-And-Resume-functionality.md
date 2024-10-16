@@ -64,6 +64,8 @@ pauseBtn.addListener(
           }
       });
 
+```
+![pause_wiki](https://github.com/user-attachments/assets/13b34546-eed5-42c0-9e3e-dba1c3fe4b1e)
 
 ![pause_wiki]
 
