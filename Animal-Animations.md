@@ -5,6 +5,81 @@ For detailed information on triggering animations, refer to the [Animation Syste
 
 ## Sprite Sheets and Atlas Files 
 Sprite sheets contain all animation frames. These are split into individual frames and named according to their action (`attack_1`, `idle_1`) in ATLAS files. The `NPCFactory` loads these assets and assigns them to NPCs.
+`
+import os
+import re
+import shutil
+
+def rename_and_move_files_to_root(directory):
+    # Regex to extract the number from the file name like tile000.png -> 000
+    file_number_pattern = re.compile(r'tile(\d+)\.png')
+
+    # Traverse the directory and subdirectories
+    for root, dirs, files in os.walk(directory):
+        folder_name = os.path.basename(root)  # Get the current folder's name
+        
+        # Skip the root directory to avoid renaming/moving files already at root
+        if root == directory:
+            continue
+        
+        for filename in sorted(files):  # Sorting files to ensure sequential renaming
+            if filename.endswith('.png'):
+                old_path = os.path.join(root, filename)
+                
+                # Extract the number from the filename (e.g., tile000.png -> 000)
+                match = file_number_pattern.search(filename)
+                if match:
+                    # Strip leading zeros and convert the number, then add 1 to start from 1
+                    file_number = int(match.group(1)) + 1
+                    
+                    # Generate new filename using folder name as prefix
+                    new_filename = f"{folder_name}_{file_number}.png"
+                    new_path = os.path.join(directory, new_filename)  # Move to root directory
+                    
+                    try:
+                        # Move the file to the root directory with the new name
+                        shutil.move(old_path, new_path)
+                        print(f"Renamed and moved: {old_path} -> {new_path}")
+                    except Exception as e:
+                        print(f"Error moving {old_path}: {e}")
+
+# Replace this with the path of your root folder
+root_directory = "Kitsune/"
+
+# Call the function to rename and move files
+rename_and_move_files_to_root(root_directory)
+
+`
+
+`
+from PIL import Image, ImageFilter, ImageOps
+from os import listdir
+from os.path import isfile, join
+import os
+
+
+
+onlyfiles = [f for f in listdir() if isfile(f)]
+
+for i in onlyfiles:
+    name = i.split('.')[0]
+    if i.split('.')[1] == 'py':
+        continue        
+    if name == 'default':
+        continue
+##    if len(name.split('_')) > 2:
+##        print(i)
+##        os.remove(i) 
+    else:
+        print(name)
+        vals = name.split('_')
+        nameOnly = vals[0]
+        numberOnly = vals[1]
+        im = Image.open(i)
+        im_mirror = ImageOps.mirror(im)
+        im_mirror.save(nameOnly + '_left_' + numberOnly + '.png', quality=100)
+        im.save(nameOnly + '_right_' + numberOnly + '.png', quality=100)
+`
 
 ### Sprite example
 #### Spritesheet found online 
