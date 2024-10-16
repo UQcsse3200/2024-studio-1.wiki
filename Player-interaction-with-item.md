@@ -12,7 +12,7 @@ The `ItemPickupComponent` is a `Component` class that acts a way for the player 
 * Disposal of items upon pickup: The ItemPickupComponent has a method, markEntityForRemoval(), to flag item entities for removal when the player comes in contact with them. In the EntityService class these marked entities are then prevented from being updated during the game update cycle and will ensure that the entity is safely disposed.
 ## Key methods
 * `onCollisionStart()`: This method is responsible for detecting whenever the player is in collision with another entity. The `itemEntity` and `item` variables are not updated, if the other entity in collision is not a collectible, or has already been picked up
-*`onCollisionEnd()`: This method is responsible for setting the `collision` flag to False
+* `onCollisionEnd()`: This method is responsible for setting the `collision` flag to False
 * `handleReroll()`: This method handles the reroll functionality
 * `checkItemPurchase()`: This method is responsible for the buyable item purchasing
 * `handleItemPickup()`: This method is responsible for the main item picking up functionality. It is called whenever "E" is pressed by the user. This method will return nothing if either the `item` or `itemEntity` variables are null. This means that there is no Collectible item that can be picked up. This method will also return nothing if the item in collision has a BuyableComponent. A buyable item cannot be picked up. 
