@@ -33,3 +33,9 @@ Now, the player will be visible on the select screen when you run the game.
 # Design considerations
 
 - The animations on the players and the stat bars add some flair and engagement value to the screen, an important consideration given that this screen must be passed through to start the game.
+
+# Sequence diagram
+
+As the player is chosen in one screen (`PlayerSelectScreen`) and created in another (`MainGameScreen`), an important consideration is how to store information about the selected player so the `MainGameScreen` knows which player to create when the game starts. This has been achieved by creating a new `PlayerFactory` based on the user's selection which is stored in the `GameOptions` (a member of the `GdxGame`). The following sequence diagram shows how this information is stored and retrieved across different screens.
+
+![player_select_seq_diagram](https://github.com/user-attachments/assets/cb6255b6-eefd-4a4e-8890-dbf04c1c2a46)
