@@ -87,6 +87,8 @@ for i in onlyfiles:
 ```
 These sheets can the be put into GdxTexture (copu one of the sheets and make it default)
 This will then generate the spritesheets with correct naming 
+![ezgif com-animated-gif-maker(1)](https://github.com/user-attachments/assets/0cf1f636-c311-403c-9043-50808eade923)
+
 #### Spritesheet found online 
 ![Attack](https://github.com/user-attachments/assets/26d5d44f-41f6-4ba6-addf-d627865bd816)
 
