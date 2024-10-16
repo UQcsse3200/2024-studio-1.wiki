@@ -9,7 +9,11 @@ Sprite sheets contain all animation frames. These are split into individual fram
 ## Sprite Sheets Generation
 
 The scripts below were created to optimise the workflow of atlas file creation. 
-The usual sets of sprites found online 
+The usual sets of sprites found online only have one direction. The below script takes place after the spritesheet is split (from example https://ezgif.com/) and plugging the images in you receive zipped split images. The process followed from then is as follows:
+1. Unzip all the folders and rename to their specific action
+2. run the below script (the split names them with tile000.png) but when in a folder attack/tile000.png
+3. It will extract the images to actions so attack/tile000.png -> attack_1.png in the root folder of the script
+4. The below script will do this for all actions and once done, the next script can be used. 
 
 ```python
 import os
@@ -55,7 +59,7 @@ root_directory = "Kitsune/"
 # Call the function to rename and move files
 rename_and_move_files_to_root(root_directory)
 ```
-
+1. once the first step is done 
 ```python
 from PIL import Image, ImageFilter, ImageOps
 from os import listdir
