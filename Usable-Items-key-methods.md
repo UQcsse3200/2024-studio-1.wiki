@@ -2,24 +2,61 @@
 
 ## Describing Item Effects on the Player
 
-### Medkit
-* Increases the player's health by a large boost of 100 and caps it at 100 when required.
+### Bear Trap
 
-![Screenshot 2024-09-11 110345](https://github.com/user-attachments/assets/ba6b2ac2-2a81-4939-9b1d-b2bbbb6e81b0)
+* BearTrap.java
+
+`spawnBearTrap(Entity entity)`: Spawns a bear trap entity at the player's current position using the DeployableItemFactory.
+
+`getName()`: Returns the name of the bear trap item as a string ("Bear Trap").
+
+`getIcon()`: Provides the texture for the bear trap's icon, used in the inventory or UI.
+
+`getItemSpecification()`: Returns the specification identifier ("beartrap") for the bear trap item.
+
+`apply(Entity entity)`: Applies the bear trap to an entity by calling `spawnBearTrap()` to deploy the trap in the game world.
+
+![Screenshot 2024-10-16 103404](https://github.com/user-attachments/assets/cc132c3c-f840-4f9f-8141-041eb3040225)
+
+
+* TrapComponent.java
+
+`create()`: Registers the event listener for detecting collisions when the trap is initialized.
+
+`onCollisionStart(Fixture me, Fixture other)`: Handles collision events, applies damage to enemies, immobilizes them, and removes the trap after use.
+
+`isEnemy(Entity enemy)`: Determines if the colliding entity is an enemy (non-pet) by checking for specific AI task configurations.
+
+`markEntityForRemoval(Entity trap)`: Marks the trap entity for removal from the game after it has been used.
+
+`immobilizeEnemies(Entity enemy)`: Stops the tasks of the enemy entity and then restarts them after a set time (5 seconds) to simulate immobilization.
+
+![Screenshot 2024-10-16 103551](https://github.com/user-attachments/assets/f788c988-7b0f-4e97-9b44-6028ab61b92c)
+
+
+![Screenshot 2024-10-16 103615](https://github.com/user-attachments/assets/ffb1090c-b962-4954-b664-2d068b505537)
+
+
+![Screenshot 2024-10-16 103641](https://github.com/user-attachments/assets/79204044-eaee-4089-8108-e6d413854625)
+
+
+### Medkit
+* Increases the player's health by a large boost of 100 and caps it at player's current maximum health when required.
+
+![Screenshot 2024-10-16 102824](https://github.com/user-attachments/assets/0ed62ec5-e6a9-4e20-846a-8d701d7ccf67)
 
 * Uses `setHealth()` in `CombatStatsComponent.java` to update health.
-
-***
-
 
 ### Bandage:
 * Increases the player's health by a small health boost of 20 and caps it at 100 when required.
 
-![Screenshot 2024-09-11 110942](https://github.com/user-attachments/assets/15434fb3-1165-476a-a24e-75987ec066b6)
+
+![Screenshot 2024-10-16 102921](https://github.com/user-attachments/assets/0edefae9-5532-43b7-9c0e-58df3e86e259)
 
 * Uses `setHealth()` in `CombatStatsComponent.java` to update health.
 
-![Screenshot 2024-09-11 111152](https://github.com/user-attachments/assets/5f8a756c-2fbf-40f0-96cc-653ae9bd3137)
+![Screenshot 2024-10-16 103016](https://github.com/user-attachments/assets/c0ae4a7f-93f9-4362-941d-2deadc1440a4)
+
 ***
 
 ### Syringe
