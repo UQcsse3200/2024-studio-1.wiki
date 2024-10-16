@@ -73,4 +73,4 @@ The sequence diagram are created using [https://plantuml.com/](https://plantuml.
 
 ## Werewolf Fang ('effect()' method)
 
-<img width="529" alt="Screenshot 2024-10-16 at 11 04 47 am" src="https://github.com/user-attachments/assets/9109b765-ef67-406b-bcd9-6eb0b769b7c1">
+<img width="1080" alt="Screenshot 2024-10-16 at 11 24 00 am" src="https://github.com/user-attachments/assets/9a39dbb8-997a-4a77-a512-a66d6bb69fda">
