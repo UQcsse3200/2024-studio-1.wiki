@@ -11,13 +11,13 @@ The `ItemPickupComponent` is a `Component` class that acts a way for the player 
 * Handling reroll item: Refer to Usable items wiki for more details on the Reroll item
 * Disposal of items upon pickup: The ItemPickupComponent has a method, markEntityForRemoval(), to flag item entities for removal when the player comes in contact with them. In the EntityService class these marked entities are then prevented from being updated during the game update cycle and will ensure that the entity is safely disposed.
 ## Key methods
-* **onCollisionStart()**: This method is responsible for detecting whenever the player is in collision with another entity. The `itemEntity` and `item` variables are not updated, if the other entity in collision is not a collectible, or has already been picked up
-* **onCollisionEnd()**: This method is responsible for setting the `collision` flag to False
-* **handleReroll()**: This method handles the reroll functionality
-* **checkItemPurchase()**: This method is responsible for the buyable item purchasing
-* **handleItemPickup()**: This method is responsible for the main item picking up functionality. It is called whenever "E" is pressed by the user. This method will return nothing if either the `item` or `itemEntity` variables are null. This means that there is no Collectible item that can be picked up. This method will also return nothing if the item in collision has a BuyableComponent. A buyable item cannot be picked up. 
-* **markEntityForRemoval()**: This method is responsible for removing item entities from the map. It uses the `markEntityForRemoval()` method of the EntityService class
-* `**randomItemGenerator()**`: This method is used in the reroll item functionality. It takes in a number (that was randomly generated) and gets the specification of an item, associated with this number. This specification is then used to create a collectible entity in the CollectibleFactory
+* `onCollisionStart()`: This method is responsible for detecting whenever the player is in collision with another entity. The `itemEntity` and `item` variables are not updated, if the other entity in collision is not a collectible, or has already been picked up
+*`onCollisionEnd()`: This method is responsible for setting the `collision` flag to False
+* `handleReroll()`: This method handles the reroll functionality
+* `checkItemPurchase()`: This method is responsible for the buyable item purchasing
+* `handleItemPickup()`: This method is responsible for the main item picking up functionality. It is called whenever "E" is pressed by the user. This method will return nothing if either the `item` or `itemEntity` variables are null. This means that there is no Collectible item that can be picked up. This method will also return nothing if the item in collision has a BuyableComponent. A buyable item cannot be picked up. 
+* `markEntityForRemoval()`: This method is responsible for removing item entities from the map. It uses the `markEntityForRemoval()` method of the EntityService class
+* `randomItemGenerator()`: This method is used in the reroll item functionality. It takes in a number (that was randomly generated) and gets the specification of an item, associated with this number. This specification is then used to create a collectible entity in the CollectibleFactory
 
 
 
