@@ -8,3 +8,23 @@ The `ItemPickupComponent` is a `Component` class that acts a way for the player 
 # Disposal of the items upon pickup
 The ItemPickupComponent has a method, markEntityForRemoval(), to flag item entities for removal when the player comes in contact with them. In the EntityService class these marked entities are then prevented from being updated during the game update cycle and will ensure that the entity is safely disposed.
 
+
+
+
+## Methods for Player Interaction upon collision with the item 
+
+* Picking up an item is handled in the `handleItemPickup()` method of the ItemPickupComponent class. It is called upon collision with another item. Here, it calls 
+<img width="440" alt="image" src="https://github.com/user-attachments/assets/922aae66-3563-4cd7-b0f9-83e7f4523b37">
+
+
+## Removing the Item upon Player Contact:  
+
+* In ItemPickupComponent.java, markEntityForRemoval()
+
+<img width="583" alt="Screenshot 2024-08-28 at 12 06 31 am" src="https://github.com/user-attachments/assets/49b80f79-8795-49ef-88b2-7706e5ce5720">
+
+* In EntityService.java, markEntityForRemoval() , update() , disposedMarkedUpdates() , dispose() methods to dispose of the marked entities.
+
+<img width="624" alt="Screenshot 2024-08-28 at 12 15 54 am" src="https://github.com/user-attachments/assets/28577432-3003-4388-863e-4d9a227b50b2">
+
+<img width="394" alt="Screenshot 2024-08-28 at 12 16 09 am" src="https://github.com/user-attachments/assets/ef6e22be-0731-4a89-9dac-4a02ee8fa7cb">
