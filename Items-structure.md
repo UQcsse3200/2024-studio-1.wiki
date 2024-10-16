@@ -1,5 +1,9 @@
 # Structure of associated item classes and how they work together
 
+## DeployableItemFactory Class
+* The DeployableItemFactory is responsible for creating instances of deployable entities. It contains methods like `createBearTrap()`, `createTargetDummy()`, and `createRingFire()`, each of which sets up the components necessary for the specific item.
+* Entity Creation: Each method in this class returns an Entity, which is the core object representing in-game items and characters. The Entity is composed of different components that define its behavior and appearance.
+
 ## CollectibleFactory Class
 When a new collectible entity needs to be created, the CollectibleFactory is called with a specification. Depending on the type (item, buff, melee, or ranged) it will call either the ItemFactory or WeaponFactory to create the appropriate CollectibleItem. Once a 'Collectible' is created, CollectibleFactory can be used to compose an 'Entity' with the 'Collectible' previously created. 
 
