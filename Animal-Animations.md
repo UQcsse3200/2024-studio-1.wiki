@@ -59,7 +59,8 @@ root_directory = "Kitsune/"
 # Call the function to rename and move files
 rename_and_move_files_to_root(root_directory)
 ```
-1. once the first step is done 
+1. once the first step is done, run the below script to generate the left and right versions with correct names 
+2. script will have to be modified if the sheet initially only had left directions 
 ```python
 from PIL import Image, ImageFilter, ImageOps
 from os import listdir
@@ -84,6 +85,8 @@ for i in onlyfiles:
         im_mirror.save(nameOnly + '_left_' + numberOnly + '.png', quality=100)
         im.save(nameOnly + '_right_' + numberOnly + '.png', quality=100)
 ```
+These sheets can the be put into GdxTexture (copu one of the sheets and make it default)
+This will then generate the spritesheets with correct naming 
 #### Spritesheet found online 
 ![Attack](https://github.com/user-attachments/assets/26d5d44f-41f6-4ba6-addf-d627865bd816)
 
