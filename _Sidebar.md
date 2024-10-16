@@ -84,7 +84,7 @@
   * [Map Builder and Exporter](https://github.com/UQcsse3200/2024-studio-1/wiki/Map-builder-&-Exporter)
   * [MAP System](https://github.com/UQcsse3200/2024-studio-1/wiki/MAP-system)
   * [Room System](https://github.com/UQcsse3200/2024-studio-1/wiki/Room-System)
-  * [MainGameArea](https://github.com/UQcsse3200/2024-studio-1/wiki/MainGameArea-class)
+  * [GameArea and GameController](https://github.com/UQcsse3200/2024-studio-1/wiki/GameArea-and-GameController)
   * [StairFactory](https://github.com/UQcsse3200/2024-studio-1/wiki/STAIR-FACTORY)
   * [RandomService](https://github.com/UQcsse3200/2024-studio-1/wiki/RandomService)
   * [GameAreaService](https://github.com/UQcsse3200/2024-studio-1/wiki/GameAreaService)
