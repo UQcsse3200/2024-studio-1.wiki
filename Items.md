@@ -30,7 +30,7 @@ Syringe is an item that when picked up by the player, immediately increases the 
 The shield potion is an item that grants the player temporary immunity against damage. The shield protects the player from taking two hits, after which, the shield is 'broken' and the player loses immunity. 
 
 ### Bear Trap
-The bear trap item allows the player to deploy a bear trap entity. When an enemy steps on the bear trap, it triggers, dealing 50 damage to the enemy.
+The bear trap item allows the player to deploy a bear trap entity. The Bear Trap is designed to immobilize and damage enemy entities in the game. When activated, it deals damage to the enemy and immobilizes them for a set duration. Pets or friendly entities are unaffected by the trap, ensuring it only targets hostile creatures. The trap is a one-time-use item, disappearing after it is triggered, and it cannot be reused once deployed.
 
 ### Target Dummy
 The target dummy item enables the player to deploy a target dummy entity, which attracts enemies to attack it. The target dummy can be destroyed after taking a certain amount of damage, serving as a decoy to distract enemies from the player.
