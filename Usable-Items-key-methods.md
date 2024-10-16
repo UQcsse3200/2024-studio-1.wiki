@@ -87,6 +87,23 @@
 <img width="814" alt="Screen Shot 2024-10-02 at 1 33 11 am" src="https://github.com/user-attachments/assets/687c571a-1309-4520-894e-c76c799f472a">
 
 ***
+### Gasoline
+
+* Gasoline.java
+
+`spawnRingFire(Entity entity)`: Spawns a ring of fire around the player's current position using the DeployableItemFactory.
+
+`getName()`: Returns the name of the item as a string ("Gasoline").
+
+`getItemSpecification()`: Returns the specification identifier ("gasoline").
+
+`apply(Entity entity)`: Spawns 12 different instances of the fire to form a ring.
+
+![gas](https://github.com/user-attachments/assets/5efefed4-8fe3-4fa4-a367-be5046981cb4)
+
+
+
+***
 ## Reroll item
 ### Reroll creation
 * The reroll item is created using...
