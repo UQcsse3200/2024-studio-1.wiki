@@ -2,12 +2,11 @@
 
 ## Animation Render System 
 For detailed information on triggering animations, refer to the [Animation System](https://github.com/UQcsse3200/2024-studio-1/wiki/Animations) page.
+## Sprite Sheets and Atlas Files
 
-## Sprite Sheets and Atlas Files 
-Sprite sheets contain all animation frames. These are split into individual frames and named according to their action ("attack_1", "idle_1") in ATLAS files. The "NPCFactory" loads these assets and assigns them to NPCs.
+Sprite sheets contain all animation frames. These are split into individual frames and named according to their action ("attack_1", "idle_1") in ATLAS files. The `NPCFactory` loads these assets and assigns them to NPCs.
 
-
-`
+```python
 import os
 import re
 import shutil
@@ -56,8 +55,6 @@ from os import listdir
 from os.path import isfile, join
 import os
 
-
-
 onlyfiles = [f for f in listdir() if isfile(f)]
 
 for i in onlyfiles:
@@ -66,9 +63,6 @@ for i in onlyfiles:
         continue        
     if name == 'default':
         continue
-##    if len(name.split('_')) > 2:
-##        print(i)
-##        os.remove(i) 
     else:
         print(name)
         vals = name.split('_')
@@ -78,9 +72,7 @@ for i in onlyfiles:
         im_mirror = ImageOps.mirror(im)
         im_mirror.save(nameOnly + '_left_' + numberOnly + '.png', quality=100)
         im.save(nameOnly + '_right_' + numberOnly + '.png', quality=100)
-`
-
-### Sprite example
+```
 #### Spritesheet found online 
 ![Attack](https://github.com/user-attachments/assets/26d5d44f-41f6-4ba6-addf-d627865bd816)
 
