@@ -4,7 +4,7 @@
 For detailed information on triggering animations, refer to the [Animation System](https://github.com/UQcsse3200/2024-studio-1/wiki/Animations) page.
 
 ## Sprite Sheets and Atlas Files 
-Sprite sheets contain all animation frames. These are split into individual frames and named according to their action (`attack_1`, `idle_1`) in ATLAS files. The `NPCFactory` loads these assets and assigns them to NPCs.
+Sprite sheets contain all animation frames. These are split into individual frames and named according to their action ("attack_1", "idle_1") in ATLAS files. The "NPCFactory" loads these assets and assigns them to NPCs.
 
 
 `
