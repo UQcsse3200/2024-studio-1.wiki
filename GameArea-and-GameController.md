@@ -28,7 +28,7 @@ The `GameController` class is responsible for managing complex operations relate
 LevelFactory levelFactory = new LevelFactory();
 Entity player = new Entity();
 GameArea gameArea = new GameArea(); // Dependency Injection
-GameController gameController = new GameController(gameArea, levelFactory, player, false, new MapLoadConfig());
+GameController gameController = new GameController(gameArea, levelFactory, player, false, new MapLoadConfig()); ```
 
 
 # GameArea Class
