@@ -17,7 +17,7 @@ The `ItemPickupComponent` is a `Component` class that acts a way for the player 
 * **checkItemPurchase()**: This method is responsible for the buyable item purchasing
 * **handleItemPickup()**: This method is responsible for the main item picking up functionality. It is called whenever "E" is pressed by the user. This method will return nothing if either the `item` or `itemEntity` variables are null. This means that there is no Collectible item that can be picked up. This method will also return nothing if the item in collision has a BuyableComponent. A buyable item cannot be picked up. 
 * **markEntityForRemoval()**: This method is responsible for removing item entities from the map. It uses the `markEntityForRemoval()` method of the EntityService class
-* **randomItemGenerator()**: This method is used in the reroll item functionality. It takes in a number (that was randomly generated) and gets the specification of an item, associated with this number. This specification is then used to create a collectible entity in the CollectibleFactory
+* `**randomItemGenerator()**`: This method is used in the reroll item functionality. It takes in a number (that was randomly generated) and gets the specification of an item, associated with this number. This specification is then used to create a collectible entity in the CollectibleFactory
 
 
 
