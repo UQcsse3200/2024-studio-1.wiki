@@ -36,9 +36,9 @@ The purpose of this plan is to test the basic functionality of all four items, t
 * **Expected outcome**: The vector retrieved using the `getSpeed()` method should correctly return the speed vector associated with this Energy Drink type
 
 ### 2. Retrieving the maximum speed limit of the player
-* **Purpose:** To verify that the correct maximum speed is returned
+* **Purpose:** To verify that the correct maximum speed boost is obtained
 * **Test methods**: `maxSpeedTest()` in EnergyDrinkTest
-* **Expected outcome**: The value retrieved using the `getMaxSpeed()` method of the PlayerActions class should correctly return the maximum speed (5)
+* **Expected outcome**: The value retrieved using the `getMaxTotalSpeedBoost()` method of the PlayerActions class should correctly return the maximum speed boost (0.5%)
 
 
 ### 3. Retrieving the buff effect of the Damage Buff item
