@@ -6,6 +6,11 @@ For detailed information on triggering animations, refer to the [Animation Syste
 
 Sprite sheets contain all animation frames. These are split into individual frames and named according to their action ("attack_1", "idle_1") in ATLAS files. The `NPCFactory` loads these assets and assigns them to NPCs.
 
+## Sprite Sheets Generation
+
+The scripts below were created to optimise the workflow of atlas file creation. 
+The usual sets of sprites found online 
+
 ```python
 import os
 import re
