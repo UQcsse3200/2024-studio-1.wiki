@@ -26,8 +26,7 @@ All of these classes extend the 'UsableItem' class and each of these classes app
 This class extends the 'BuffItem' class and gives the player a specific buff.
 
 # UML diagram
-![UsableItem](https://github.com/user-attachments/assets/280c6dde-addc-43cc-a611-1c56ed515ff5)
-
+![UML](https://github.com/user-attachments/assets/ea9c9a94-8f21-4fc5-99e4-289a75f3815a)
 
 # Sequence diagram 
 The sequence diagram are created using [https://plantuml.com/](https://plantuml.com/)
