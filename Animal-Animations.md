@@ -59,8 +59,8 @@ root_directory = "Kitsune/"
 # Call the function to rename and move files
 rename_and_move_files_to_root(root_directory)
 ```
-1. once the first step is done, run the below script to generate the left and right versions with correct names 
-2. script will have to be modified if the sheet initially only had left directions 
+1. Once the first step is done, run the below script to generate the left and right versions with correct names 
+2. Script will have to be modified if the sheet initially only had left directions 
 ```python
 from PIL import Image, ImageFilter, ImageOps
 from os import listdir
