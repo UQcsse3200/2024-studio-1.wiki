@@ -7,29 +7,17 @@ The `ItemPickupComponent` is a `Component` class that acts a way for the player 
 ## Key features
 * Handling item pickups: This component has important variables such as `collision` (a flag that is True if there is a collision or False), `itemEntity` (the item entity in collision) and `item` (the Collectible representation of the item in collision). If an item is in collision with an item, the `collision` flag, `itemEntity` and `item` variables are updated. 
 * Key presses: If "E" is pressed, the `handleItemPickup()` method is called, which uses the Inventory of the player's InventoryComponent to `pickup()` the item, if the `contact` flag is true. The item is then marked for removal, and the `item` and `itemEntity` variables are set to null.
-* 
+* Purchasing items: Refer to Buyable items wiki for more details
+* Handling reroll item: Refer to Usable items wiki for more details on the Reroll item
+* Disposal of items upon pickup: The ItemPickupComponent has a method, markEntityForRemoval(), to flag item entities for removal when the player comes in contact with them. In the EntityService class these marked entities are then prevented from being updated during the game update cycle and will ensure that the entity is safely disposed.
+## Key methods
+* **onCollisionStart()**: This method is responsible for detecting whenever the player is in collision with another entity. The `itemEntity` and `item` variables are not updated, if the other entity in collision is not a collectible, or has already been picked up
+* **onCollisionEnd()**: This method is responsible for setting the `collision` flag to False
+* **handleReroll()**: This method handles the reroll functionality
+* **checkItemPurchase()**: This method is responsible for the buyable item purchasing
+* **handleItemPickup()**: This method is responsible for the main item picking up functionality. It is called whenever "E" is pressed by the user. This method will return nothing if either the `item` or `itemEntity` variables are null. This means that there is no Collectible item that can be picked up. This method will also return nothing if the item in collision has a BuyableComponent. A buyable item cannot be picked up. 
+* **markEntityForRemoval()**: This method is responsible for removing item entities from the map. It uses the `markEntityForRemoval()` method of the EntityService class
+* **randomItemGenerator()**: This method is used in the reroll item functionality. It takes in a number (that was randomly generated) and gets the specification of an item, associated with this number. This specification is then used to create a collectible entity in the CollectibleFactory
 
 
-# Disposal of the items upon pickup
-The ItemPickupComponent has a method, markEntityForRemoval(), to flag item entities for removal when the player comes in contact with them. In the EntityService class these marked entities are then prevented from being updated during the game update cycle and will ensure that the entity is safely disposed.
 
-
-
-
-## Methods for Player Interaction upon collision with the item 
-
-* Picking up an item is handled in the `handleItemPickup()` method of the ItemPickupComponent class. It is called upon collision with another item. Here, it calls 
-<img width="440" alt="image" src="https://github.com/user-attachments/assets/922aae66-3563-4cd7-b0f9-83e7f4523b37">
-
-
-## Removing the Item upon Player Contact:  
-
-* In ItemPickupComponent.java, markEntityForRemoval()
-
-<img width="583" alt="Screenshot 2024-08-28 at 12 06 31 am" src="https://github.com/user-attachments/assets/49b80f79-8795-49ef-88b2-7706e5ce5720">
-
-* In EntityService.java, markEntityForRemoval() , update() , disposedMarkedUpdates() , dispose() methods to dispose of the marked entities.
-
-<img width="624" alt="Screenshot 2024-08-28 at 12 15 54 am" src="https://github.com/user-attachments/assets/28577432-3003-4388-863e-4d9a227b50b2">
-
-<img width="394" alt="Screenshot 2024-08-28 at 12 16 09 am" src="https://github.com/user-attachments/assets/ef6e22be-0731-4a89-9dac-4a02ee8fa7cb">
