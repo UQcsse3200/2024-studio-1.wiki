@@ -113,18 +113,15 @@ This item is currently only tested manually.
 * Use `createCollectibleEntity(String specification)` method in CollectibleFactory.java. This method then creates a Collectible instance of an item based on the specification using the `create()` method of this class. If the string specifies an "item" or "buff", the `create()` method of the ItemFactory is called (see below for 'Creating a collectible item')
 <img width="394" alt="image" src="https://github.com/user-attachments/assets/8b0b5cdb-51da-4444-bc89-25d275177d02">
 
-* After the Collectible instance is obtained, the second `createCollectibleEntity(String specification, Collectible collectible)` method is called, which returns the Entity of this collectible item. This method also checks for "mystery" in the specification. If this is the case, then the TextureRenderComponent has the mystery box icon associated with that collectible and is otherwise the collectible icon. 
+* After the Collectible instance is obtained, the second `createCollectibleEntity(String specification, Collectible collectible)` method is called, which returns the Entity of this collectible item. This method also checks for "mystery" in the specification. If this is the case, then the TextureRenderComponent has the mystery box icon associated with that collectible and is otherwise the collectible icon. This method also checks for "buyable" in the specification. If this is the case, then it adds a BuyableComponent to this entity, with a default cost of 10.
 
-<img width="551" alt="image" src="https://github.com/user-attachments/assets/1962e7eb-bee6-41fa-9211-37a49a3de11f">
+<img width="374" alt="image" src="https://github.com/user-attachments/assets/54cfbe58-659f-4135-8da7-9eabf8be4dc3">
 
 ### Creating a collectible item (returns Collectible)
 
-* Uses create() method in ItemFactory.java. This method checks that the item type specification is correct, then calls the creation methods based on the specification. 
-<img width="650" alt="image" src="https://github.com/user-attachments/assets/2ab5eb8e-fc19-4876-8306-7933c2722111">
-<img width="638" alt="image" src="https://github.com/user-attachments/assets/f064e46f-7e98-4d89-9bf3-ece2130d37b0">
-
-* Shown below are the creation methods
-<img width="581" alt="image" src="https://github.com/user-attachments/assets/4a222e12-ce40-4fbd-8e0a-1fe1a4718069">
+* Uses `create()` method in ItemFactory.java. This method checks that the item type specification is correct. It then calls upon the `loadCreators()` method of this class to create the items based on the specification. 
+<img width="376" alt="image" src="https://github.com/user-attachments/assets/8d1041fb-1861-45cb-a820-0729ddcb313e">
+<img width="350" alt="image" src="https://github.com/user-attachments/assets/54b5ba6a-a76f-43f6-a91e-592d7fc6d196">
 
 
 
