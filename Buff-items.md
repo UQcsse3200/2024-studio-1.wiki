@@ -12,10 +12,10 @@ Compared to UsableItems, a buff item is not added to the inventory and thus, can
 
 # Energy drink class usage and details
 ### Energy drink creation
-* When creating an energydrink, you must also specify what kind of speed power you would like it to have. This is either High, Medium or Low...
+* When creating an energydrink, you must also specify what kind of speed power you would like it to have. This is either high, medium or low...
 ```java
 CollectibleFactory collectibleFactory = new CollectibleFactory()
-Entity collectible = collectibleFactory.createCollectibleEntity("buff:energydrink:High")
+Entity collectible = collectibleFactory.createCollectibleEntity("buff:energydrink:high")
 //Creates an energy drink with "High" speed
 ```
 ### Relevant classes
