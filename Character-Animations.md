@@ -3,19 +3,19 @@
 ## Objectives
 
 <p> The objective of this task is to display the character and provide visual feedback in the form of animations to create a realistic game environment.
-Upon receiving events that affect the character, the corresponding animation should start. The end goal is to have multiple animations for the main character that play during relevant events, such as walking, running, jumping, attacks and death. For sprint 1, the animation for the character walking in the four directions (Up, Down, Left and Right) has been implemented as well as the idle/stationary animation. For sprint 2, this has been updated to play the damage animation and the death animation. For sprint 3, this has been updated to accommodate new characters and their animations, also adding sounds to alert players when they take damage. </p>
+Upon receiving events that affect the character, the corresponding animation should start. Four characters have been implemented, a default and three 'homeless' human characters. An option to choose a bear has been added (see Animals). Each character has multiple animations, such as stationary, walking, damage, attacks and death that play during relevant event triggers. The base character (default) has animations in the four directions (Up, Down, Left and Right), whereas the three human characters has two directions (Left, Right). These have been utilized so that the following animations play in a continuous manner. To provide auditory feedback to players, sounds have been added when a character takes damage. </p>
 
 ## Implementation Details
 
 ### PlayerAnimationController class
-The <code>PlayerAnimationController</code> class has been implemented for handling every player and their animations. This helps organise and manage every animation relevant to the player. The class is used to listen and respond to the triggered events, by starting or stopping the relevant animations. <br>
+The <code>PlayerAnimationController</code> class has been implemented for handling every player and their animations. This helps organise and manage every animation relevant to the player. The class is used to listen and respond to the triggered events, by starting or stopping the relevant animations. This also manages directional animations, ensuring any following animations are triggered in the direction of the previous animation. <br>
 
 ### KeyboardPlayerInput class
 This class is an existing input handler for keyboard and touch input. <br>
 Primarily for the player animation, this class has been updated to include the necessary event triggers for the <code>PlayerAnimationController</code> class to handle. The function <code>getDirection(Vector2 vector)</code> was implemented to convert the <code>Vector2</code> direction to a simplified <code>String</code> for easy referral. This is then used in the <code>triggerWalkEvent()</code> function, which has been updated to trigger "walkLeft", "walkUp", "walkRight" and "walkDown" events upon receiving the walkDirection.
 
 ### LoadPlayer class
-This is an existing class that loads the player entity. <br> Regarding the player animation, a <code>AnimationRenderComponent</code> object has been added, which is used to add all the player animations from the relevant player atlas file. This provides the player entity with all the animations, which the <code>PlayerAnimationController</code> class then controls. In Sprint 3, this class added a method to load the sounds that required for alerting when players attacked.
+This is an existing class that loads the player entity. <br> Regarding the player animation, a <code>AnimationRenderComponent</code> object has been added, which is used to add all the player animations from the relevant player atlas file. This provides the player entity with all the animations, which the <code>PlayerAnimationController</code> class then controls. This class also has a method to load the sounds that are played upon an attack to the character.
 
 ### PlayerActions class
 This is an existing class that handles Player actions. PlayerActions class has been updated to include the death event triggers for the PlayerAnimationController class to handle. The following logic was implemented to trigger the death and stop animation, in which a boolean value is set to ensure the death is only triggered once.
@@ -35,46 +35,28 @@ The PlayerAnimationController class handles these triggers by starting the death
 ### CombatStatsComponent class
 CombatStatsComponent class has been updated to include the damage event triggers for the PlayerAnimationController class to handle. Upon receiving a hit within the hit function, the "playerHit" trigger is called.
 
-## Example of this on GUI
+## Example Animations on GUI
 
-### **Sprint 1**
-#### Base character idle state and walk animations: <br>
-<img width="215" alt="idle" src="https://github.com/user-attachments/assets/fdf9733e-06e2-4c3e-afa1-75e5c0ad3ba9">
-<img width="216" alt="up" src="https://github.com/user-attachments/assets/a6cc42ae-7398-440a-b3eb-937bf0e03dfb">
-<img width="220" alt="down" src="https://github.com/user-attachments/assets/0d42b687-b707-4a43-8493-b6aa5acd59f5"> <br>
-<img width="215" alt="left" src="https://github.com/user-attachments/assets/30d43797-0791-4ebc-a651-4cf2e8c7dc05">
-<img width="216" alt="right" src="https://github.com/user-attachments/assets/bad920ed-9adf-48ad-823a-19968ff47823">
+<img src="https://github.com/user-attachments/assets/09eced16-43db-4132-aab6-9712e72dfdbb" width="450"/>
+<img src="https://github.com/user-attachments/assets/3dad4a39-f361-4bca-b80f-d316dd35867f" width="450"/> <br>
+<img src="https://github.com/user-attachments/assets/a75bd088-c1bc-45ed-8022-4b1dd62a77e4" width="450"/>
+<img src="https://github.com/user-attachments/assets/fa5500fc-f9ea-422a-8cb8-22de44021d39" width="450"/>
 
-### **Sprint 2**
-
-#### Base character damage and death animations: <br>
-
-<img width="416" alt="damage-1" src="https://github.com/user-attachments/assets/8c029f3e-9786-4d7f-8377-fd841175aac0">
-<img width="416" alt="damage-2" src="https://github.com/user-attachments/assets/ddbaebc2-8494-4c1a-b3bf-afe991d3437f">
-<img width="416" alt="death-1" src="https://github.com/user-attachments/assets/c1d210e0-700b-4d94-a439-644173ec313a">
-<img width="416" alt="death-2" src="https://github.com/user-attachments/assets/727612a4-b211-4460-829b-f8bcfba72b08">
-
-### **Sprint 3**
-
-<img src="https://github.com/user-attachments/assets/0534ad68-ae3a-4562-acfc-e66aeb395029" width="450"/>
-<img src="https://github.com/user-attachments/assets/5a0f7a79-71c0-4d4d-ade9-e545249b2299" width="450"/> <br>
-<img src="https://github.com/user-attachments/assets/cd9fe4e2-8789-47fd-9320-746ba62dd495" width="450"/>
-<img src="https://github.com/user-attachments/assets/b5f351b0-9a71-4db3-b56c-5fa5bf14b9f6" width="450"/>
 
 ## UML Diagram
 The UML diagram for the updated PlayerAnimationController 
 
-<img width="416" alt="PlayerAnimationController" src="https://github.com/user-attachments/assets/75ada001-6d43-41cf-bc4e-9a69793a521b">
+<img width="316" alt="PlayerAnimationController" src="https://github.com/user-attachments/assets/75ada001-6d43-41cf-bc4e-9a69793a521b">
 
 An overview of how the PlayerAnimationController interacts with the other classes is summarised in the UML diagram below.
 
 <img width="590" alt="PlayerAnimationController" src="https://github.com/user-attachments/assets/03d3bc13-40f4-4701-b747-c061bed740b4">
 
 ## Sequence Diagram
-The sequence diagram for the walkLeft() and the create() function in PlayerAnimationController are summarised below.
+The sequence diagram for the "walk left" character animation is summarised below. This includes the create() and walkLeft() function in PlayerAnimationController.
 
-<img width="316" alt="PlayerAnimationController_walkLeft" src="https://github.com/user-attachments/assets/df49c62f-9f1d-4591-96ea-e3f7cc92073a"> <br>
-<img width="516" alt="PlayerAnimationController_create" src="https://github.com/user-attachments/assets/a3dba4d5-33a4-4b8d-8014-536999e02983">
+<img width="516" alt="PlayerAnimationController_create" src="https://github.com/user-attachments/assets/8510169a-b2a4-41bb-9d16-2fac52be3060"> <br>
+<img width="316" alt="PlayerAnimationController_walkLeft" src="https://github.com/user-attachments/assets/df49c62f-9f1d-4591-96ea-e3f7cc92073a"> 
 
 ## Usage
 The player animation should be contained within a png file, and the associated atlas file needs to be generated.
@@ -98,19 +80,12 @@ entity.getEvents().addListener("walkLeft", this::walkLeft);
 void walkLeft() { animationController.startAnimation("walk-left"); }
 ```
 ## Sample Testing
-### **Sprint 1 and 2**
-Linked below is the sample testing of the working of the player walking in-game. <br>
 
-https://github.com/user-attachments/assets/e197c4a9-3c67-4000-96b3-c7be301103d2
-
-Linked below is the sample testing of the working of the player damage and death in-game. <br>
-
-https://github.com/user-attachments/assets/e98e9ad2-41ed-4d87-96da-e5d25b4b1a6c
-
-### **Sprint 3**
-Linked below is the sample testing of the working of the player and new player animations in-game. <br>
+Linked below is two different sample testing of all the player animations in-game. <br>
 
 https://github.com/user-attachments/assets/3ef1bed3-b954-4473-b2aa-8060625789e7
+
+https://github.com/user-attachments/assets/b40dd9c7-402f-4641-add6-93ef1a4f576c
 
 ### Test Plan
 Manual UI Testing Plan
@@ -141,6 +116,12 @@ Scenario 6: Animation works when multiple triggers are sent
 - Task: Start the game and walk towards an enemy, letting them attack.
 - Expected Outcome: The walk animation and damage animation should play.
 
+Scenario 7: Directional animations
+- Task: Start the game and walk in a different direction and stop walking.
+- Expected Outcome: The idle animation should start playing in the same direction
+- Additional Task: Get damage, attack and die in-game
+- Expected Outcome: The damage and death animations should be in the same direction as previous movement.
+
 ## References
 Below is the citation for the use of the assets. <br>
 
@@ -161,5 +142,3 @@ Available at: https://freesound.org/people/MadPanCake/sounds/660770/
 
 Tossing a thing at someone. <br>
 Available at: https://freesound.org/people/pfranzen/sounds/321505/
-
-
