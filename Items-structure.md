@@ -52,8 +52,7 @@ The sequence diagram are created using [https://plantuml.com/](https://plantuml.
 ![Screenshot 2024-10-02 124327](https://github.com/user-attachments/assets/d8e880fb-5308-4d5a-b474-988d262b0ca5)
 
 ## Bear Trap
-
-![Screenshot 2024-10-02 124517](https://github.com/user-attachments/assets/e9027dca-7c27-46ad-9450-be2c999a3be6)
+![Screenshot 2024-10-16 110947](https://github.com/user-attachments/assets/db736b67-44ea-4af5-8714-d077dc8b38e3)
 
 
 ## Damage Buff (`effect()` method)
