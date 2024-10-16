@@ -31,6 +31,7 @@ public void render(float delta) {
         ServiceLocator.getGameAreaService().update();
         renderer.render();
     }
+## MainGameExitDisplay functions
 ```
 Created pauseGame, unpause & saveGame function in MainGameExitDisplay.java. Assign the isPaused value based on the function being called.
 ```
@@ -58,6 +59,7 @@ Created pauseGame, unpause & saveGame function in MainGameExitDisplay.java. Assi
     }
   }
 
+## MainGameExitDisplay listeners
 ```
 Added listeners to pause button and they will trigger pauseGame(), unpause() & saveGame() respectively
 in MainGameExitDisplay.java file.
@@ -87,6 +89,7 @@ in MainGameExitDisplay.java file.
                 saveGame();
               }});
 
+## MainGameExitDisplay listeners that use MainGameActions functions
 ```
 Added listeners to pause button and they will trigger onRestart() & onExit()
 in MainGameActions.java file respectively.
