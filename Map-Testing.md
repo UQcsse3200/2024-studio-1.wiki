@@ -98,4 +98,10 @@ Tests:
 - Get random double within range from random number generator with "testSeed"
 - Throws expection for getting random double outside range specified
 
-## Untested Classes
+## Untested Elements in Classes
+Many of the classes that are tested are tested to the best that is capable with the system accessible. With many elements not being mockable, such as room spawning, level changes and how all elements (Entities, Items and Map) interact with each other during these events. Therefore, to confirm the unmockable elements of the game, instead live testing and videoing of the game up until level 2 will be provided, demonstrating the working state of the game
+
+
+## Visual Testing
+https://www.youtube.com/watch?v=Z7-EGPRdboA 
+Here is a link of the game as discussed above
