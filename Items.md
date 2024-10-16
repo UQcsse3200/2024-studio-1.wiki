@@ -21,7 +21,7 @@ Buff items, on the other hand, are automatically activated upon pickup, applying
 
 # Description of the Usable item effects
 ### Medkit and Bandage
-Medkits and bandages are items that increase the player's health by a Large Boost of 100 and a Small Boost of 20 respectively. A cap is made on the health so that these health boost items can only increase the player's health to a maximum of 100. 
+Medkits and bandages are items that increase the player's health by a Large Boost of 100 and a Small Boost of 20 respectively. A cap is made on the health so that these health boost items can only increase the player's health to a maximum of player's current maximum health. 
 
 ### Syringe
 Syringe is an item that when picked up by the player, immediately increases the health of player by 50 and work as an instant health booster. The item is not capped by any maximum health. It extends the Buff Item.
