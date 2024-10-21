@@ -14,3 +14,19 @@
 
 #### Usage:
 This class is essential for animating projectiles in a game, particularly in cases where projectiles need to display different animations depending on the direction they are fired (e.g., left or right). It ensures smooth transitions between different animation states by listening for events and playing the appropriate animation based on the projectile type and direction.
+
+### Diagrams:
+
+#### Sequence Diagram:
+
+```mermaid
+sequenceDiagram
+    participant AITaskComponent
+    participant Entity
+    participant ProjectileAnimationController
+    participant AnimationRenderComponent
+    
+    AITaskComponent->>Entity: getEvents().trigger("fire")
+    Entity->>ProjectileAnimationController: animateFire()
+    ProjectileAnimationController->>AnimationRenderComponent: startAnimation("fire")
+```
