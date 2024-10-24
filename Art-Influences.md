@@ -27,7 +27,8 @@ As of first sprint, these are the following options:
  
 ## Animal Design
 * Design Approach: Characters and animals will be designed with exaggerated features in pixel art to ensure they are distinct and easily recognizable. Animals will reflect their assigned traits (e.g., rats/rabbits with infection marks, a robust gorilla, a fierce dog, etc.).
-* Inspiration: An example of these is found in [Animal Asset Pack by DeepDiveGameStudio](https://deepdivegamestudio.itch.io/animalassetpack) which includes pixelated animals matching the game art style.
+* Inspiration: An example of these is found in [Animal Asset Pack by DeepDiveGameStudio]
+(https://deepdivegamestudio.itch.io/animalassetpack) which includes pixelated animals matching the game art style.
 
 <img width="588" alt="image" src="https://github.com/user-attachments/assets/d37b3a6e-6c56-42aa-8be3-d695730dc0a2">
 
@@ -45,14 +46,13 @@ As of first sprint, these are the following options:
 ## UI Skin
 **1. Icons**
 * Usage: Asset used in game screen options like exit the game.
+
 ![image](https://github.com/user-attachments/assets/95cace81-f34e-4579-b70e-5c2450a2ea3d)
 
 **2. Fonts**
 * Usage: Respective Fonts 
+
 ![image](https://github.com/user-attachments/assets/004d4fb0-216e-4f40-8bb1-ef610212cd43)
-
-
-
 
 
 * Inspiration: The background draws inspiration from Jetpack Joyride's lab settings, though adapted for a more grounded, hazardous environment. Unlike the space-themed visuals in Jetpack Joyride, this game focuses on broken glass, cages, and scientific props to reinforce the experimental nature of the facility.
