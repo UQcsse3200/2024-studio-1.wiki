@@ -73,27 +73,37 @@ classDiagram
 
 ```mermaid
 sequenceDiagram
-    participant Player
-    participant BossHealthDialogueComponent
-    participant BossRoom
-    participant DialogComponent
-    participant AlertBoxService
+    actor P as Player
+    participant BHD as BossHealthDialogueComponent
+    participant BR as BossRoom
+    participant D as DialogComponent
+    participant ABS as AlertBoxService
 
-    Player->>BossHealthDialogueComponent: Damage Boss
-    BossHealthDialogueComponent->>BossHealthDialogueComponent: update()
+    activate P
+    P ->> BHD: Damage Boss
+    activate BHD
+    BHD ->> BHD: update()
+    
     alt Health threshold reached
-        BossHealthDialogueComponent->>BossHealthDialogueComponent: getRandomBossDialogue()
-        BossHealthDialogueComponent->>AlertBoxService: confirmDialogBox()
-        AlertBoxService->>DialogComponent: showDialog()
-        DialogComponent->>Player: Display Dialogue
+        BHD ->> BHD: getRandomBossDialogue()
+        BHD ->>+ ABS: confirmDialogBox()
+        ABS ->>+ D: showDialog()
+        D -->>- P: Display Dialogue
+        
         alt 50% health threshold
-            BossHealthDialogueComponent->>BossRoom: spawnRandomAdditionalEnemies()
-            BossRoom->>BossRoom: getRandomPosition()
-            BossRoom->>Player: Spawn Additional Enemies
+            BHD ->>+ BR: spawnRandomAdditionalEnemies()
+            activate BR
+            BR ->> BR: getRandomPosition()
+            BR -->> P: Spawn Additional Enemies
+            deactivate BR
         end
     end
-    Player->>DialogComponent: Dismiss Dialogue
-    DialogComponent->>BossHealthDialogueComponent: Resume Game
+    
+    P ->> D: Dismiss Dialogue
+    activate D
+    D -->>- BHD: Resume Game
+    deactivate BHD
+    deactivate P
 ```
 
 ## Detailed Component Breakdown
